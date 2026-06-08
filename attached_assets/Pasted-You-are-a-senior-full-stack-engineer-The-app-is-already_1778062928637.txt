@@ -1,0 +1,196 @@
+You are a senior full-stack engineer.
+
+The app is already working. Your job is to ADD features and FIX issues WITHOUT changing UI design.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT change UI design
+- DO NOT modify layout or styling structure
+- ONLY add logic and features
+- Keep everything stable
+
+========================
+🔐 TASK 1: FORGOT PASSWORD SYSTEM
+========================
+
+Add "Forgot Password" in login:
+
+Flow:
+1. User enters email
+2. Send OTP code to email
+3. User enters code
+4. User sets new password
+
+Also:
+- reuse same system for settings if user forgot old password
+
+========================
+🆔 TASK 2: USER SERIAL NUMBER
+========================
+
+- Add unique serial number for each user (auto increment)
+- Display in admin panel
+- Used for support/debugging
+
+========================
+🤖 TASK 3: FIX AI ISSUES
+========================
+
+Fix:
+
+1. AI sometimes stops working → add retry + error handling
+2. "Ask AI inside lesson" gives wrong repetitive answers
+
+Improve:
+- include lesson context in prompt
+- avoid repeated generic answers
+
+3. Chat title auto-generation:
+- generate chat name based on first message topic
+
+========================
+💬 TASK 4: SUPPORT CHAT UPGRADES
+========================
+
+Add:
+- ability for user to send images
+- store image URLs in DB
+- admin can view images
+
+========================
+📧 TASK 5: EMAIL CHANGE VERIFICATION
+========================
+
+When user changes email:
+
+- send verification code to NEW email
+- only update after code is confirmed
+
+========================
+🔑 TASK 6: PASSWORD CHANGE SECURITY
+========================
+
+In settings:
+
+Option 1:
+- require old password
+
+Option 2:
+- forgot password → email code verification
+
+========================
+⚙️ TASK 7: SETTINGS IMPROVEMENTS
+========================
+
+- Show user email clearly
+- Show subscription status
+- Show user ID (serial number)
+
+========================
+🌙 TASK 7.1: DARK MODE (NEW)
+========================
+
+Add Dark Mode in settings:
+
+Requirements:
+
+1. Toggle switch:
+- "Light Mode / Dark Mode"
+
+2. Behavior:
+- Must NOT change layout or structure
+- ONLY change colors (background, text, borders)
+
+3. Implementation:
+- Use global theme (CSS variables or theme provider)
+- Apply dark class to root (e.g. <body class="dark">)
+
+4. Persist user preference:
+- Save in localStorage OR database
+
+5. On app load:
+- Automatically apply saved theme
+
+6. Ensure:
+- No broken UI
+- No layout shifts
+- No component restructuring
+
+========================
+👨‍💻 TASK 8: ADMIN PANEL UPGRADES
+========================
+
+Add:
+
+1. Delete support chat with user
+2. Manually activate user subscription
+3. Edit user email (admin only)
+
+========================
+🔒 TASK 9: ACCOUNT RECOVERY SECURITY
+========================
+
+Before changing sensitive data:
+
+Require:
+- email verification OR
+- OTP confirmation
+
+Ensure:
+- real user ownership validation
+
+========================
+🛠️ TASK 10: ADMIN USER CONTROL
+========================
+
+Admin can:
+- fix user issues manually
+- edit user data safely
+- reset user state if needed
+
+========================
+📜 TASK 11: TERMS & CONDITIONS PAGE
+========================
+
+On signup:
+
+- show terms page
+- user must accept
+
+Include:
+- refund policy (24h refund)
+- user responsibilities
+- admin rights
+
+========================
+🔐 TASK 12: SECURITY HARDENING
+========================
+
+Implement:
+
+1. Password hashing (bcrypt)
+2. JWT or secure session handling
+3. Rate limiting (prevent spam)
+4. Input validation (sanitize all inputs)
+5. Prevent SQL injection
+6. Protect APIs with auth middleware
+7. Encrypt sensitive data
+8. Prevent cross-user data access
+
+========================
+🛡️ TASK 13: SYSTEM STABILITY
+========================
+
+- Fix crashes
+- Ensure all APIs return valid JSON
+- Add logging for errors
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. List all added features
+2. Explain security improvements
+3. Confirm no UI changes
+4. Confirm system stability

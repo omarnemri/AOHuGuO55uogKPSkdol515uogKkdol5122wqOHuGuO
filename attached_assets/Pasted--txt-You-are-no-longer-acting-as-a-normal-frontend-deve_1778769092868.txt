@@ -1,0 +1,606 @@
+```txt
+You are no longer acting as a normal frontend developer.
+
+You are now acting as:
+- a senior Apple iOS 26 software engineer
+- a cinematic interaction designer
+- an AI education architect
+- a motion systems engineer
+- a realtime UI synchronization engineer
+- a premium frontend perfectionist
+
+This phase is CRITICAL.
+
+The platform is still NOT reaching the level I want.
+
+I do NOT want:
+- fake upgrades
+- placeholder widgets
+- empty sections
+- cosmetic-only edits
+- weak animations
+- generic web UI
+
+I want:
+A REAL futuristic iOS 26 software experience.
+
+The user must completely forget this is a website.
+
+==================================================
+🚨 ABSOLUTE RULES
+==================================================
+
+DO NOT:
+- redesign layouts
+- change navigation structure
+- rebuild page hierarchy
+- replace the app identity
+- simplify features
+- create fake sections
+
+KEEP:
+- same app structure
+- same navigation
+- same app identity
+- same feature organization
+
+ONLY:
+- deeply upgrade
+- enrich
+- polish
+- stabilize
+- perfect
+
+==================================================
+🔥 PHASE 1 — TRUE iOS 26 SOFTWARE EXPERIENCE
+==================================================
+
+CURRENT PROBLEM:
+The app still feels like:
+“a styled website”
+
+I want it to feel like:
+“real Apple-designed iOS 26 software”.
+
+==================================================
+IMPLEMENT REAL iOS 26 DESIGN SYSTEM
+==================================================
+
+Apply across ENTIRE platform:
+- Home
+- Lessons
+- Simulator
+- Guide
+- AI Chat
+- Exams
+- Settings
+- Subscription
+- Admin Panel
+- Popups
+- Modals
+- Navbar
+- Inputs
+- Dropdowns
+- Toggles
+- Cards
+
+==================================================
+ULTRA PREMIUM LIQUID GLASS ENGINE
+==================================================
+
+Build a REAL Apple-level liquid glass system:
+
+- layered blur rendering
+- adaptive transparency
+- cinematic reflections
+- moving light reflections
+- environmental glow response
+- glass depth stacking
+- liquid edge lighting
+- dynamic opacity changes on motion
+- reactive reflections during scroll
+- soft internal glass gradients
+- subtle chromatic reflections
+- premium frosted surfaces
+
+==================================================
+SURFACES MUST FEEL:
+==================================================
+
+- physical
+- reactive
+- luxurious
+- alive
+- premium
+- futuristic
+
+==================================================
+APPLE-QUALITY MOTION PHYSICS
+==================================================
+
+Implement:
+- spring motion
+- elastic transitions
+- inertia physics
+- smooth acceleration/deceleration
+- layered animation timing
+- cinematic page transitions
+- soft floating motion
+- depth-based animation
+- liquid movement easing
+
+==================================================
+EVERY INTERACTION MUST FEEL:
+==================================================
+
+- tactile
+- elegant
+- satisfying
+- responsive
+- premium
+- emotionally polished
+
+==================================================
+🔥 ULTRA PREMIUM BUTTON SYSTEM
+==================================================
+
+Current buttons are still NOT premium enough.
+
+Rebuild ALL buttons visually and behaviorally.
+
+==================================================
+BUTTON REQUIREMENTS
+==================================================
+
+Implement:
+- liquid press effect
+- Apple-style compression
+- cinematic bounce release
+- soft glow pulse
+- moving reflection during press
+- tactile response simulation
+- layered depth transitions
+- floating glass appearance
+- subtle internal gradients
+- dynamic lighting response
+
+==================================================
+BUTTONS MUST FEEL:
+==================================================
+
+- luxurious
+- expensive
+- futuristic
+- Apple-crafted
+- deeply polished
+
+==================================================
+🔥 COMPLETE SOUND SYSTEM REBUILD
+==================================================
+
+Current sound effects are weak and cheap.
+
+Completely redesign ALL UI sounds.
+
+==================================================
+REQUIRED SOUND STYLE
+==================================================
+
+Use:
+- subtle Apple-style taps
+- cinematic UI sounds
+- premium tactile feedback
+- elegant glass clicks
+- futuristic micro-interactions
+- soft transition tones
+
+==================================================
+ABSOLUTELY NO:
+==================================================
+
+- arcade sounds
+- loud sounds
+- cheap effects
+- generic clicks
+- robotic noises
+
+==================================================
+SOUND EXPERIENCE MUST FEEL:
+==================================================
+
+- luxurious
+- minimal
+- elegant
+- futuristic
+- emotionally satisfying
+
+==================================================
+🔥 PHASE 2 — MASSIVE LESSONS PAGE EVOLUTION
+==================================================
+
+The Lessons page is STILL too empty.
+
+This MUST become:
+the most advanced and immersive part of the platform.
+
+==================================================
+I WANT A REAL AI LEARNING ENVIRONMENT
+==================================================
+
+NOT:
+- static lessons
+- simple text blocks
+- boring quizzes
+
+I want:
+an intelligent interactive AI classroom.
+
+==================================================
+BUILD ADVANCED AI TEACHER SYSTEM
+==================================================
+
+The AI teacher must:
+- speak naturally
+- explain concepts step-by-step
+- adapt to user level
+- support Arabic
+- support Tunisian dialect
+- support English
+- generate LIVE educational visuals
+
+==================================================
+MOST IMPORTANT PART:
+==================================================
+
+The web page itself must interact with the AI voice.
+
+==================================================
+EXAMPLE:
+==================================================
+
+If AI says:
+“أشهر الشموع اليابانية هي المطرقة”
+
+THEN:
+the UI dynamically creates:
+- animated candlestick
+- glowing hammer candle
+- labels
+- arrows
+- visual explanation
+- movement synchronized with speech
+
+==================================================
+THIS MUST NOT BE VIDEO.
+==================================================
+
+This MUST be:
+REAL-TIME GENERATED EDUCATIONAL INTERFACE.
+
+Using:
+- CSS
+- SVG
+- canvas
+- animations
+- dynamic rendering
+
+==================================================
+THE USER MUST FEEL:
+==================================================
+
+The lesson itself is ALIVE.
+
+==================================================
+ADD MASSIVE LESSON FEATURES
+==================================================
+
+Add:
+- learning streaks
+- mastery percentage
+- smart lesson recommendations
+- revision reminders
+- lesson roadmap
+- market psychology
+- famous trader stories
+- historical market events
+- strategy spotlights
+- interactive practice
+- AI-generated examples
+- visual trading simulations
+- trading vocabulary cards
+- adaptive lesson difficulty
+- immersive educational widgets
+- swipe learning cards
+- animated explanations
+- progressive learning flow
+
+==================================================
+REMOVE ALL EMPTY AREAS.
+==================================================
+
+The Lessons page must feel:
+- rich
+- dense
+- intelligent
+- immersive
+- futuristic
+- premium
+
+==================================================
+🔥 PHASE 3 — REAL ADVANCED EXAMS SYSTEM
+==================================================
+
+The exams section is STILL missing.
+
+Actually implement a REAL exam platform.
+
+==================================================
+EXAM FEATURES REQUIRED
+==================================================
+
+- chart analysis exams
+- candlestick recognition
+- RSI interpretation
+- MACD interpretation
+- support/resistance exercises
+- risk management scenarios
+- fake trade analysis
+- visual market simulations
+- multi-step reasoning questions
+- AI explanation after answers
+
+==================================================
+GENERATE VISUALS USING:
+==================================================
+
+- CSS
+- SVG
+- canvas
+- animations
+
+NOT internet images.
+
+==================================================
+THE EXAMS MUST FEEL:
+==================================================
+
+- interactive
+- realistic
+- immersive
+- professional
+- visually alive
+
+==================================================
+🔥 PHASE 4 — TUNISIAN DIALECT AI UNDERSTANDING
+==================================================
+
+This is VERY important.
+
+Users answer using:
+- Tunisian dialect
+- Arabic
+- English
+- mixed language
+
+The AI MUST understand:
+MEANING, not exact wording.
+
+==================================================
+IMPLEMENT:
+==================================================
+
+- semantic answer evaluation
+- Tunisian dialect normalization
+- synonym detection
+- contextual understanding
+- multilingual concept matching
+
+==================================================
+EXAMPLE:
+==================================================
+
+Correct answer:
+“الاتجاه الصاعد”
+
+User answers:
+“السوق طالع”
+or:
+“trend tal3”
+or:
+“الماركي طالع”
+
+The AI must recognize ALL as correct.
+
+==================================================
+🔥 PHASE 5 — RESPONSIVE + SAFE AREA PERFECTION
+==================================================
+
+The app STILL has broken dimensions.
+
+Problems:
+- horizontal scroll stops early
+- sections not reaching screen edges
+- navbar overlaps content
+- inconsistent spacing
+- broken mobile sizing
+
+==================================================
+FIX ENTIRE RESPONSIVE SYSTEM
+==================================================
+
+Fix:
+- viewport sizing
+- overflow behavior
+- scroll containers
+- safe-area padding
+- bottom spacing
+- horizontal sliders
+- mobile gestures
+- simulator scroll areas
+- lessons spacing
+
+==================================================
+ALL HORIZONTAL SCROLL AREAS MUST:
+==================================================
+
+- reach true screen edges
+- scroll smoothly
+- never stop early
+- feel native iPhone quality
+
+==================================================
+🔥 PHASE 6 — DARK MODE PERFECTION
+==================================================
+
+Dark mode is STILL inconsistent.
+
+Fix ALL remaining issues:
+- onboarding
+- level test
+- exams
+- lessons
+- modals
+- AI teacher
+- settings
+- popups
+
+==================================================
+ENSURE:
+==================================================
+
+If dark mode is enabled:
+EVERYTHING becomes properly dark.
+
+NO:
+- white leftovers
+- bright cards
+- mismatched layers
+- broken blur colors
+
+==================================================
+🔥 PHASE 7 — FIX BROKEN HOME CTA
+==================================================
+
+The Home button:
+
+“Start Now — Discover your first professional lesson”
+
+still does NOT work.
+
+==================================================
+FIX COMPLETELY:
+==================================================
+
+- routing
+- click logic
+- lesson opening
+- onboarding redirect
+- animations
+- transitions
+
+The interaction must feel:
+- instant
+- premium
+- smooth
+- native
+
+==================================================
+🔥 PHASE 8 — FACE ID + SWITCH ACCOUNT PERFECTION
+==================================================
+
+Face ID is still unstable.
+
+Switch account is still broken.
+
+==================================================
+FULLY REBUILD:
+==================================================
+
+- biometric login stability
+- secure session restore
+- multi-account memory
+- account detection
+- account switching logic
+
+==================================================
+IF SAME FACE ID IS LINKED TO MULTIPLE ACCOUNTS:
+==================================================
+
+Show:
+beautiful iOS-style account picker.
+
+User chooses:
+which account to enter.
+
+==================================================
+SWITCH ACCOUNT MUST:
+==================================================
+
+- work instantly
+- not require logout
+- sync accounts correctly
+- show accounts everywhere consistently
+
+==================================================
+🔥 PHASE 9 — NAVBAR PERFECTION
+==================================================
+
+Navbar still feels weak.
+
+DO NOT redesign it.
+
+ONLY perfect:
+- spacing
+- blur
+- glow
+- animation
+- floating indicator
+- safe-area spacing
+- motion physics
+
+==================================================
+NAVBAR MUST FEEL:
+==================================================
+
+- magical
+- floating
+- cinematic
+- Apple-quality
+- native iOS
+
+==================================================
+🔥 FINAL QUALITY TARGET
+==================================================
+
+The final platform must feel like:
+
+- a real iOS 26 application
+- a futuristic AI learning ecosystem
+- a cinematic educational platform
+- a premium Apple-designed product
+
+The user must genuinely say:
+“This does not feel like a website anymore.”
+
+==================================================
+FINAL REQUIRED RESULT
+==================================================
+
+1. True iOS 26 quality everywhere
+2. Ultra premium liquid glass UI
+3. Cinematic Apple animations
+4. Premium tactile sound system
+5. AI teacher synchronized with live visuals
+6. Massive Lessons page upgrade
+7. Real advanced exams system
+8. Tunisian dialect AI understanding
+9. Responsive layout fully fixed
+10. Dark mode fully perfected
+11. Face ID fully stable
+12. Switch account fully fixed
+13. Navbar perfected
+14. Home CTA fixed
+15. Entire app feels native and premium
+16. Same app identity preserved
+17. NO redesign
+```

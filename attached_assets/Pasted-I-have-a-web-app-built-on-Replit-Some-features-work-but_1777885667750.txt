@@ -1,0 +1,161 @@
+I have a web app built on Replit. Some features work, but there are multiple bugs and missing improvements. I need you to debug and upgrade everything in a professional way. Do NOT give generic advice — give exact fixes, logic corrections, and code examples.
+
+========================================
+PART 1: UI LOGIC BUGS (MODULE COLORS)
+=====================================
+
+Problem:
+
+* When the user answers correctly, the module turns green ✅
+* But when the user answers incorrectly, it does NOT turn red ❌
+
+Fix required:
+
+* Ensure both states are handled:
+
+  * Correct → green
+  * Wrong → red
+* Each module must have its own state (not shared incorrectly)
+* The UI must update immediately after answering
+* Provide correct React (or frontend) logic for handling this
+
+========================================
+PART 2: EXAM NOT SHOWING / NOT STARTING
+=======================================
+
+Problem:
+
+* Exam appears sometimes
+* But after clicking confirm/start → nothing happens
+
+Fix required:
+
+* Check event handlers (onClick / submit)
+* Ensure state changes correctly to "exam started"
+* Verify rendering condition for exam component
+* Fix any async or state update issues
+* Show proper working flow:
+
+  * Click → Start exam → Questions appear
+
+========================================
+PART 3: AI INSIDE LESSONS NOT WORKING PROPERLY
+==============================================
+
+Problem:
+
+* AI does not respond correctly inside lessons
+* Even simple messages like "hi" should get a response
+* AI feels inactive or limited
+
+Fix required:
+
+* Ensure AI always responds to any input (not only lesson-related)
+* Improve prompt so AI behaves like an interactive tutor
+* Allow free conversation while still helping in learning
+* Fix API calls and response handling
+
+========================================
+PART 4: LANGUAGE SWITCH ISSUE (IMPORTANT)
+=========================================
+
+Problem:
+
+* When user selects English, some parts (Simulator & AI chat) stay in Arabic
+
+Fix required:
+
+* Implement full language control system
+* Ensure ALL components respect selected language:
+
+  * Simulator
+  * AI chat
+  * UI text
+* Fix state or context for language (global state recommended)
+
+========================================
+PART 5: FLEXIBLE ANSWER INPUT (VERY IMPORTANT)
+==============================================
+
+Problem:
+
+* Users must type exact answers
+* But I want flexible input like:
+
+  * Tunisian Arabic (Arabic letters)
+  * Tunisian in Latin (e.g. "kifh", "3leh")
+  * English
+
+Fix required:
+
+* Normalize input before checking answer
+* Accept multiple formats of same meaning
+* Implement:
+
+  * Lowercase normalization
+  * Remove spaces / symbols
+  * Optional synonym matching
+
+========================================
+PART 6: AI GUIDE CHAT IMPROVEMENTS
+==================================
+
+Problems:
+
+* Chat title does not update after conversation
+* AI is not dynamic enough
+
+Improvements required:
+
+* Auto-generate chat title based on conversation
+* Make AI more interactive and responsive
+* Allow:
+
+  * Image upload (user sends image → AI responds)
+  * Voice input (speech-to-text)
+  * Voice output (AI responds with voice)
+
+Voice requirements:
+
+* Natural Tunisian dialect (not robotic)
+* Good quality (not basic TTS)
+
+========================================
+PART 7: SETTINGS PAGE IMPROVEMENTS
+==================================
+
+Add ability for user to:
+
+* Change email (Gmail)
+* Change username
+* Change password securely
+
+Ensure:
+
+* Validation
+* Proper backend update
+* Security (authentication required)
+
+========================================
+PART 8: GENERAL IMPROVEMENTS
+============================
+
+* Fix all broken AI features
+* Ensure simulator, lessons, and chat are connected
+* Improve UX so app feels like a real learning platform
+* Avoid fake/static data
+
+========================================
+IMPORTANT:
+==========
+
+* Provide step-by-step fixes
+* Provide code examples
+* Explain why each issue happens
+* Focus on real working solutions, not theory
+
+Here is my code:
+[PASTE YOUR CODE HERE]
+
+Here are my errors/logs:
+[PASTE ERRORS HERE]

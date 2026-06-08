@@ -1,0 +1,219 @@
+🚨 FINAL STRICT FIX – NO FAKE FEATURES / FULL SYSTEM ENFORCEMENT
+
+YOU MUST FIX THESE ISSUES 100%. PARTIAL IMPLEMENTATION IS NOT ACCEPTED.
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 1. LANGUAGE SYSTEM – FORCE COMPLETE TRANSLATION
+━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM:
+Some text still يظهر بالعربية في وضع English.
+
+FIX (MANDATORY):
+
+* ALL text MUST come from translation files ONLY
+* NO hardcoded text allowed anywhere
+
+Example keys:
+
+* tip_of_the_day
+* market_watch
+* learning_progress
+* settings
+* level_beginner
+* level_intermediate
+* level_advanced
+
+IF ANY TEXT IS HARDCODED → THIS IS A FAILURE
+
+━━━━━━━━━━━━━━━━━━━━
+🇹🇳 2. TUNISIAN DERJA (REAL, NOT FOSHA)
+
+PROBLEM:
+Current "Tunisian" is actually formal Arabic.
+
+FIX:
+
+Replace ALL with REAL DERJA:
+
+Examples:
+
+* "المستوى متوسط" → "niveau motwasset"
+* "الإعدادات" → "settings"
+* "نصيحة اليوم" → "nsi7et lyom"
+* "تابع" → "kamel"
+
+STYLE:
+
+* simple Tunisian spoken language
+* mix Latin + Arabic allowed (like real usage)
+
+━━━━━━━━━━━━━━━━━━━━
+📧 3. EMAIL VERIFICATION (REAL, NOT FAKE)
+
+PROBLEM:
+System generates code locally (FAKE)
+
+FIX:
+
+* MUST use real email service (SMTP / API)
+* send code to actual Gmail inbox
+
+FLOW:
+
+1. user enters email
+2. backend generates code
+3. code sent via email
+4. user enters code
+5. verify before account creation
+
+IF CODE IS GENERATED FRONTEND → FAIL
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 4. AUTH SYSTEM RULES
+
+* multiple users CAN have same username
+* BUT email MUST be unique
+
+DATA RULE:
+
+user = {
+email (unique),
+password,
+username
+}
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 5. USER ISOLATION (CRITICAL)
+
+FIX STRICTLY:
+
+* ALL user data MUST be linked to userId
+
+NO SHARED DATA:
+
+* questions[userId]
+* lessons[userId]
+* progress[userId]
+* level[userId]
+
+IF ANY DATA IS GLOBAL → FAIL
+
+━━━━━━━━━━━━━━━━━━━━
+📊 6. LEVEL SYSTEM (REAL, NOT STATIC)
+
+PROBLEM:
+Level is just text, not dynamic
+
+FIX:
+
+TRACK:
+
+* correct answers %
+* mistakes
+* improvement speed
+
+LOGIC:
+
+IF user improves:
+→ upgrade level:
+Beginner → Intermediate → Advanced
+
+IF user fails كثير:
+→ downgrade level
+
+THIS MUST AUTO UPDATE
+
+━━━━━━━━━━━━━━━━━━━━
+📚 7. AI LESSON INTERACTION (CRITICAL FIX)
+
+PROBLEM:
+AI gives same answer / not interactive
+
+FIX:
+
+* AI must receive lesson context
+* AI must answer based on lesson content
+
+IMPLEMENT:
+
+send to AI:
+
+* current lesson title
+* lesson content
+* user question
+
+AI must:
+
+* explain differently each time
+* adapt to question
+
+NO REPEATED ANSWERS
+
+━━━━━━━━━━━━━━━━━━━━
+🧪 8. EXAM SYSTEM (MANDATORY)
+
+PROBLEM:
+Exam does NOT appear
+
+FIX:
+
+TRACK LESSONS:
+
+IF user completes 5 lessons:
+→ AUTO TRIGGER EXAM
+
+NO BUTTON NEEDED
+
+EXAM MUST:
+
+* appear automatically
+* block next lessons until completed
+
+━━━━━━━━━━━━━━━━━━━━
+📊 9. PROGRESS TRACKING (REAL)
+
+Track:
+
+* lessons completed
+* exam results
+* weak lessons
+
+SHOW:
+
+* visual stats
+* red (bad)
+* green (good)
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 10. AI QUALITY FIX
+
+AI MUST NOT:
+
+* repeat same answer
+* give generic replies
+
+AI MUST:
+
+* explain like teacher
+* give examples
+* adapt to user level
+
+━━━━━━━━━━━━━━━━━━━━
+🚨 FINAL RULE
+
+IF ANY FEATURE IS FAKE (UI ONLY WITHOUT LOGIC):
+→ REMOVE IT OR IMPLEMENT IT FULLY
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Make Velora a REAL working system:
+
+✔ full translation system
+✔ real email verification
+✔ real user separation
+✔ dynamic level system
+✔ real AI interaction
+✔ automatic exam system
+✔ no fake features anywhere

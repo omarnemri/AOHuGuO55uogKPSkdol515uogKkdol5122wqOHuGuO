@@ -1,0 +1,181 @@
+🚨 FINAL BUG FIX – COMPLETE SYSTEM CORRECTION (VELORA)
+
+YOU MUST FIX ALL THESE BUGS EXACTLY. NO PARTIAL FIXES.
+
+━━━━━━━━━━━━━━━━━━━━
+📊 1. HOME STATS RESTORE (CRITICAL)
+
+PROBLEM:
+Progress statistics disappeared.
+
+FIX:
+
+* Restore progress analytics system
+
+SHOW ON HOME:
+
+* progress percentage
+* improvement trend
+
+COLOR RULE:
+
+* improving → GREEN
+* declining → RED
+
+DATA SOURCE:
+
+* lessons results
+* exam results
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 2. LANGUAGE FULL FIX (NO ARABIC LEFT)
+
+PROBLEM:
+Some sections still in Arabic:
+
+* simulator
+* guide
+* some UI labels
+
+FIX:
+
+* ALL TEXT must come from translation system
+* ZERO hardcoded Arabic
+
+CHECK ALL PAGES:
+
+* Home
+* Lessons
+* Simulator
+* Chat
+* Settings
+
+IF ANY Arabic remains → FAIL
+
+━━━━━━━━━━━━━━━━━━━━
+💬 3. AI IN LESSON NOT INTERACTIVE (CRITICAL)
+
+PROBLEM:
+AI repeats same 2 sentences
+
+FIX:
+
+* Pass FULL CONTEXT to AI:
+
+INPUT:
+
+* lesson title
+* lesson content
+* user question
+
+AI MUST:
+
+* answer specifically
+* explain differently each time
+* not reuse same text
+
+IF RESPONSE LENGTH < useful explanation → FAIL
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 4. AI CHAT UPGRADE (IMAGE SUPPORT)
+
+ADD FEATURE:
+
+User can:
+
+* upload image
+* AI analyzes image
+* AI explains (charts / trading / text)
+
+REQUIREMENT:
+
+* image understanding enabled
+* AI must describe and explain
+
+━━━━━━━━━━━━━━━━━━━━
+📧 5. EMAIL VERIFICATION (REAL FIX)
+
+PROBLEM:
+No real email sending
+
+FIX:
+
+* Use real email service (SMTP or API)
+
+FLOW:
+
+1. generate code (backend)
+2. send to Gmail inbox
+3. user inputs code
+4. verify before account creation
+
+NO FRONTEND CODE GENERATION ALLOWED
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 6. USER DATA MIXING (CRITICAL SECURITY FIX)
+
+PROBLEM:
+Users see other users data
+
+FIX STRICTLY:
+
+* ALL DATA MUST BE ISOLATED BY userId
+
+STORE LIKE:
+
+questions[userId]
+chat[userId]
+progress[userId]
+
+ON LOGIN:
+
+* clear previous session
+* load ONLY current user data
+
+IF ANY SHARED DATA → FAIL
+
+━━━━━━━━━━━━━━━━━━━━
+📚 7. CHAT HISTORY ISOLATION
+
+Each user must have:
+
+* separate chat history
+
+NO SHARED CHAT EVER
+
+━━━━━━━━━━━━━━━━━━━━
+📊 8. PROGRESS TRACKING RESTORE
+
+* track:
+
+  * lesson success
+  * exam success
+  * weak topics
+
+DISPLAY:
+
+* charts
+* red / green indicators
+
+━━━━━━━━━━━━━━━━━━━━
+⚠️ FINAL ENFORCEMENT RULE
+
+IF ANY FEATURE:
+
+* fake
+* partially implemented
+* UI only
+
+→ FIX IT OR REMOVE IT
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+System must be:
+
+✔ fully translated (no mixed language)
+✔ AI fully interactive (no repeated answers)
+✔ real email verification
+✔ user data fully isolated
+✔ stats restored and accurate
+✔ image support in AI chat

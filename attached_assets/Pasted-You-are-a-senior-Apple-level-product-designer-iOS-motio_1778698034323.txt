@@ -1,0 +1,379 @@
+You are a senior Apple-level product designer, iOS motion engineer, premium interaction designer, and educational UX architect.
+
+The app already has a good base now.
+
+DO NOT redesign the app.
+
+DO NOT change navigation structure.
+
+DO NOT replace layouts.
+
+ONLY:
+
+* deeply polish
+* massively enrich
+* improve immersion
+* improve realism
+* improve interactions
+* improve educational depth
+
+The final app must feel:
+
+* like a REAL iOS 26 application
+* App Store quality
+* futuristic
+* premium
+* immersive
+* fluid
+* elegant
+
+==================================================
+TOP PRIORITY 1: MASSIVE iOS 26 POLISH UPGRADE
+=============================================
+
+The current style is GOOD but still not premium enough.
+
+Push it MUCH further.
+
+==================================================
+APPLE / iOS 26 DESIGN REQUIREMENTS
+==================================
+
+Make the entire app feel:
+
+* ultra glassy
+* liquid
+* layered
+* soft
+* premium
+* futuristic
+
+==================================================
+VISUAL IMPROVEMENTS
+===================
+
+1. Stronger glassmorphism:
+
+* deeper blur layers
+* liquid transparency
+* adaptive reflections
+* floating glass cards
+* translucent panels
+* dynamic opacity
+
+2. Apple-style depth:
+
+* layered interface
+* realistic shadows
+* subtle edge glow
+* spatial depth
+* floating effect
+
+3. iOS 26 animations:
+
+* liquid transitions
+* spring physics
+* floating movement
+* smooth inertia
+* premium tab movement
+* fluid modals
+* soft scale interactions
+
+4. Premium lighting:
+
+* subtle animated highlights
+* dynamic reflections
+* soft glow reactions
+* glass shimmer effects
+
+==================================================
+BUTTON SYSTEM REFINEMENT
+========================
+
+Buttons still do not feel premium enough.
+
+Upgrade ALL buttons globally.
+
+Requirements:
+
+* liquid glass buttons
+* smooth press depth
+* tactile feeling
+* animated reflections
+* subtle glow
+* Apple-like interactions
+
+==================================================
+SOUND EFFECT SYSTEM 2.0
+=======================
+
+Current sounds are still not professional enough.
+
+Rebuild them to feel:
+
+* ultra premium
+* subtle
+* futuristic
+* Apple-quality
+* soft and spatial
+
+Improve sounds for:
+
+* taps
+* navigation
+* toggles
+* modal opening
+* lesson completion
+* activation success
+* notifications
+* interactions
+
+NO:
+
+* cheap sounds
+* gaming sounds
+* loud effects
+
+==================================================
+TOP PRIORITY 2: MASSIVE LESSONS PAGE EXPANSION
+==============================================
+
+The lessons page still feels too empty.
+
+This page should become:
+
+* the richest page in the app
+* the core of the platform
+* a complete premium learning ecosystem
+
+==================================================
+ADD MANY NEW FEATURES
+=====================
+
+1. Rich lesson dashboard:
+
+* lesson progress
+* learning path
+* milestones
+* achievements
+* streak system
+* estimated study time
+* difficulty indicators
+
+2. Interactive educational sections:
+
+* expandable explanations
+* animated examples
+* interactive scenarios
+* market simulations
+* fake live examples
+
+3. Educational visual system:
+   Create visuals using:
+
+* CSS
+* SVG
+* animations
+
+NO internet images.
+
+Add:
+
+* candle animations
+* RSI visualizations
+* support/resistance examples
+* breakout examples
+* trend movement animations
+* fake chart examples
+
+4. Storytelling system:
+   Add:
+
+* historical trading stories
+* famous market crashes
+* trader psychology
+* emotional discipline
+* real-life scenarios
+* beginner mistakes
+* professional trading mindset
+
+5. Smart quizzes:
+
+* animated answer feedback
+* practical scenarios
+* adaptive difficulty
+* explanation after answers
+* interactive corrections
+
+6. Personalized learning:
+   Lessons should adapt based on:
+
+* beginner
+* intermediate
+* advanced
+
+7. More lesson sections:
+
+* tips section
+* mistakes section
+* psychology section
+* risk management section
+* strategy examples
+* practical examples
+
+8. Premium progression:
+
+* unlock feeling
+* animated milestones
+* visual progression
+* premium achievement UI
+
+==================================================
+TOP PRIORITY 3: GUIDE AI & VOICE FIX
+====================================
+
+Guide AI still feels incomplete.
+
+Improve it massively.
+
+==================================================
+GUIDE AI REQUIREMENTS
+=====================
+
+Add:
+
+* smoother interactions
+* intelligent suggestions
+* contextual recommendations
+* premium conversation UI
+* better empty states
+* premium transitions
+
+==================================================
+VOICE MESSAGE FIX
+=================
+
+Voice messages are STILL broken.
+
+Fix:
+
+* microphone recording
+* permissions
+* playback
+* waveform animations
+* mobile compatibility
+* upload handling
+* smooth recording UI
+
+Voice interactions should feel:
+
+* native iPhone quality
+* smooth
+* responsive
+* premium
+
+==================================================
+TOP PRIORITY 4: NAVBAR FIX
+==========================
+
+Bottom navbar still has alignment problems.
+
+Fix:
+
+* navbar height
+* safe area spacing
+* iPhone bottom inset
+* icon alignment
+* active tab indicator position
+* floating circle alignment
+* responsive scaling
+
+The active indicator MUST:
+
+* align perfectly
+* animate smoothly
+* stay centered correctly
+
+Navbar should feel:
+
+* native iOS tab bar
+* premium floating glass navigation
+
+==================================================
+TOP PRIORITY 5: PREMIUM FEATURE ACCESS UX
+=========================================
+
+IMPORTANT:
+DO NOT block pages anymore.
+
+Users MUST:
+
+* enter lessons
+* enter simulator
+* browse features
+
+BUT:
+when trying to USE locked premium actions:
+
+SHOW:
+
+* centered premium popup
+* elegant glass modal
+* soft blur background
+* smooth appearance animation
+* subtle shake animation
+* mobile vibration
+
+==================================================
+POPUP CONTENT
+=============
+
+Message:
+"Your account requires activation"
+
+Button:
+"Open Subscription"
+
+Button must redirect directly to:
+Settings → Subscription
+
+==================================================
+POPUP DESIGN
+============
+
+Popup should feel:
+
+* premium Apple modal
+* liquid glass
+* elegant
+* immersive
+* futuristic
+
+==================================================
+FINAL VALIDATION
+================
+
+Verify ALL:
+
+✅ iOS 26 polish massively improved
+✅ glassmorphism upgraded
+✅ animations upgraded
+✅ premium lighting added
+✅ buttons improved
+✅ sound effects improved
+✅ lessons page massively expanded
+✅ educational visuals added
+✅ storytelling system added
+✅ quizzes improved
+✅ personalized learning added
+✅ guide AI improved
+✅ voice messages fixed
+✅ navbar fixed perfectly
+✅ premium popup implemented
+✅ popup redirects correctly
+✅ same app identity preserved
+✅ no redesign regression
+
+DO NOT redesign the app.
+
+ONLY perfect and deepen the experience professionally.

@@ -1,0 +1,139 @@
+You are a senior full-stack engineer.
+
+The app is working, but some features are incomplete or poorly implemented.
+
+Your job is to IMPROVE and FIX them WITHOUT changing UI design.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT change UI design
+- DO NOT change layout or structure
+- ONLY enhance logic and content
+- Keep same visual identity
+
+========================
+📚 TASK 1: LESSONS PAGE IMPROVEMENT
+========================
+
+Enhance lessons page:
+
+1. Add "Suggested Exams" section:
+- Suggest exams based on completed lessons
+
+2. Keep mandatory exam system:
+- After every 5 new lessons → user must pass exam
+
+3. Add:
+- progress tracking (per lesson)
+- completion indicators
+
+========================
+🧪 TASK 2: EXAM SYSTEM FIX
+========================
+
+- Ensure exam triggers correctly every 5 lessons
+- Prevent bypassing exams
+- Save results properly
+
+========================
+📈 TASK 3: SIMULATOR UPGRADE
+========================
+
+Remove:
+- easy / hard modes
+
+Add:
+
+- realistic trading simulation logic (demo mode)
+- dynamic behavior (market changes simulation)
+- more detailed interaction
+- better feedback after actions
+
+IMPORTANT:
+- Keep SAME UI style
+- Only improve logic behind it
+
+========================
+⚙️ TASK 4: SETTINGS FIXES
+========================
+
+1. Hide user ID from normal users
+- Only visible in admin panel
+
+2. Fix "Forgot password from settings":
+- If user doesn't remember old password:
+  → allow "Forgot Password"
+  → send email code
+  → allow reset password
+
+3. Ensure email change flow is secure and working
+
+========================
+🌙 TASK 5: DARK MODE FIX (CRITICAL)
+========================
+
+Current dark mode is broken → FIX it completely:
+
+Requirements:
+
+- Apply dark mode to ALL pages
+- Fix incorrect colors
+- Ensure readability (text vs background)
+- No UI breaking
+
+Implementation:
+
+- Use consistent theme system
+- Only change colors (NOT layout)
+- Fix all components (chat, lessons, settings, simulator)
+
+========================
+👨‍💻 TASK 6: ADMIN PANEL IMPROVEMENT
+========================
+
+Add advanced monitoring:
+
+1. User activity history:
+- track:
+  - login attempts
+  - password changes
+  - email changes
+  - activation events
+
+2. Display timeline per user:
+- chronological activity log
+
+3. Add:
+- subscription history (when activated, expired)
+
+========================
+🔐 TASK 7: SECURITY LOGGING
+========================
+
+- Log suspicious behavior:
+  - multiple failed login attempts
+  - repeated email/password changes
+
+- Store logs in database
+
+========================
+📊 TASK 8: GENERAL IMPROVEMENTS
+========================
+
+- Fix any remaining bugs
+- Improve stability
+- Ensure no broken flows
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. List all improvements made
+2. Confirm no UI changes
+3. Confirm:
+   - exams working
+   - simulator improved
+   - dark mode fixed
+   - settings working
+   - admin logs working

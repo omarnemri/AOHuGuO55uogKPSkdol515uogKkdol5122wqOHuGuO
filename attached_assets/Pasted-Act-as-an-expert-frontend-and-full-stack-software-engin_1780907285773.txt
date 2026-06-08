@@ -1,0 +1,35 @@
+Act as an expert frontend and full-stack software engineer. Your exclusive task is to strictly restore the exact visual structure, layout labels, and functional components of the "Inventory" and "Orders Hub" pages, merging them sequentially into one single page named "Inventory". Do not use any placeholder summaries; use the exact layout block structure below:
+
+### 1. Unified Inventory Page Architecture
+Ensure that the navigation button name in the bottom navbar remains strictly "Inventory". The entire content must live in a single scrollable container matching this exact layout verbatim:
+
+#### TOP HALF: Inventory Component Structure
+- Header Level: Display "Inventory"
+- Sub-Header Line: "Products" and a dynamic structural trigger button labeled "+ Product"
+- Metric Badges Row (Horizontal List Layout):
+  * [Stock] -> Value: 150
+  * [Sold] -> Value: 0
+  * [Active] -> Value: 2
+  * [Margin] -> Value: 0.0%
+  * [Flat Shipping Fee] -> Value: 8 DT | Provide an inline text trigger saying "Edit"
+- Product Render Cards:
+  * Card 1: Title: "t-shirt" | Category Tag: "clothing" | Main Price Text: "80.00 DT" | Meta-Data Grid: "Cost: 8.00 DT" and "Stock: 90" | Action Triggers: Include active text buttons labeled "Edit" and "Delete".
+  * Card 2: Title: "air force" | Category Tag: "clothing" | Main Price Text: "80.00 DT" | Meta-Data Grid: "Cost: 8.00 DT" and "Stock: 60" | Action Triggers: Include active text buttons labeled "Edit" and "Delete".
+- Bottom Dropdown Trigger Element: An accordion banner labeled "Bundle Rules & Discounts — Add automatic discounts ▼"
+
+#### BOTTOM HALF: Orders Hub Component Structure (Appended Directly Below)
+- Section Break Label: "Orders Hub"
+- Sub-Header Line: "Orders" and an action trigger button labeled "+ Order"
+- Top Tracker Badges Layout (Dynamic Counter Rows):
+  * [Pending] -> Value: 2
+  * [Processing] -> Value: 0
+  * [Delivered] -> Value: 0
+- Horizontal Tab Segment Controls: Provide exactly three interactive sub-tabs: [Pending] | [Processing] | [Delivered]
+- Incoming Customer Record Cards (Rendered cleanly under the Pending tab view):
+  * Order Record #2: Customer Name: "Aziz Nemri" | Active Phone Number: "+216 80 648 802" | Total Pricing Badge: "278.00 DT" | Custom Meta ID: "#2" | Route Description Details: "1 item — القيروان" | Timestamp Logs: "Jun 7, 05:16 AM" | Operational Action Button Element: "Confirm & Send to Shipping →"
+  * Order Record #1: Customer Name: "Aziz Nemri" | Active Phone Number: "+216 90 818 902" | Total Pricing Badge: "88.00 DT" | Custom Meta ID: "#1" | Route Description Details: "1 item — تونس العاصمة" | Timestamp Logs: "Jun 7, 05:15 AM" | Operational Action Button Element: "Confirm & Send to Shipping →"
+
+### 2. Guardrails
+- Ensure all numbers and text fields are strictly editable via their respective controller scripts.
+- Ensure the structural alignment matches the layout block tags precisely as detailed.
+- Do not let the layout break the monochromatic style constraints.

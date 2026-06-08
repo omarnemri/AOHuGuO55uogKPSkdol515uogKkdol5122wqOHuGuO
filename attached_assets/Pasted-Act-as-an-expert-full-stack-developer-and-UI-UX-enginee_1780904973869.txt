@@ -1,0 +1,16 @@
+Act as an expert full-stack developer and UI/UX engineer. We need to perform a precise recovery refactor on specific page structures, logic bugs, and persistent data placeholders. Execute these exact corrections directly into the code:
+
+### 1. RESTORE ORIGINAL INVENTORY LAYOUT & MERGE ORDERS
+- Revert Inventory UI Structure: Revert the "Inventory" page design back to its pristine, original visual structure (exact table formats, asset layout wrappers, list elements, cards, and custom CSS padding matching the initial design).
+- In-Page Orders Append: Do NOT delete or modify this recovered design. Simply append the complete Orders Hub pipeline (comprising the tab selectors for [Pending], [Processing], [Delivered] and the customer data cards) directly beneath the original inventory tables inside the exact same scrollable page container. Both features must live sequentially on the "Inventory" page.
+
+### 2. CONDITIONAL SUBSCRIPTION & ACTIVATION KEY UI BUG FIX
+- Post-Activation Interface State: Fix the logic inside the Settings and Subscription handling views. Currently, when an account status updates to "Active" (Redeemed/Activated), the input entry field for "Enter Activation Key" and the "I have an activation key" button remain persistently visible on the screen.
+- Bug Fix Directive: Implement a strict conditional state rendering rule. If the user account state is active/verified, completely hide, remove, and unmount the Activation Key input text elements and submission forms from the settings UI layer entirely. Replace it only with a clean, un-editable premium badge displaying the subscription details (e.g., "Active Plan" with a subtle green success indicator).
+
+### 3. TOTAL RADICAL PURGE OF LINGERING TRADING LESSONS & DATA STATES
+The application is 100% an E-commerce platform ("Velora"), yet the sub-content, text files, and evaluation datasets are completely flooded with trading information. Completely strip out and overwrite these states:
+- Erase Terms & Text: Delete all traces of "Stop Loss", "Take Profit", "Risk management and capital preservation", "R:R", "Leverage math", "Pip", "Confluence", "Pullback", "Support", "Resistance", "FOMO", and "Paul Tudor Jones".
+- Rewrite Learning Engine & Quizzes: Rewrite the entire dynamic course rendering matrix and dynamic quiz generation models. The educational portal must strictly generate contextual online retail problem scenarios, product sourcing methodologies, conversion funnel tracking, Meta Ads scaling frameworks, fulfillment workflows, and ROAS optimization math. Ensure that clicking any lesson topic triggers an e-commerce retail lesson, NOT a trading module.
+
+Double-check the compiled file structures, verify page routes, and execute the clean state updates immediately.

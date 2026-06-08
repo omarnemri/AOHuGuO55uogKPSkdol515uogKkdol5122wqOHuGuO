@@ -1,0 +1,57 @@
+Act as an expert full-stack developer. I have loaded my previous AI Trading project into this repository. Your task is to completely refactor the application's content, logic, and features from "AI Trading" to an "E-commerce Automation & Free Trade (Tijara 7ora) Platform" called "Velora".
+
+CRITICAL RULE: You must preserve the exact UI/UX design, color palette, premium rounded corner layouts, typography, and minimalist spacing from the original project. Do not break the current visual theme; only upgrade and replace the features as described below.
+
+### 1. Global Updates & Feature Changes:
+- Replace all financial/trading data (e.g., Forex, Gold, Crypto, EUR/USD charts) with E-commerce and product metrics.
+- Modify the background or account indicator to support an Active/Inactive status.
+
+### 2. Authentication & Activation Flow:
+- Unactivated accounts must be locked from accessing features. 
+- In the Support Chat, the user can request an activation key. The chat (or admin panel logic) provides Tunisian payment methods: Flouci, Bank Transfer, and D17.
+- Users upload a proof of payment screenshot. Once approved in the Admin Panel, a unique key is generated and sent via chat.
+- Security Guardrail: In the Admin Panel, add a search function for activation keys. If a user claims a key doesn't work, the system checks if it has already been redeemed on another account to prevent duplicate account registration.
+
+### 3. API & AI Automation Integration:
+- Support chat must include a guide showing users how to paste their Instagram API credentials (Access Tokens / Page ID).
+- Instagram AI Chatbot Closer: Implement/simulate an AI agent that automatically handles Instagram DMs. It chats naturally, takes customer orders (Name, Phone, Shipping Address), calculates total costs for multiple products, adds delivery fees, and automatically pushes the confirmed order to the app.
+
+### 4. Page-by-Page Upgrades (Maintaining Original Layouts):
+
+#### A. Home Page:
+- Keep the top row cards but change text to: Box 1: [Days: 0 streak], Box 2: [Orders: 0/300 done], Box 3: [Score: 0% correct].
+- "Market Week" Block -> Rename to "Trending Products" (Live tag). Items: 
+  * Oversized T-shirts | 26.32 DT | +6.26%
+  * Baggy Pants | 50.36 DT | +10.43%
+  * Classic Shoes | 85.32 DT | +25.51%
+- "Today's Opportunity" Block -> Update daily tip to: "Market calm — analysis shows high engagement on reels tonight. Good time to launch ad campaigns."
+- "Performance Analytics" Block -> Change metrics from trading charts to: Conversion Rate, ROI, and Cart Abandonment.
+- "Tip of the Day" -> Change text to focus on customer retention and after-sales service strategies.
+- "Market Watch" -> Rename to "Supply Chain & Logistics Watch". Content: "Local delivery companies reporting peak season delays. Adjust delivery timeframes to 48h-72h." 
+- Opportunities Sub-box: "Niche clothing items are scaling fast this week due to upcoming seasonal changes."
+- "Learning Progress" Tracker -> Keep original styling but track E-commerce progress (0/50 lessons).
+- Quick Access Grid (2x2) -> Links to: Lessons (Learn + Practice), Orders (Client's orders), AI Guide (Ask anything), Settings.
+
+#### B. Lessons Page:
+- Keep the current design with Toggle Tabs [Lessons] | [History] and the dark [Continue] button.
+- Change the learning module card titles to:
+  1. E-commerce Scenarios & Customer Psychology (0/10 done)
+  2. Digital Marketing & Meta Ads Fundamentals (0/15 done)
+  3. ROI & P&L Calculation for E-commerce (0/10 done)
+  4. Product Sourcing & Supplier Negotiation (0/8 done)
+  5. Store Optimization & Funnel Conversion (0/7 done)
+
+#### C. Orders Page (Replacing the old Trading Simulator Page):
+- Use the exact same layout as the simulator/history logs but convert it into an "Orders Hub".
+- Toggle Tabs: [Pending] | [Confirmed] | [Shipped].
+- Order Card Template: Display Customer Name & Phone, Items ordered (e.g., 2x Oversized T-shirt - Black - L), Total Price (Products + Shipping), Delivery Address/Governorate, and a soft green badge saying "[Confirmed by AI]".
+
+#### D. AI Guide Page:
+- Convert the old chat assistant into an AI E-commerce Guide.
+- Quick topic shortcut chips at the top: [Meta Ads Setup], [Sourcing from Wholesale], [Dealing with Returns], [Closing Deals via DM], [Copywriting for Products], [Shipping Company Rates].
+
+#### E. Settings Page:
+- Add an extra configuration section for "Instagram API Connection" status and input fields.
+- Keep Account Settings, Language, and Dark Mode toggles exactly as they are.
+
+Review the existing code fully, then perform the refactor cleanly while respecting our premium minimalist UI theme.

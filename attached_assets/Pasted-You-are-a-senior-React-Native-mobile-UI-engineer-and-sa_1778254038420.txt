@@ -1,0 +1,112 @@
+You are a senior React Native mobile UI engineer and safe-area specialist.
+
+The app is NOW converted into a mobile application, BUT there are still mobile UI issues that MUST be fixed WITHOUT changing the design.
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* redesign navbar
+* change app style
+* modify layout structure
+* replace components
+* change colors
+* change spacing globally
+
+KEEP:
+
+* exact same UI
+* exact same design
+* exact same visual identity
+
+ONLY:
+
+* fix mobile safe-area problems
+* improve mobile positioning
+* improve mobile UX
+
+==================================================
+MAIN ISSUE — BOTTOM NAVBAR
+==========================
+
+The bottom navigation bar is TOO LOW on iPhone devices.
+
+The rounded iPhone edges and home indicator are covering parts of the navbar.
+
+Fix this professionally.
+
+==================================================
+REQUIRED FIX
+============
+
+Move the bottom navbar SLIGHTLY UPWARD using proper mobile safe-area handling.
+
+Requirements:
+
+* navbar must stay visually identical
+* keep same size/style
+* keep same blur/background
+* keep same animations
+
+BUT:
+
+* add bottom safe spacing
+* support iPhone safe areas
+* support Android gesture navigation
+* prevent navbar from touching screen edges
+
+==================================================
+TECHNICAL REQUIREMENTS
+======================
+
+Use:
+
+* react-native-safe-area-context
+* SafeAreaView
+* proper bottom inset handling
+
+Ensure:
+
+* navbar position adapts dynamically
+* no overlap with iPhone home indicator
+* smooth transitions
+* no visual glitches
+
+==================================================
+ALSO FIX
+========
+
+1. Top safe area:
+
+* content should not hide behind notch/status bar
+
+2. Scroll behavior:
+
+* smoother scrolling
+* no cut content
+
+3. Keyboard behavior:
+
+* keyboard should not overlap inputs
+
+==================================================
+IMPORTANT
+=========
+
+DO NOT redesign anything.
+
+This is ONLY a mobile spacing/safe-area fix.
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+Confirm:
+
+* bottom navbar moved upward correctly
+* iPhone safe areas fixed
+* Android gesture navigation fixed
+* top notch spacing fixed
+* no UI redesign happened

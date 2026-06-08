@@ -1,0 +1,190 @@
+You are a senior backend/payment engineer.
+
+The project was moved to a NEW account.
+
+Some core systems stopped working after migration.
+
+Your job is to FULLY reconnect and FIX:
+
+* Gmail email delivery
+* verification codes
+* Stripe card payments
+* activation flow
+* backend integrations
+
+DO NOT redesign the UI.
+DO NOT change app structure.
+ONLY fix integrations and reliability.
+
+==================================================
+TASK 1: FIX GMAIL EMAIL SYSTEM
+==============================
+
+The email verification system is broken after migration.
+
+Reconnect Gmail SMTP completely using:
+
+Environment variables:
+
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+
+Requirements:
+
+* use Nodemailer correctly
+* secure SMTP transport
+* proper async handling
+* retry logic
+* timeout handling
+* detailed backend logging
+
+Fix ALL email flows:
+
+1. Signup verification code
+2. Forgot password OTP
+3. Email change verification
+4. Subscription notifications
+5. Activation confirmations
+
+==================================================
+EMAIL REQUIREMENTS
+==================
+
+Verification codes must:
+
+* always arrive correctly
+* have expiration timers
+* be stored securely
+* invalidate after usage
+* support resend cooldown
+
+Email design:
+
+* premium
+* clean
+* no emojis
+* Apple-like minimal style
+* mobile responsive
+
+==================================================
+TASK 2: FIX STRIPE CARD PAYMENT
+===============================
+
+Stripe stopped working after migration.
+
+Reconnect Stripe properly using:
+
+* STRIPE_SECRET_KEY
+* STRIPE_WEBHOOK_SECRET
+
+IMPORTANT:
+NEVER use publishable key server-side.
+
+==================================================
+REQUIRED PAYMENT FLOW
+=====================
+
+1. User selects:
+
+* Bank Card
+
+2. System opens Stripe Checkout
+
+3. User pays
+
+4. Stripe webhook verifies payment
+
+5. Subscription activates instantly
+
+6. Database updates automatically
+
+==================================================
+FIX ALL CURRENT STRIPE ISSUES
+=============================
+
+Fix:
+
+* invalid API key usage
+* checkout session creation
+* webhook verification
+* payment confirmation
+* redirect URLs
+* mobile compatibility
+* failed payment handling
+* duplicate payment prevention
+
+==================================================
+TASK 3: ACTIVATION SYSTEM
+=========================
+
+After successful payment:
+
+Automatically:
+
+* activate account
+* update subscription expiration
+* create payment record
+* refresh user subscription state
+
+If payment fails:
+
+* show elegant error
+* allow retry
+* never activate incorrectly
+
+==================================================
+TASK 4: DATABASE RECONNECTION
+=============================
+
+After migration ensure:
+
+* PostgreSQL reconnects correctly
+* all tables exist
+* payment tables work
+* email code tables work
+* subscriptions persist correctly
+
+Ensure:
+
+* no missing migrations
+* no broken schema
+* no localhost references
+
+==================================================
+TASK 5: ERROR HANDLING & LOGGING
+================================
+
+Add strong logging for:
+
+* Stripe errors
+* Gmail SMTP errors
+* webhook failures
+* database failures
+* expired OTP attempts
+
+All APIs must:
+
+* return valid JSON
+* never crash frontend
+* show clean error messages
+
+==================================================
+FINAL VALIDATION
+================
+
+Verify and confirm:
+
+✅ Gmail emails arrive correctly
+✅ OTP codes work
+✅ Forgot password works
+✅ Email verification works
+✅ Stripe card payment works
+✅ Subscription activates instantly
+✅ Webhooks verified correctly
+✅ Database connected
+✅ No fake responses
+✅ No localhost references
+✅ No broken APIs
+
+DO NOT redesign the app.
+ONLY reconnect and stabilize the systems professionally.

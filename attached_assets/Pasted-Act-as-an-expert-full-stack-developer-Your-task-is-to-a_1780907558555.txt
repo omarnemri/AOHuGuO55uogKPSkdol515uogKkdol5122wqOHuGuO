@@ -1,0 +1,33 @@
+Act as an expert full-stack developer. Your task is to apply critical programmatic logic and absolute content replacements for the Lessons page and the Secure Access system. Implement these exact features immediately:
+
+### 1. LESSONS PAGE: TOTAL E-COMMERCE CONVERSION
+Completely scrub all remnants of stock/crypto trading from the Lessons page database and view states. Overwrite them with authentic online commerce content matching this exact blueprint:
+
+#### A. Key Terms Section Replacement:
+Wipe out "Stop Loss", "Take Profit", "R:R", "Leverage", "Pip", "Confluence", "Pullback", "Support", "Resistance", and "FOMO". Replace them with these exact 5 e-commerce terms:
+- **ROAS (Return on Ad Spend):** Total revenue generated divided by targeted marketing costs.
+- **Pixel Tracking:** A code snippet used to track customer behavior patterns on retail landing pages.
+- **Sourcing Rate:** The baseline product unit manufacturing or purchase cost from wholesale suppliers.
+- **Fulfillment:** The operational cycle of verifying, packaging, and dispatching items to local couriers.
+- **Cost Per Purchase (CPP):** The exact marketing budget spent to close one single unique client deal.
+
+#### B. Topics Engine Overhaul:
+Ensure that clicking any of these units triggers specialized E-commerce content, NOT trading scenarios or chart metrics:
+1. "E-commerce Scenario" | "Real market scenarios — master situational response" | Tag: "New" | Progress: "0/48"
+2. "Risk Management & Supply Chain" | "Stock optimization and capital preservation" | Tag: "New" | Progress: "0/18"
+3. "P&L Calculation" | "Retail P&L matrix, margins, and shipping arithmetic" | Tag: "New" | Progress: "0/18"
+4. "Market Decision" | "Scaling Meta ads, launching budgets, and funnel optimization" | Tag: "New" | Progress: "0/21"
+5. "Chart Reading for Sales Trends" | "Tracking customer retention, drop rates, and conversion metrics" | Tag: "New" | Progress: "0/21"
+
+#### C. Quote of the Day:
+- Remove Paul Tudor Jones and any trading-discipline quotes. Replace it with an authentic e-commerce scaling strategy line focused on customer retention and digital trade optimization.
+
+### 2. SECURE PASSCODE (PIN LOCK) ACCESS WORKFLOW
+Fix the authentication persistence and security gateway layer to operate with this exact lifecycle:
+
+- **Session Persistence:** Once a user performs a standard account Login for the first time, save their authentication state. They must NOT be forced to enter their full username and password every time they re-open the web application.
+- **The PIN / Face ID Lock Gateway:** If the user has configured a secure passcode inside Settings, whenever they open the application with an active background session, immediately intercept the route and display a premium modal overlay or locked splash screen before rendering the Home Page.
+- **Unlock Mechanics:** The user must enter their personal 6-digit or 8-digit PIN or authenticate via simulated Face ID directly on this intercept screen to unlock dashboard access.
+- **Switch Account Option:** On this identical PIN lock access screen, provide a highly visible alternative action button labeled: "Log into another account" or "Switch Account". Clicking this button completely clears the active local storage session, unmounts the PIN lock screen, and redirects the user directly back to the main baseline Login/Signup page to let them sign into a different profile.
+
+Verify the conditional layout routing, compile the full content migrations cleanly, and ensure the premium theme rendering remains completely intact.

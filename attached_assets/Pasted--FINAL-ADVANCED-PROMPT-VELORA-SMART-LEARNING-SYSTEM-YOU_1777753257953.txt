@@ -1,0 +1,208 @@
+🚨 FINAL ADVANCED PROMPT – VELORA SMART LEARNING SYSTEM
+
+YOU MUST IMPLEMENT A STRUCTURED EDUCATION SYSTEM. NOT RANDOM QUESTIONS.
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 CORE LEARNING SYSTEM (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+Replace simple questions with REAL LESSONS + PRACTICAL EXERCISES.
+
+Each lesson must be like a math/logic exercise (NOT simple QCM).
+
+LESSON STRUCTURE:
+
+1. Explanation (clear and deep)
+2. Example from real market
+3. Practical problem (calculation / decision)
+4. User must THINK and answer
+5. AI corrects and explains step-by-step
+
+━━━━━━━━━━━━━━━━━━━━
+📚 LESSON + EXERCISE SYSTEM
+
+AI must generate lessons like:
+
+Example:
+
+"You have $100 capital with 1:100 leverage.
+Gold moved -0.43%.
+
+Calculate:
+
+* potential loss
+* what happens if no stop loss
+* what is the correct decision?"
+
+User must:
+
+* calculate
+* think
+* answer
+
+AI must:
+
+* correct mistakes
+* explain calculations
+* teach reasoning
+
+NO SIMPLE MULTIPLE CHOICE ONLY.
+
+━━━━━━━━━━━━━━━━━━━━
+📈 LEVEL SYSTEM (VERY IMPORTANT)
+
+User must NOT start randomly.
+
+ON FIRST LOGIN:
+
+Ask user:
+
+1. Beginner (no experience)
+2. Medium level
+3. Advanced
+
+OR:
+
+Give placement test:
+
+* few questions
+* detect level automatically
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 ADAPTIVE AI LEARNING
+
+AI MUST:
+
+* start from user level
+* increase difficulty gradually
+* adapt lessons to user progress
+* track mistakes and improve weak areas
+
+━━━━━━━━━━━━━━━━━━━━
+📊 LESSON PROGRESSION
+
+Lessons must be progressive:
+
+LEVEL 1:
+
+* basics
+* simple calculations
+
+LEVEL 2:
+
+* market behavior
+* simple scenarios
+
+LEVEL 3:
+
+* risk management
+* leverage understanding
+
+LEVEL 4:
+
+* advanced scenarios
+* strategy thinking
+
+LEVEL 5:
+
+* professional trader logic
+
+━━━━━━━━━━━━━━━━━━━━
+🏠 HOME PAGE (IMPORTANT)
+
+Home page MUST NOT be empty.
+
+It must include:
+
+* Daily trading tip
+
+* Market insight (example: EUR/USD movement)
+
+* Important note:
+  "السوق اليوم فيه تقلب عالي"
+
+* Simple analysis:
+  "الذهب قاعد يطلع بسبب..."
+
+* Section:
+  "نصيحة اليوم"
+  "ملاحظة السوق"
+  "فرص ممكنة"
+
+ALL in Tunisian Arabic.
+
+━━━━━━━━━━━━━━━━━━━━
+📊 DYNAMIC CONTENT
+
+AI must update home content regularly:
+
+* market observations
+* trading advice
+* useful insights
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 LOGIN PAGE IMPROVEMENT
+
+Add user count display:
+
+* Show:
+  "أكثر من 2300 مستخدم يستعمل Velora"
+
+* Number starts from 2300 and increases slightly over time
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 LANGUAGE SETTINGS
+
+In settings page:
+
+User can choose:
+
+* Tunisian Arabic (default)
+* English
+
+AI must adapt language accordingly
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI BEHAVIOR
+
+AI must:
+
+* teach like real teacher
+* explain deeply
+* give exercises
+* correct mistakes
+* NEVER be superficial
+
+━━━━━━━━━━━━━━━━━━━━
+📊 SIMULATOR IMPROVEMENT
+
+Simulator must be integrated into lessons:
+
+* each lesson includes real scenario
+* user interacts with market situation
+* AI evaluates decision
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 UI RULES (KEEP EXISTING STYLE)
+
+* Keep Apple iOS style
+* keep light mode
+* keep glass buttons
+* keep clean UI
+
+DO NOT break UI.
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Transform the app into a REAL learning platform:
+
+✔ lessons + exercises (not random questions)
+✔ adaptive AI learning
+✔ structured progression
+✔ useful home page content
+✔ professional trading education
+✔ user feels real improvement
+
+THIS IS NOT A QUIZ APP.
+THIS IS A PROFESSIONAL LEARNING PLATFORM.

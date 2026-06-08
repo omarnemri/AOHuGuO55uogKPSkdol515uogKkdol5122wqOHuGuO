@@ -1,0 +1,126 @@
+You are a senior full-stack engineer.
+
+The project was moved to a new account and everything is now broken.
+
+You must RECONNECT and RESTORE the entire system.
+
+========================
+🚨 CRITICAL CONTEXT
+========================
+
+- Database is no longer connected
+- Environment variables (secrets) are missing
+- OpenAI API is not working
+- Email system is not working
+- Activation key system is broken
+- Admin system not working
+
+========================
+🎯 TASK 1: DATABASE RECONNECTION
+========================
+
+- Detect database configuration
+- Reconnect to PostgreSQL (Neon or other)
+- If missing, recreate schema:
+
+Tables required:
+1. users
+2. activation_keys
+3. email_codes
+4. support_messages
+5. ai_conversations
+
+Ensure:
+- proper relations (user_id)
+- timestamps
+- data isolation
+
+========================
+🔐 TASK 2: ENV VARIABLES SETUP
+========================
+
+Use environment variables:
+
+- DATABASE_URL
+- OPENAI_API_KEY
+- GMAIL_USER
+- GMAIL_APP_PASSWORD
+- SESSION_SECRET
+
+Ensure:
+- backend reads them correctly
+- no hardcoded secrets
+
+========================
+🤖 TASK 3: FIX AI
+========================
+
+- Reconnect OpenAI API
+- Remove localhost URLs
+- Use OPENAI_API_KEY from env
+
+Ensure:
+- AI chat works again
+- each user has isolated conversations
+
+========================
+📧 TASK 4: EMAIL SYSTEM RESTORE
+========================
+
+- Rebuild email system with nodemailer
+- Use Gmail SMTP
+
+Features:
+- send verification code
+- password reset
+- subscription notifications
+
+========================
+🔑 TASK 5: ACTIVATION KEY SYSTEM
+========================
+
+- Restore activation key system
+- Ensure:
+  - keys stored in DB
+  - single-use
+  - activate subscription
+
+========================
+👨‍💻 TASK 6: ADMIN SYSTEM
+========================
+
+- Ensure admin role works
+- Create /admin route
+- Admin can:
+  - view users
+  - generate keys
+  - view support chats
+  - reply to users
+
+========================
+💬 TASK 7: SUPPORT CHAT
+========================
+
+- Restore real chat system (NOT AI)
+- Link messages to user_id
+- Ensure:
+  - users see only their messages
+  - admin sees all
+
+========================
+📱 TASK 8: FIX MOBILE APP
+========================
+
+- Fix WebView issues
+- Remove reload loops
+- Ensure app loads correctly
+
+========================
+📋 OUTPUT
+========================
+
+1. Show database schema
+2. Show env variables needed
+3. Confirm AI works
+4. Confirm email works
+5. Confirm admin panel works

@@ -1,0 +1,402 @@
+You are a senior Apple-level product designer, iOS interaction engineer, motion designer, and frontend architect.
+
+The app already exists.
+
+Your mission is NOT to redesign it.
+
+Your mission is to TRANSFORM the EXISTING app into a PREMIUM iOS 26 QUALITY EXPERIENCE while preserving:
+
+* the current structure
+* the navigation
+* the feature architecture
+* the app identity
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* rebuild layouts from scratch
+* replace navigation structure
+* change app flow
+* remove existing features
+
+DO:
+
+* massively improve polish
+* improve motion
+* improve depth
+* improve elegance
+* improve responsiveness
+* improve premium feeling
+
+The final result must feel like:
+
+* Apple first-party software
+* iOS 26
+* VisionOS-inspired depth
+* ultra-premium fintech app
+
+==================================================
+TASK 1: TRUE iOS 26 VISUAL SYSTEM
+=================================
+
+Transform the entire UI into a REAL iOS-quality interface.
+
+==================================================
+APPLE-STYLE DESIGN LANGUAGE
+===========================
+
+Implement:
+
+1. Glassmorphism:
+
+* liquid glass surfaces
+* layered transparency
+* frosted blur
+* subtle reflections
+* adaptive transparency based on dark/light mode
+
+2. Depth system:
+
+* floating cards
+* layered UI
+* soft shadows
+* depth hierarchy
+* spatial feeling
+
+3. Premium borders:
+
+* soft translucent borders
+* subtle inner glow
+* elegant edge lighting
+
+4. Typography:
+
+* Apple-style hierarchy
+* large premium titles
+* refined spacing
+* elegant font scaling
+* smooth readability
+
+5. Layout spacing:
+
+* perfect alignment
+* premium whitespace
+* breathing room
+* consistent padding system
+
+==================================================
+TASK 2: iOS 26 MOTION SYSTEM
+============================
+
+The app currently feels static.
+
+Add COMPLETE premium motion design.
+
+==================================================
+ANIMATIONS REQUIRED
+===================
+
+1. Page transitions:
+
+* smooth fade
+* liquid slide
+* layered motion
+* inertia feel
+
+2. Button interactions:
+
+* soft press animation
+* subtle scale effect
+* spring physics
+* smooth release animation
+
+3. Cards:
+
+* floating hover effect
+* depth shift
+* glow response
+
+4. Modals:
+
+* liquid appearance
+* blur expansion
+* smooth entrance/exit
+
+5. Navigation:
+
+* smooth tab transitions
+* premium indicator movement
+* Apple-like fluidity
+
+==================================================
+TASK 3: SOUND EFFECT SYSTEM
+===========================
+
+Add Apple-style interaction sounds.
+
+Requirements:
+
+* subtle premium sounds
+* soft clicks
+* elegant UI feedback
+* modern iOS feel
+
+Add sounds to:
+
+* buttons
+* toggles
+* modal open/close
+* navigation tabs
+* successful actions
+* activation success
+* notifications
+
+IMPORTANT:
+
+* sounds must be VERY subtle
+* no cheap gaming sounds
+* no loud effects
+* realistic Apple ecosystem feel
+
+==================================================
+TASK 4: BUTTON SYSTEM REBUILD
+=============================
+
+Current buttons are not premium enough.
+
+Upgrade ALL buttons globally.
+
+Requirements:
+
+* glass buttons
+* liquid reflections
+* smooth hover states
+* elegant transparency
+* premium shadows
+* iOS tactile feel
+
+Interactions:
+
+* press depth
+* glow feedback
+* animated highlights
+* smooth transitions
+
+==================================================
+TASK 5: DARK MODE PERFECTION
+============================
+
+Dark mode MUST become flawless.
+
+Fix:
+
+* inconsistent backgrounds
+* mixed white/black areas
+* incorrect transparency
+* lesson page issues
+* navbar issues
+* popup issues
+* simulator issues
+
+Dark mode should feel:
+
+* cinematic
+* deep black
+* elegant graphite
+* premium OLED experience
+
+==================================================
+TASK 6: PREMIUM SUBSCRIPTION PAGE
+=================================
+
+DO NOT remove subscription plans.
+
+Instead:
+REBUILD them professionally.
+
+==================================================
+SUBSCRIPTION PAGE REQUIREMENTS
+==============================
+
+Make the subscription section feel like:
+
+* Apple One
+* iCloud+
+* premium App Store subscription UI
+
+Add:
+
+* premium plan cards
+* glassmorphism
+* elegant pricing
+* smooth transitions
+* animated highlights
+* subtle glow
+* premium typography
+
+Plans:
+
+* 1 month
+* 3 months
+* 6 months
+
+Offers:
+
+* premium offer card
+* animated countdown
+* glowing discount badge
+* smooth motion
+
+Payment methods:
+
+* elegant selectors
+* premium interaction states
+
+==================================================
+TASK 7: REMOVE PROFILE PHOTO SYSTEM
+===================================
+
+Remove completely:
+
+* profile photos
+* upload system
+* avatar system
+* image handlers
+
+Cleanly remove:
+
+* frontend UI
+* backend logic
+* database references
+
+Without breaking layout.
+
+==================================================
+TASK 8: GLOBAL PREMIUM POLISH
+=============================
+
+Polish EVERY page:
+
+* lessons
+* simulator
+* guide AI
+* settings
+* onboarding
+* authentication
+* popups
+* support chat
+* admin panel
+
+Everything must feel:
+
+* cohesive
+* ultra-polished
+* expensive
+* immersive
+* futuristic
+
+==================================================
+TASK 9: LESSONS PAGE PREMIUM EXPERIENCE
+=======================================
+
+Lessons should feel like:
+
+* Apple educational experience
+* interactive learning platform
+
+Improve:
+
+* lesson cards
+* progress visuals
+* reading experience
+* smooth transitions
+* visual hierarchy
+* animations
+* interactive elements
+
+Add:
+
+* elegant SVG educational visuals
+* subtle animated learning graphics
+* premium progression system
+
+==================================================
+TASK 10: SIMULATOR PREMIUM EXPERIENCE
+=====================================
+
+Simulator must feel:
+
+* futuristic
+* professional
+* immersive
+* premium trading terminal
+
+Keep SAME structure but improve:
+
+* charts
+* panels
+* transitions
+* controls
+* interactions
+* animations
+* responsiveness
+
+==================================================
+TASK 11: MICROINTERACTIONS
+==========================
+
+Add premium microinteractions everywhere:
+
+* hover responses
+* touch feedback
+* ripple effects
+* glow reactions
+* smooth loading states
+* tactile interactions
+
+The app should FEEL alive.
+
+==================================================
+TASK 12: PERFORMANCE
+====================
+
+Despite all upgrades:
+
+* keep app smooth
+* optimize animations
+* avoid lag
+* preserve responsiveness
+* mobile-first optimization
+
+==================================================
+FINAL VALIDATION
+================
+
+Verify ALL:
+
+✅ iOS 26 aesthetic achieved
+✅ premium glassmorphism added
+✅ Apple-like motion system added
+✅ sound effects working
+✅ premium buttons added
+✅ dark mode perfected
+✅ subscription page upgraded
+✅ profile photo removed
+✅ smooth animations everywhere
+✅ app feels like native iPhone software
+✅ same app identity preserved
+✅ no layout destruction
+✅ no feature regressions
+
+The final result must feel:
+
+* App Store quality
+* Apple-level premium
+* futuristic
+* elegant
+* luxurious
+* fluid
+* highly immersive

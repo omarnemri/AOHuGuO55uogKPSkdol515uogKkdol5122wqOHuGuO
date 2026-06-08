@@ -1,0 +1,140 @@
+You are a senior full-stack developer.
+
+I want to REMOVE the payment system and replace it with a CODE-BASED SUBSCRIPTION SYSTEM.
+
+========================
+🎯 GOAL
+========================
+
+Users will NOT pay inside the app.
+
+Instead:
+- I generate subscription codes manually
+- I sell them externally
+- Users enter the code in the app
+- Code activates subscription for 1 month
+
+========================
+🚨 IMPORTANT RULES
+========================
+
+- Do NOT change UI design
+- Do NOT redesign anything
+- Only add logic and backend features
+
+========================
+🔑 CODE SYSTEM REQUIREMENTS
+========================
+
+1. Create a database table: subscription_codes
+
+Fields:
+- code (string, unique)
+- duration_days (integer, default 30)
+- is_used (boolean, default false)
+- used_by (user_id, nullable)
+- used_at (timestamp, nullable)
+
+2. Code behavior:
+
+- Each code can be used ONLY ONCE
+- After use:
+  - is_used = true
+  - used_by = current user
+  - used_at = now
+
+3. When user enters valid code:
+
+- Activate subscription:
+  - subscription_status = "active"
+  - expiration_date = now + duration_days
+
+========================
+📱 FRONTEND FLOW
+========================
+
+- Add "Enter Code" page or input field in Settings
+
+User flow:
+1. User enters code
+2. Click "Activate"
+3. If valid:
+   - show success message
+   - unlock all features
+
+If invalid:
+   - show error message
+
+========================
+🔐 BACKEND VALIDATION
+========================
+
+When user submits code:
+
+- Check if code exists
+- Check if is_used = false
+
+If valid:
+- mark code as used
+- activate subscription
+
+If invalid:
+- return error
+
+========================
+🔒 ACCESS CONTROL
+========================
+
+User can access features IF:
+- subscription_status = active
+- AND expiration_date > now
+
+Otherwise:
+- block features (AI, lessons, exams)
+
+========================
+🧠 ADMIN FUNCTION (IMPORTANT)
+========================
+
+Create a function to generate codes:
+
+- generateCodes(count)
+
+Each code must be:
+- random
+- secure
+- unique (example: 8–12 characters)
+
+Example format:
+- X7K9P2QW
+- AB12-CD34
+
+========================
+⚙️ SETTINGS PAGE
+========================
+
+- Show:
+  - subscription status
+  - expiration date
+
+- Add:
+  - "Enter Code" button
+
+========================
+🔁 OPTIONAL
+========================
+
+- Allow different code durations:
+  - 7 days
+  - 30 days
+  - 90 days
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Database schema
+2. Code generation function
+3. Code redemption API
+4. Updated subscription logic
+5. Example working code

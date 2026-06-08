@@ -1,0 +1,360 @@
+You are a senior iOS 26 UI engineer, React Native/Expo architect, animation designer, sound UX designer, and educational platform expert.
+
+The last update BROKE multiple parts of the app.
+
+Your job now is to FIX the broken UI and COMPLETE the missing upgrades WITHOUT changing the app identity.
+
+==================================================
+🚨 CRITICAL RULES
+==================================================
+
+DO NOT:
+- redesign the app
+- replace layouts
+- create a new structure
+- change navigation logic
+- remove existing pages
+
+ONLY:
+- FIX broken parts
+- polish the current style
+- improve realism
+- improve spacing
+- improve animations
+- improve sound effects
+- add missing features
+
+KEEP:
+- same app identity
+- same structure
+- same navigation
+- same style direction
+
+==================================================
+🔥 PRIORITY 1 — FIX BROKEN BOTTOM NAVBAR
+==================================================
+
+The bottom navbar is currently BROKEN.
+
+Fix ALL navbar issues:
+
+1. Safe Area:
+- navbar must sit ABOVE iPhone bottom edges
+- add proper bottom safe-area spacing
+- no clipping on iPhone
+
+2. Active indicator:
+- the floating active circle is misplaced
+- fix indicator alignment EXACTLY under active icon/text
+- smooth animation between tabs
+
+3. Responsive layout:
+- icons/text must stay centered on ALL screen sizes
+- no stretching
+- no overflow
+
+4. Visual polish:
+- glassmorphism background
+- transparent blur
+- soft borders
+- iOS 26 style reflections
+- smooth shadows
+- polished transitions
+
+5. Animations:
+- spring animations
+- smooth morphing
+- soft movement
+- professional Apple-like motion
+
+6. Sound effects:
+Current sounds are BAD.
+
+Replace ALL sounds with:
+- subtle soft clicks
+- premium iOS-like taps
+- soft haptic feel
+- no loud sounds
+- no arcade/game sounds
+
+Buttons:
+- soft glass tap
+- tiny vibration
+- subtle pop sound
+
+==================================================
+🔥 PRIORITY 2 — FIX ACTIVATION NOTIFICATION SYSTEM
+==================================================
+
+The current activation restriction system is WRONG.
+
+I DO NOT want blocked pages.
+
+Users MUST:
+- open lessons
+- open simulator
+- open features
+- browse content
+
+BUT:
+when trying to USE premium functionality:
+
+SHOW centered premium popup.
+
+==================================================
+NEW REQUIRED PREMIUM POPUP
+==================================================
+
+Popup must appear:
+- centered
+- animated
+- elegant
+- glassmorphism
+- premium
+
+Animations:
+- smooth scale in
+- soft shake
+- tiny vibration
+- blurred background
+
+Message:
+"Your account requires activation"
+
+Subtitle:
+"Activate your subscription to unlock this feature"
+
+Buttons:
+1. "Go to Subscription"
+2. "Later"
+
+Behavior:
+- "Go to Subscription" → opens Settings > Subscription
+- "Later" → closes popup smoothly
+
+IMPORTANT:
+REMOVE old ugly notification system completely.
+
+==================================================
+🔥 PRIORITY 3 — MASSIVE LESSONS PAGE UPGRADE
+==================================================
+
+The lessons page still feels EMPTY and BASIC.
+
+This page must become the BEST page in the app.
+
+DO NOT redesign.
+EXPAND and ENRICH it massively.
+
+==================================================
+ADD MANY NEW LESSON FEATURES
+==================================================
+
+1. Lesson Dashboard
+Add:
+- progress percentage
+- streak system
+- daily learning target
+- lesson completion stats
+- estimated learning time
+- current level
+
+2. Rich Lesson Content
+Lessons are TOO SHORT.
+
+Make them:
+- detailed
+- professional
+- story-based
+- deeply explained
+
+Add:
+- trading stories
+- market psychology
+- historical examples
+- beginner explanations
+- advanced explanations
+
+3. Interactive Visuals
+DO NOT use internet images.
+
+Create visuals using:
+- CSS
+- SVG
+- gradients
+- animations
+
+Examples:
+- candlestick demos
+- trend examples
+- fake charts
+- support/resistance visuals
+- buy/sell examples
+- RSI examples
+
+4. Practice Blocks
+Inside lessons add:
+- mini quizzes
+- interactive examples
+- prediction questions
+- drag/drop exercises
+- market simulation snippets
+
+5. Better Layout Density
+The page feels empty.
+
+Add:
+- more sections
+- more cards
+- richer lesson blocks
+- expandable explanations
+- insight boxes
+- warning boxes
+- strategy tips
+
+6. Learning Modes
+Add:
+- beginner mode
+- intermediate mode
+- advanced mode
+
+Content changes depending on user level.
+
+7. AI Integration
+Fix Ask AI inside lessons:
+- MUST use real OpenRouter AI
+- MUST answer according to current lesson
+- MUST stop repetitive fake answers
+
+Inject:
+- lesson title
+- lesson content
+- user level
+- current topic
+
+inside AI prompt context.
+
+==================================================
+🔥 PRIORITY 4 — iOS 26 STYLE POLISH
+==================================================
+
+The app STILL does NOT feel premium enough.
+
+Enhance existing style carefully WITHOUT redesigning.
+
+==================================================
+STYLE REQUIREMENTS
+==================================================
+
+1. Glassmorphism:
+- more transparent layers
+- frosted blur
+- elegant reflections
+- premium depth
+
+2. Buttons:
+- glass effect
+- soft gradients
+- tiny reflections
+- smooth press animations
+
+3. Cards:
+- layered glass
+- depth shadows
+- subtle border glow
+
+4. Typography:
+- improve spacing
+- improve hierarchy
+- cleaner alignment
+
+5. Animations:
+- smoother transitions
+- page fade
+- spring movement
+- Apple-like motion curves
+
+6. Backgrounds:
+- subtle gradients
+- animated glow
+- soft moving lights
+
+7. Scroll behavior:
+- smoother momentum
+- polished feel
+
+==================================================
+🔥 PRIORITY 5 — FIX SOUND EFFECTS
+==================================================
+
+Current sounds are LOW QUALITY.
+
+Replace ALL UI sounds with:
+- premium soft iOS-like taps
+- minimal clean clicks
+- elegant subtle feedback
+
+Add:
+- tiny haptic feedback
+- soft interaction sounds
+- premium transitions
+
+NO:
+- loud sounds
+- gaming sounds
+- cheap click effects
+
+==================================================
+🔥 PRIORITY 6 — FIX DARK MODE
+==================================================
+
+Dark mode is STILL inconsistent.
+
+Fix ALL remaining issues:
+
+- navbar
+- lessons
+- cards
+- popups
+- text
+- borders
+- indicators
+- backgrounds
+
+Ensure:
+- no white patches
+- no mixed themes
+- body background updates globally
+- ALL pages match dark mode perfectly
+
+==================================================
+🔥 PRIORITY 7 — PERFORMANCE + STABILITY
+==================================================
+
+Optimize:
+- animations
+- rendering
+- transitions
+- memory usage
+
+Ensure:
+- no lag
+- no broken navigation
+- no UI jumping
+- no overflow
+- no clipped elements
+
+==================================================
+FINAL REQUIRED OUTPUT
+==================================================
+
+1. Fix navbar completely
+2. Replace old premium notification system
+3. Add MANY new features to lessons page
+4. Improve iOS 26 style massively
+5. Replace sound effects professionally
+6. Fix dark mode completely
+7. Keep SAME app identity
+8. NO redesign
+9. NO broken layouts
+10. Ensure premium polished result

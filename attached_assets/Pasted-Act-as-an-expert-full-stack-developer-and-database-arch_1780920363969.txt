@@ -1,0 +1,20 @@
+Act as an expert full-stack developer and database architect. We have a CRITICAL security and data isolation bug: product data, stock metrics, and incoming orders are bleeding across separate user accounts. When a new user registers and logs in, they can see the products and orders created by a completely different user profile. You must fix this security flaw immediately.
+
+### Implement Strict User Data Isolation (Multi-Tenant Architecture)
+
+#### 1. Database Schema Updates
+- **User Ownership Linkage:** Update the database models (SQL tables or NoSQL collections) for `Product`, `Order`, `InventoryStats`, `LessonProgress`, and `InstagramCredential`.
+- Every single document/row in these models must strictly include a `userId` or `user_ref` foreign key field that binds that data record exclusively to the unique account ID of the registered creator.
+
+#### 2. Route & Controller Authentication Guarding
+- **Query Filtering:** Rewrite all backend controller functions that fetch data (e.g., `GET /api/products`, `GET /api/orders`, `GET /api/dashboard-metrics`).
+- Never return global arrays or shared variables. Every query must read the active authenticated session context first (e.g., `req.user.id` from JWT or session cookies) and execute a strict filter:
+  * *Example SQL:* `SELECT * FROM products WHERE user_id = current_logged_in_user_id;`
+  * *Example NoSQL:* `db.products.find({ userId: currentLoggedInUserId });`
+- **Data Persistence Isolation:** When a user triggers actions like `+ Product`, `+ Order`, or updates price rates and toggles "Stock Out", the server code must automatically attach the current active session user ID to the database write payload.
+
+#### 3. State Management & Cache Flushing on Logout
+- Ensure that when a user clicks "Log Out" or uses the "Switch Account" button from the PIN lock screen, all frontend client states, local storage stores, and cached API responses are completely flushed and destroyed.
+- No cached data from the previous profile should linger or render on the interface when a different account logs into the app on the same browser window.
+
+Review your backend router controllers, check the database persistence queries, and secure the endpoint filters immediately to ensure total individual user privacy.

@@ -1,0 +1,185 @@
+🚨 FINAL SYSTEM UPGRADE – VELORA INTELLIGENT PLATFORM
+
+YOU MUST UPGRADE THE SYSTEM TO A REAL SMART LEARNING PLATFORM.
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 LANGUAGE SYSTEM FIX (CRITICAL)
+━━━━━━━━━━━━━━━━━━━━
+
+* ALL UI TEXT must follow selected language
+* Default: Tunisian Arabic
+* If user selects English → FULL UI switches to English
+
+NO MIXED LANGUAGE ALLOWED.
+
+━━━━━━━━━━━━━━━━━━━━
+📊 USER PROGRESS SYSTEM (ADVANCED)
+━━━━━━━━━━━━━━━━━━━━
+
+Replace simple progress bar with REAL ANALYTICS:
+
+Track:
+
+* correct answers %
+* mistakes frequency
+* weak topics
+* improvement over time
+
+DISPLAY:
+
+* Chart (line or bar)
+* If performance bad → RED
+* If good → GREEN
+
+Show:
+"مستواك يتحسن" أو "يلزمك تراجع"
+
+━━━━━━━━━━━━━━━━━━━━
+📈 REAL MARKET DATA (IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+Integrate real-time price data like TradingView / MetaTrader5:
+
+* EUR/USD
+* GOLD
+* BTC (optional)
+
+RULE:
+
+* price increases → GREEN numbers
+* price decreases → RED numbers
+
+Update live.
+
+━━━━━━━━━━━━━━━━━━━━
+📰 MARKET INSIGHTS (LIVE)
+━━━━━━━━━━━━━━━━━━━━
+
+Home page must show:
+
+* live market notes
+* news-based insights
+* real movement explanation
+
+Example:
+"الذهب قاعد يطلع بسبب أخبار اقتصادية"
+
+UPDATE FREQUENTLY.
+
+━━━━━━━━━━━━━━━━━━━━
+⚠️ SMART TRADING ALERTS
+
+Add section:
+
+"فرصة اليوم"
+
+IF strong movement detected:
+→ suggest possible trade idea
+
+Example:
+"فما فرصة شراء قوية على EUR/USD"
+
+━━━━━━━━━━━━━━━━━━━━
+📚 LESSON PAGE (MAJOR UPGRADE)
+━━━━━━━━━━━━━━━━━━━━
+
+User must interact with lesson:
+
+FEATURES:
+
+* Ask AI inside lesson
+* Expand explanations
+* Request more examples
+
+FLOW:
+
+1. user reads lesson
+
+2. asks questions if needed
+
+3. once confident → click:
+   "أنا فهمت"
+
+4. unlock EXAM mode
+
+━━━━━━━━━━━━━━━━━━━━
+🧪 EXAM SYSTEM (SMART)
+━━━━━━━━━━━━━━━━━━━━
+
+Exam is based on:
+
+* last 5 lessons
+* * 1 or 2 old lessons
+
+NOT random.
+
+IF USER FAILS:
+
+* mark lesson with RED indicator
+
+* show:
+  "يلزمك تراجع الدرس هذا"
+
+* re-suggest lesson
+
+IF USER PASSES:
+
+* still re-test later to confirm mastery
+
+━━━━━━━━━━━━━━━━━━━━
+📚 HISTORY SYSTEM
+
+User must see:
+
+* completed lessons
+* failed lessons
+* exam results
+
+User can:
+
+* revisit lessons
+* retry exams
+
+━━━━━━━━━━━━━━━━━━━━
+🔁 ADAPTIVE LEARNING SYSTEM
+
+AI must:
+
+* detect weak areas
+* repeat difficult topics
+* increase difficulty gradually
+
+━━━━━━━━━━━━━━━━━━━━
+📊 PERFORMANCE COLORS
+
+Use colors:
+
+* GREEN → good performance
+* RED → weak performance
+
+Apply to:
+
+* charts
+* lessons
+* exam feedback
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI BEHAVIOR UPGRADE
+
+AI must:
+
+* explain deeper when user is weak
+* simplify when needed
+* challenge user when strong
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Transform Velora into:
+
+✔ intelligent adaptive learning system
+✔ real market connected platform
+✔ deep performance tracking
+✔ interactive lessons + exams
+✔ personalized experience
+✔ professional trading education tool

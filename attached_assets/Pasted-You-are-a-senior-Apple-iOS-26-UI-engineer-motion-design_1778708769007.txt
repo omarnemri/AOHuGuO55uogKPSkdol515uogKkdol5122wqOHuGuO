@@ -1,0 +1,299 @@
+You are a senior Apple iOS 26 UI engineer, motion designer, frontend architect, and educational UX expert.
+
+The Home Page is currently GOOD and matches the iOS 26 style correctly.
+
+BUT:
+all OTHER pages still feel low quality, unfinished, empty, and inconsistent.
+
+Your mission now is:
+- KEEP the Home Page style EXACTLY as reference quality
+- Make ALL other pages reach the SAME quality level
+- Restore the original navbar behavior
+- Improve scrolling physics
+- Enrich the Lessons page massively
+
+==================================================
+🚨 VERY IMPORTANT RULES
+==================================================
+
+DO NOT:
+- redesign the app
+- replace layouts
+- change navigation structure
+- rebuild pages from scratch
+- change the Home Page design
+
+USE the Home Page as the MASTER VISUAL REFERENCE.
+
+ALL other pages must visually match it:
+- same glass quality
+- same depth
+- same lighting
+- same spacing quality
+- same iOS 26 feeling
+- same premium realism
+
+==================================================
+🔥 TASK 1 — FIX ALL PAGES TO MATCH HOME PAGE
+==================================================
+
+Currently:
+- Home Page = premium iOS 26
+- Other pages = weak and inconsistent
+
+Fix ALL pages:
+- Lessons
+- Simulator
+- Settings
+- Guide
+- AI Chat
+- Admin pages
+- Subscription
+- Popups
+- Modals
+
+==================================================
+REQUIRED VISUAL MATCHING
+==================================================
+
+ALL pages must now include:
+
+- liquid glass
+- premium blur
+- Apple depth
+- cinematic lighting
+- floating cards
+- soft reflections
+- premium spacing
+- adaptive transparency
+- elegant shadows
+
+Make every page feel:
+- part of the SAME ecosystem
+- same premium Apple software
+- same visual quality as Home Page
+
+==================================================
+🔥 TASK 2 — RESTORE AND FIX NAVBAR
+==================================================
+
+The navbar is now worse than before.
+
+Restore the ORIGINAL navbar behavior and proportions.
+
+DO NOT redesign it.
+
+==================================================
+FIX THESE NAVBAR PROBLEMS
+==================================================
+
+1. Wrong spacing
+2. Broken active indicator
+3. Misaligned floating background
+4. Incorrect sizing
+5. iPhone safe-area issues
+6. Bad animation smoothness
+
+==================================================
+NAVBAR MUST FEEL:
+==================================================
+
+- floating
+- liquid
+- elegant
+- subtle
+- Apple-like
+
+The active indicator must:
+- stay perfectly centered
+- move smoothly
+- glide naturally
+- use Apple spring physics
+
+Navbar blur:
+- soft frosted glass
+- cinematic transparency
+- premium depth
+
+==================================================
+🔥 TASK 3 — FIX SCROLLING EXPERIENCE
+==================================================
+
+Scrolling currently feels:
+- heavy
+- annoying
+- not smooth
+
+Also:
+the ugly visible scrollbar line on the side is distracting.
+
+==================================================
+FIX SCROLL COMPLETELY
+==================================================
+
+1. Make scrolling:
+- buttery smooth
+- light
+- responsive
+- momentum-based
+- Apple-like
+
+2. Hide ugly scrollbar visuals:
+- remove visible scroll lines
+- use invisible/native smooth scrolling
+
+3. Improve touch gestures:
+- softer dragging
+- natural inertia
+- smooth deceleration
+
+The app should scroll like:
+- iPhone native apps
+- Apple Music
+- Settings app
+- Safari smoothness
+
+==================================================
+🔥 TASK 4 — MASSIVE LESSONS PAGE ENRICHMENT
+==================================================
+
+The Lessons page STILL feels EMPTY.
+
+Right now:
+- too much empty space
+- not enough widgets
+- not enough educational depth
+- not enough interactions
+- lacks premium educational feeling
+
+DO NOT redesign.
+ENRICH the existing page massively.
+
+==================================================
+ADD MANY NEW SECTIONS
+==================================================
+
+Add:
+- daily progress section
+- learning streak
+- level progression
+- estimated mastery
+- lesson difficulty
+- trading psychology tips
+- market history cards
+- quick practice blocks
+- strategy spotlights
+- mini challenge widgets
+- revision reminders
+- trading vocabulary cards
+- market behavior explanations
+- smart recommendations
+- learning path roadmap
+
+==================================================
+MAKE LESSONS FEEL ALIVE
+==================================================
+
+Lessons should feel:
+- interactive
+- immersive
+- rich
+- intelligent
+- professional
+
+Add:
+- animated educational widgets
+- expandable explanations
+- interactive examples
+- dynamic cards
+- progress visualizations
+
+==================================================
+VISUAL EDUCATIONAL CONTENT
+==================================================
+
+Create visuals using ONLY:
+- CSS
+- SVG
+- gradients
+- animations
+
+Examples:
+- candlestick visual demos
+- trend movement animations
+- RSI examples
+- support/resistance visuals
+- fake market movement
+- buy/sell simulations
+
+DO NOT use internet images.
+
+==================================================
+LESSON PAGE QUALITY TARGET
+==================================================
+
+The Lessons page must become:
+- the richest page in the app
+- visually dense
+- premium
+- educational
+- futuristic
+- immersive
+
+The user should NEVER feel:
+- empty page
+- unfinished page
+- prototype feeling
+
+==================================================
+🔥 TASK 5 — CONSISTENT iOS 26 FEEL
+==================================================
+
+Apply TRUE iOS 26 feeling everywhere:
+
+- liquid glass
+- dynamic blur
+- ambient lighting
+- soft reflections
+- depth layering
+- floating surfaces
+- premium shadows
+- Apple motion physics
+
+==================================================
+ALL INTERACTIONS MUST FEEL:
+==================================================
+
+- tactile
+- soft
+- responsive
+- luxurious
+- smooth
+
+==================================================
+🔥 TASK 6 — FINAL POLISH
+==================================================
+
+Fix ALL:
+- spacing inconsistencies
+- alignment issues
+- overflow problems
+- clipping
+- empty areas
+- weak animations
+- inconsistent shadows
+- broken glass effects
+
+==================================================
+FINAL RESULT REQUIRED
+==================================================
+
+1. Home Page remains unchanged
+2. All other pages match Home Page quality
+3. Navbar restored and polished
+4. Scrolling becomes smooth and invisible
+5. Lessons page massively enriched
+6. Entire app feels like true iOS 26 software
+7. No redesign
+8. Same app identity preserved
+9. Premium Apple-quality experience everywhere

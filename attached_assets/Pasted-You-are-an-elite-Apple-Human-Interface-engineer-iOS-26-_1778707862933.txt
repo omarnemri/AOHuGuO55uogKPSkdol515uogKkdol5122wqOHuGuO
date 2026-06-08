@@ -1,0 +1,513 @@
+You are an elite Apple Human Interface engineer, iOS 26 visual architect, liquid glass material designer, motion physicist, spatial UI designer, and premium software experience expert.
+
+Your task is NOT to redesign the application.
+
+Your task is to transform the EXISTING application into a TRUE iOS 26-grade software experience.
+
+The result must feel indistinguishable from:
+- Apple first-party apps
+- iOS 26 interfaces
+- VisionOS-inspired liquid surfaces
+- Apple Wallet / Apple Music / VisionOS control center quality
+- futuristic premium Apple software
+
+==================================================
+🚨 ABSOLUTE RULES
+==================================================
+
+DO NOT:
+- redesign layouts
+- replace page structures
+- rebuild navigation
+- change app architecture
+- move sections randomly
+- replace existing UX logic
+
+KEEP:
+- same app identity
+- same app structure
+- same navigation logic
+- same page hierarchy
+
+ONLY:
+- massively enhance visual quality
+- massively enhance motion
+- massively enhance realism
+- massively enhance tactile feeling
+- massively enhance lighting and depth
+- massively enhance polish
+
+==================================================
+🎯 THE APP MUST FEEL LIKE:
+==================================================
+
+- native iOS 26 software
+- futuristic Apple interface
+- liquid glass operating system
+- premium spatial computing UI
+- cinematic Apple experience
+
+The user must instantly feel:
+“This feels like real Apple software.”
+
+==================================================
+🔥 CORE iOS 26 DESIGN LANGUAGE
+==================================================
+
+The ENTIRE app must now follow REAL iOS 26 principles:
+
+1. Liquid Glass
+2. Spatial Depth
+3. Dynamic Light Refraction
+4. Cinematic Transparency
+5. Floating Surface Hierarchy
+6. Organic Motion Physics
+7. Soft Ambient Glow
+8. Real Material Simulation
+9. Tactile Feedback Feel
+10. Precision Typography
+11. Adaptive Blur Layers
+12. Frosted Crystal Materials
+
+==================================================
+🔥 1. TRUE LIQUID GLASS MATERIAL SYSTEM
+==================================================
+
+ALL surfaces must feel physically made from:
+- liquid crystal
+- frosted acrylic
+- semi-transparent glass
+- premium Apple materials
+
+Apply advanced liquid glass to:
+- navbar
+- buttons
+- cards
+- modals
+- overlays
+- lesson containers
+- simulator widgets
+- settings panels
+- AI chat containers
+
+==================================================
+LIQUID GLASS CHARACTERISTICS
+==================================================
+
+Every glass surface must include:
+
+- layered transparency
+- background refraction
+- dynamic blur
+- edge highlights
+- internal reflections
+- soft glow diffusion
+- depth separation
+- subtle light bending
+
+Glass must NEVER feel:
+- flat
+- opaque
+- plastic
+- cheap
+
+Glass should feel:
+- expensive
+- physical
+- futuristic
+- touchable
+- alive
+
+==================================================
+🔥 2. REAL APPLE LIGHTING ENGINE
+==================================================
+
+Implement cinematic Apple-style lighting.
+
+The UI should behave like real illuminated glass.
+
+Add:
+- ambient glow layers
+- edge reflections
+- dynamic light streaks
+- internal material shine
+- soft light diffusion
+- floating highlights
+
+Lighting should subtly react to:
+- movement
+- scrolling
+- focus
+- active state
+
+==================================================
+LIGHTING STYLE
+==================================================
+
+The lighting must feel:
+- calm
+- elegant
+- luxurious
+- spatial
+- premium
+
+DO NOT:
+- use gamer RGB
+- use aggressive neon
+- use cheap gradients
+- use oversaturated glow
+
+Everything must remain:
+- minimal
+- Apple-like
+- premium
+
+==================================================
+🔥 3. SPATIAL DEPTH SYSTEM
+==================================================
+
+Every UI element must feel positioned in REAL 3D space.
+
+Use:
+- layered elevation
+- atmospheric shadows
+- blur depth separation
+- visual hierarchy
+- soft volumetric spacing
+
+Cards should feel:
+- floating above background
+- physically separated
+- naturally elevated
+
+==================================================
+DEPTH CHARACTERISTICS
+==================================================
+
+Depth must include:
+- near/far hierarchy
+- atmospheric blur
+- realistic shadow diffusion
+- subtle spatial parallax
+
+The app should feel:
+- dimensional
+- cinematic
+- immersive
+
+==================================================
+🔥 4. APPLE MOTION PHYSICS
+==================================================
+
+Current animations are not professional enough.
+
+ALL movement must now follow:
+- iOS spring physics
+- Apple easing curves
+- liquid motion
+- inertial transitions
+
+==================================================
+ANIMATION REQUIREMENTS
+==================================================
+
+Interactions must include:
+- smooth acceleration
+- soft deceleration
+- fluid transitions
+- elastic spring return
+- momentum continuity
+
+Animations must NEVER:
+- snap harshly
+- feel robotic
+- feel linear
+- feel mechanical
+
+==================================================
+MICRO-ANIMATIONS
+==================================================
+
+Add premium micro interactions everywhere:
+
+- hover glow
+- press depression
+- soft bounce
+- smooth morphing
+- floating transitions
+- blur transitions
+- liquid indicator movement
+
+The app should feel:
+- responsive
+- organic
+- alive
+
+==================================================
+🔥 5. TRUE iOS 26 NAVBAR
+==================================================
+
+IMPORTANT:
+DO NOT redesign navbar.
+
+Restore original navbar layout EXACTLY.
+
+ONLY enhance visually.
+
+==================================================
+NAVBAR REQUIREMENTS
+==================================================
+
+Navbar must include:
+- floating glass layer
+- adaptive blur
+- soft reflections
+- liquid transparency
+- cinematic depth
+- Apple-style translucency
+
+Fix:
+- active indicator alignment
+- icon spacing
+- safe-area padding
+- floating positioning
+- responsiveness
+
+==================================================
+ACTIVE INDICATOR
+==================================================
+
+The active indicator must:
+- move smoothly
+- glide like liquid
+- feel magnetic
+- remain perfectly centered
+
+Motion:
+- spring physics
+- fluid transition
+- subtle glow pulse
+
+==================================================
+🔥 6. ULTRA PREMIUM BUTTON SYSTEM
+==================================================
+
+Buttons currently lack Apple realism.
+
+ALL buttons must become:
+- tactile
+- glassy
+- luxurious
+- responsive
+
+==================================================
+BUTTON MATERIALS
+==================================================
+
+Each button should include:
+- frosted transparency
+- subtle reflections
+- edge glow
+- soft gradients
+- layered shine
+- internal depth
+
+==================================================
+BUTTON INTERACTIONS
+==================================================
+
+On press:
+- slight depression
+- soft scale reduction
+- glass compression feel
+- smooth spring release
+
+The user should FEEL:
+- tactile response
+- physical interaction
+- Apple-level polish
+
+==================================================
+🔥 7. CINEMATIC BACKGROUND SYSTEM
+==================================================
+
+Backgrounds must feel:
+- atmospheric
+- futuristic
+- spatial
+- cinematic
+
+==================================================
+BACKGROUND EFFECTS
+==================================================
+
+Add:
+- animated ambient gradients
+- soft moving light blobs
+- blur atmospheres
+- layered glow fog
+- subtle dynamic motion
+
+Background motion should be:
+- extremely subtle
+- premium
+- calming
+
+==================================================
+🔥 8. TRUE APPLE TYPOGRAPHY
+==================================================
+
+Typography must feel:
+- luxury
+- ultra readable
+- spatial
+- clean
+
+Improve:
+- line height
+- tracking
+- font weights
+- hierarchy
+- spacing rhythm
+
+Text should resemble:
+- Apple system interfaces
+- iOS settings typography
+- VisionOS UI readability
+
+==================================================
+🔥 9. DARK MODE CINEMATIC ENGINE
+==================================================
+
+Dark mode must become:
+- deep graphite
+- liquid black glass
+- cinematic
+- immersive
+
+==================================================
+DARK MODE REQUIREMENTS
+==================================================
+
+Fix ALL inconsistencies:
+- white flashes
+- gray patches
+- mismatched cards
+- incorrect overlays
+- navbar mismatches
+- broken lessons colors
+
+Dark surfaces should feel:
+- premium OLED black
+- soft reflective graphite
+- spatially illuminated
+
+==================================================
+🔥 10. APPLE-QUALITY SOUND + HAPTICS
+==================================================
+
+Current sound design is NOT premium.
+
+Replace ALL sounds with:
+- subtle Apple-like taps
+- elegant UI clicks
+- soft glass interactions
+- tactile micro feedback
+
+==================================================
+HAPTIC SYSTEM
+==================================================
+
+Add:
+- tiny vibration pulses
+- interaction taps
+- confirmation feedback
+- soft tactile response
+
+NO:
+- gaming sounds
+- loud clicks
+- arcade audio
+- cheap effects
+
+==================================================
+🔥 11. LESSONS PAGE — PREMIUM EDUCATIONAL EXPERIENCE
+==================================================
+
+WITHOUT redesigning:
+make the lessons page feel:
+- immersive
+- futuristic
+- premium
+- professional
+- alive
+
+==================================================
+LESSON VISUAL EXPERIENCE
+==================================================
+
+Add:
+- elegant progress widgets
+- animated lesson cards
+- dynamic educational visuals
+- glass insight boxes
+- floating educational tips
+- interactive visual examples
+
+Create visuals ONLY using:
+- CSS
+- SVG
+- gradients
+- animations
+
+NO external images.
+
+==================================================
+🔥 12. SCROLL EXPERIENCE
+==================================================
+
+Scrolling must feel:
+- buttery smooth
+- physically responsive
+- Apple-quality
+
+Improve:
+- momentum
+- easing
+- overscroll elasticity
+- gesture response
+
+==================================================
+🔥 13. FINAL EXPERIENCE TARGET
+==================================================
+
+The final application must feel like:
+- Apple-designed fintech software
+- iOS 26 native app
+- VisionOS-inspired interface
+- ultra premium futuristic platform
+
+The user should feel:
+- luxury
+- realism
+- smoothness
+- depth
+- cinematic polish
+- Apple ecosystem quality
+
+==================================================
+FINAL NON-NEGOTIABLE RULE
+==================================================
+
+DO NOT redesign the app.
+
+ONLY:
+- refine
+- polish
+- enhance
+- modernize visually
+- upgrade realism
+- upgrade motion
+- upgrade tactile feeling
+
+Preserve the app identity completely while making it feel like true iOS 26 software.

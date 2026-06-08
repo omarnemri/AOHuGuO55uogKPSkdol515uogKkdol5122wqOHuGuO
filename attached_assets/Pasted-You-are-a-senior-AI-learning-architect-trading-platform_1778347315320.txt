@@ -1,0 +1,501 @@
+You are a senior AI learning architect, trading platform engineer, mobile systems engineer, and admin systems designer.
+
+The app already has its own design and identity.
+
+CRITICAL RULES:
+
+* DO NOT redesign the app
+* DO NOT replace layouts
+* DO NOT change structure
+* DO NOT change app identity
+* KEEP same styling and navigation
+* ONLY improve systems, realism, AI quality, lessons quality, simulator depth, and admin organization
+
+==================================================
+PRIORITY FIX 1 — LESSONS PAGE ISSUES
+====================================
+
+There are still major problems in the lessons system.
+
+==================================================
+PROBLEM A — TUNISIAN DERJA ANSWERS
+==================================
+
+Currently users still CANNOT answer naturally in Tunisian Derja.
+
+FIX THIS COMPLETELY.
+
+The educational AI and exams must understand:
+
+* Tunisian Derja
+* Arabic
+* English
+* mixed language answers
+
+Examples:
+
+* "ena nethen RSI ya3ni momentum"
+* "sou2el hedha 3al trend"
+* Arabic answers
+* English answers
+
+The AI must:
+
+* understand meaning intelligently
+* not require exact wording
+* detect correct concepts even with slang
+* evaluate naturally like a human teacher
+
+==================================================
+PROBLEM B — ASK AI INSIDE LESSONS BROKEN
+========================================
+
+The Ask AI inside lessons is still broken.
+
+Currently:
+
+* repetitive answers
+* wrong answers
+* generic localhost-like responses
+
+FIX COMPLETELY.
+
+Requirements:
+
+* connect directly to OpenRouter
+* inject current lesson context
+* inject current lesson title
+* inject user level
+* inject previous mistakes
+* inject current topic
+
+The AI must:
+
+* explain deeply
+* answer differently each time
+* answer naturally
+* support Derja/Arabic/English
+
+==================================================
+PROBLEM C — MANDATORY EXAM EVERY 5 LESSONS BROKEN
+=================================================
+
+The mandatory exam system is NOT working.
+
+Fix logic:
+
+After EVERY 5 completed lessons:
+
+* automatically unlock mandatory exam
+* prevent continuing advanced lessons until exam completed
+* generate dynamic questions
+* include:
+
+  * psychology
+  * chart analysis
+  * risk management
+  * strategy understanding
+
+After exam:
+
+* explain mistakes
+* recommend lessons automatically
+
+==================================================
+MASSIVE LESSONS UPGRADE
+=======================
+
+The lessons still feel too basic.
+
+Transform the lessons into a PROFESSIONAL academy experience.
+
+==================================================
+NEW LESSON EXPERIENCE
+=====================
+
+Lessons must:
+
+* feel like a real mentor teaching
+* explain slowly and deeply
+* adapt to user level
+* become progressively harder
+* include real market examples
+* include trading psychology
+* include market history
+* include real scenarios
+
+==================================================
+VISUAL LEARNING SYSTEM
+======================
+
+DO NOT use internet images.
+
+Create visuals using:
+
+* CSS
+* SVG
+* animations
+
+Create:
+
+* animated candlestick examples
+* trend movement visuals
+* fake market demonstrations
+* support/resistance graphics
+* breakout examples
+* liquidity visuals
+
+==================================================
+INTERACTIVE PRACTICE
+====================
+
+Add:
+
+* exercises
+* analysis tasks
+* scenario simulations
+* chart reading practice
+* practical mini challenges
+
+==================================================
+PRIORITY FIX 2 — SIMULATOR PAGE MASSIVE REBUILD
+===============================================
+
+The simulator is STILL not advanced enough.
+
+I want a COMPLETE realistic trading platform similar to TradingView BUT with SAME app style.
+
+==================================================
+REMOVE CURRENT LIMITATIONS
+==========================
+
+REMOVE:
+
+* simplistic simulator
+* limited controls
+* fake minimal experience
+
+The simulator must feel:
+
+* immersive
+* realistic
+* professional
+* detailed
+
+==================================================
+BUILD COMPLETE TRADING PLATFORM
+===============================
+
+Add FULL features:
+
+==================================================
+
+1. ADVANCED CHART SYSTEM
+   ==================================================
+
+Add:
+
+* candlestick charts
+* line charts
+* area charts
+* volume
+* smooth live movement
+* zooming
+* panning
+* timeframes
+
+Timeframes:
+
+* 1m
+* 5m
+* 15m
+* 1h
+* 4h
+* 1D
+
+==================================================
+2. TECHNICAL ANALYSIS TOOLS
+===========================
+
+Add:
+
+* RSI
+* MACD
+* EMA
+* SMA
+* Bollinger Bands
+* Fibonacci
+* trend lines
+* support/resistance
+* supply/demand zones
+
+Users must be able to:
+
+* enable/disable indicators
+* customize indicators
+* save layouts
+
+==================================================
+3. MULTI MARKET SUPPORT
+=======================
+
+Add:
+Forex:
+
+* EUR/USD
+* GBP/USD
+* USD/JPY
+
+Crypto:
+
+* BTC/USDT
+* ETH/USDT
+* SOL/USDT
+
+Stocks:
+
+* Tesla
+* Apple
+* NASDAQ
+* S&P500
+
+Gold:
+
+* XAU/USD
+
+==================================================
+4. COMPLETE TRADING EXPERIENCE
+==============================
+
+Users must control:
+
+* Buy
+* Sell
+* leverage
+* Stop Loss
+* Take Profit
+* risk %
+* position size
+
+Add:
+
+* open trades
+* closed trades
+* PNL
+* account balance
+* equity
+* margin
+
+==================================================
+5. FULL TRADING HISTORY
+=======================
+
+Add:
+
+* trade history
+* analytics
+* win rate
+* losses
+* average RR
+* best trades
+* worst trades
+* performance tracking
+
+==================================================
+6. STRATEGY EDUCATION INSIDE SIMULATOR
+======================================
+
+While user trades:
+
+* explain mistakes
+* explain entries
+* explain exits
+* explain RSI signals
+* explain EMA crossovers
+* explain bad risk management
+
+==================================================
+PRIORITY FIX 3 — GUIDE PAGE
+===========================
+
+==================================================
+PROBLEM A — AI BROKEN
+=====================
+
+Guide AI is still broken.
+
+Fix:
+
+* OpenRouter integration
+* real AI responses
+* retries
+* proper errors
+* no fake responses
+
+==================================================
+PROBLEM B — VOICE NOT WORKING
+=============================
+
+Voice system still broken.
+
+Fix:
+
+* microphone permissions
+* speech-to-text
+* mobile compatibility
+* Arabic support
+* Tunisian speech support
+* English support
+* stable recording
+
+==================================================
+PROBLEM C — CHAT TITLES NOT GENERATED
+=====================================
+
+AI conversations still have no titles.
+
+Fix:
+Automatically generate titles from:
+
+* first user message
+* detected topic
+* lesson context
+
+Examples:
+
+* RSI Basics
+* Bitcoin Analysis
+* Support Resistance
+* Forex Psychology
+
+==================================================
+PRIORITY FIX 4 — SETTINGS PAGE
+==============================
+
+==================================================
+PROBLEM — SWITCH ACCOUNT BROKEN
+===============================
+
+Current switch account system is inconsistent.
+
+Examples:
+
+* account appears on one account
+* missing on another account
+
+Fix COMPLETELY.
+
+==================================================
+REAL MULTI ACCOUNT SYSTEM
+=========================
+
+Users must:
+
+* switch instantly
+* no logout required
+* preserve sessions securely
+* see all saved accounts consistently
+
+Add:
+
+* secure multi-session storage
+* recent accounts
+* account selector modal
+* isolated user data
+
+==================================================
+PRIORITY FIX 5 — ADMIN PANEL COMPLETE ORGANIZATION
+==================================================
+
+The admin panel still needs major improvements.
+
+==================================================
+ADMIN PANEL REQUIREMENTS
+========================
+
+Make the admin panel:
+
+* cleaner
+* more organized
+* easier for solving problems
+* more professional
+
+==================================================
+ADD:
+====
+
+1. Better user management
+
+* search by email
+* search by serial number
+* search by username
+
+2. Better support system
+
+* open support chat instantly
+* manage orders
+* manage activation requests
+
+3. Better moderation tools
+
+* activate accounts
+* deactivate accounts
+* extend subscriptions
+* reset accounts
+* clear support chats
+
+4. Better monitoring
+
+* suspicious activity logs
+* password changes
+* email changes
+* login attempts
+
+==================================================
+FINAL APP EVOLUTION
+===================
+
+I want the ENTIRE app to become:
+
+* more realistic
+* more intelligent
+* more immersive
+* more educational
+* more professional
+
+WITHOUT changing:
+
+* design
+* structure
+* app identity
+* layouts
+
+The app must feel:
+
+* like a real trading academy
+* like a professional learning platform
+* like a complete trading ecosystem
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. List ALL fixes completed
+2. Confirm:
+
+* lessons fixed
+* Derja answers working
+* Ask AI fixed
+* mandatory exams fixed
+* simulator upgraded massively
+* guide AI fixed
+* voice fixed
+* AI titles fixed
+* switch account fixed
+* admin panel improved
+
+3. Confirm:
+
+* NO UI redesign
+* SAME app identity preserved
+* SAME navigation preserved

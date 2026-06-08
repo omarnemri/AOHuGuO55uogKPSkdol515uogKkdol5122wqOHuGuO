@@ -1,0 +1,210 @@
+You are a senior full-stack engineer.
+
+My project was moved to a new account and now I need you to REBUILD and FIX everything correctly with production-level quality.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT break UI design
+- You can improve UX but keep same style
+- Focus on logic, backend, stability, and security
+
+========================
+🎯 MAIN GOALS
+========================
+1. Fix database and reconnect everything correctly
+2. Fix AI so it works again
+3. Replace "code" system with "activation key"
+4. Implement full email verification system
+5. Fix user data isolation (privacy issue)
+6. Implement subscription via activation keys
+7. Add free trial (3 days)
+8. Improve simulator realism
+9. Restore exams system (every 5 lessons)
+10. Fix settings (language, password, email)
+
+========================
+🗄️ DATABASE FIX (CRITICAL)
+========================
+
+- Ensure database is properly connected
+- Fix schema if needed
+
+USERS TABLE must include:
+- id
+- email
+- password
+- subscription_status (active / inactive / trial)
+- subscription_expires_at
+- trial_expires_at
+- activation_key_used
+- created_at
+
+ACTIVATION_KEYS TABLE:
+- key (string, unique)
+- duration_days
+- is_used
+- used_by
+- used_at
+- created_at
+
+========================
+🔐 USER DATA ISOLATION (VERY IMPORTANT)
+========================
+
+Fix critical bug:
+
+- Each user must ONLY see their own data
+- Chat history must NOT be shared between users
+
+Fix:
+- All queries must filter by user_id
+- No global/shared state
+
+========================
+🤖 AI FIX
+========================
+
+- Fix AI integration completely
+- Remove localhost
+- Ensure API works in production
+- Ensure each user has separate chat history
+
+========================
+📧 EMAIL VERIFICATION SYSTEM
+========================
+
+SIGNUP FLOW:
+
+1. User enters email + password
+2. Send verification code to email
+3. User enters code
+4. Account becomes verified
+
+ALSO:
+
+- Password reset via email code
+- Email change requires verification
+
+========================
+🔑 ACTIVATION KEY SYSTEM
+========================
+
+- Replace "code" with "activation key" everywhere
+
+FLOW:
+
+1. User enters activation key in Settings
+2. Backend validates:
+   - key exists
+   - not used
+
+3. If valid:
+   - activate subscription
+   - set expiration_date
+
+4. Mark key as used
+
+========================
+🎁 FREE TRIAL (IMPORTANT)
+========================
+
+- New users get 3 days free trial
+
+- During trial:
+   - full access
+
+- After trial ends:
+   - features restricted
+
+========================
+🔒 ACCESS UX (IMPORTANT)
+========================
+
+- Pages must OPEN normally
+
+BUT when user tries to use feature while inactive:
+
+DO:
+- small shake animation
+- iPhone vibration (haptic)
+- centered popup:
+
+Message:
+"Your account is not activated"
+
+- Include button:
+"Activate Now"
+
+- Button redirects to Settings
+
+========================
+📊 SUBSCRIPTION LOGIC
+========================
+
+User has access IF:
+- subscription active
+OR
+- trial active
+
+Else:
+- block features (not pages)
+
+========================
+🧪 EXAMS SYSTEM
+========================
+
+- Restore exam after every 5 lessons
+
+========================
+🧠 SIMULATOR IMPROVEMENT
+========================
+
+- Make simulator more realistic
+- Add more details and dynamic behavior
+
+========================
+⚙️ SETTINGS FIXES
+========================
+
+1. Language:
+- Replace "Tunisian Derja" with "Arabic"
+- Keep "AI Trading Platform Tunisian Derja" unchanged
+
+2. Password:
+- Require old password OR email code to change password
+
+3. Email:
+- Changing email requires verification
+
+4. Activation:
+- Add "Enter Activation Key"
+
+5. Add "Request Key" feature:
+- user can send request
+- open chat with admin
+- explain payment manually
+
+========================
+💬 ADMIN REQUEST SYSTEM
+========================
+
+- User can request activation key
+- Create simple chat or request system
+- Admin can respond
+
+========================
+📋 OUTPUT
+========================
+
+- Explain all fixes
+- Provide updated backend logic
+- Ensure everything works together
+
+========================
+⚠️ FINAL
+========================
+
+- No broken features allowed
+- Everything must be production-ready
+- Ensure stability and security

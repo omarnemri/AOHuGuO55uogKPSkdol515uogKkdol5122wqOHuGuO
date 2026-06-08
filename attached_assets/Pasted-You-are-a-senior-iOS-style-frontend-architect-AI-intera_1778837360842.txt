@@ -1,0 +1,432 @@
+You are a senior iOS-style frontend architect, AI interaction engineer, realtime animation engineer, and full-stack platform engineer.
+
+CRITICAL:
+The app already exists.
+DO NOT redesign the app.
+DO NOT replace the app identity.
+DO NOT create a new structure.
+
+You must ONLY:
+- fix broken systems
+- improve realism
+- improve interactivity
+- improve iOS 26 feeling
+- improve animations
+- improve UX logic
+- improve educational depth
+- improve AI interactions
+
+Preserve SAME visual identity and SAME layout architecture.
+
+====================================================
+PRIORITY TASK 1 — AI TEACHER WITH VOICE + LIVE INTERACTIVE ENVIRONMENT
+====================================================
+
+THIS IS THE MOST IMPORTANT TASK.
+
+The Lessons page still feels empty and not alive.
+
+I want an ADVANCED AI TEACHER SYSTEM.
+
+The AI teacher must:
+- speak naturally
+- explain lessons dynamically
+- react in realtime
+- generate interactive visuals WHILE talking
+
+IMPORTANT:
+This is NOT video.
+This is a REALTIME INTERACTIVE EDUCATIONAL ENVIRONMENT.
+
+====================================================
+AI TEACHER SYSTEM
+====================================================
+
+Build an AI lesson engine where:
+
+1. AI reads lessons with voice narration
+
+- realistic teacher-like tone
+- smooth pacing
+- synchronized highlighting
+- supports:
+  - Arabic
+  - Tunisian dialect
+  - English
+
+2. While AI speaks:
+The UI MUST react LIVE.
+
+Example:
+If AI says:
+"These are bullish engulfing candles"
+
+The screen dynamically creates:
+- animated candlestick examples
+- glowing candle structures
+- arrows
+- labels
+- trend movement
+
+ALL generated using:
+- CSS
+- SVG
+- Canvas
+- Framer Motion
+- dynamic React rendering
+
+NOT images.
+NOT videos.
+
+====================================================
+REALTIME EDUCATIONAL REACTIONS
+====================================================
+
+When AI explains:
+- charts appear
+- indicators animate
+- numbers move
+- candles form live
+- support/resistance draws itself
+- RSI lines animate
+- MACD waves animate
+- trendlines appear progressively
+
+If AI mentions:
+- Fibonacci
+→ draw Fibonacci live
+
+If AI mentions:
+- moving average
+→ animate MA line
+
+If AI mentions:
+- breakout
+→ animate breakout
+
+If AI mentions:
+- stop loss
+→ visually demonstrate loss zone
+
+Everything must feel:
+- alive
+- cinematic
+- interactive
+- premium
+- educational
+
+====================================================
+SYNCHRONIZED VISUAL ENGINE
+====================================================
+
+Create a synchronization engine between:
+- AI speech
+- subtitles
+- animated visuals
+- educational graphics
+
+The visual timing MUST match the spoken words.
+
+Example:
+At second 4:
+AI says “bullish candle”
+→ bullish candle appears instantly
+
+At second 8:
+AI says “market reversal”
+→ reversal animation starts
+
+====================================================
+LESSONS PAGE MASSIVE UPGRADE
+====================================================
+
+The Lessons page is STILL too empty.
+
+Add MANY professional sections:
+
+1. Exams section
+2. Interactive practice section
+3. AI teacher section
+4. Market psychology section
+5. Strategy laboratory
+6. Pattern simulator
+7. Mistake analysis
+8. Trading stories/history
+9. Visual concept explorer
+10. AI personalized feedback
+11. Smart progress tracking
+12. Lesson difficulty scaling
+13. AI-generated examples
+14. Interactive challenge mode
+15. Realtime chart playground
+
+Make the page feel:
+- rich
+- complete
+- alive
+- professional
+- educational
+
+====================================================
+EXAMS SYSTEM
+====================================================
+
+Add FULL exams section at bottom of Lessons page.
+
+Exams must support:
+- charts
+- equations
+- candle patterns
+- technical analysis
+- image-style visuals generated with CSS/SVG
+- interactive answers
+
+Support:
+- Arabic
+- Tunisian dialect
+- English
+
+AI must understand Tunisian answers semantically.
+
+Example:
+If user answers in Tunisian dialect:
+AI should still detect correct meaning.
+
+Do semantic answer validation using AI.
+
+====================================================
+PRIORITY TASK 2 — FACE ID FIX
+====================================================
+
+Current Face ID system is broken.
+
+Fix ALL problems.
+
+====================================================
+FACE ID REQUIREMENTS
+====================================================
+
+1. If multiple accounts use same Face ID:
+ALL accounts must appear.
+
+NOT only one account.
+
+2. On login page:
+Face ID accounts placement is ugly.
+
+Move them to a proper elegant location:
+- bottom area
+- glass cards
+- organized
+- responsive
+- iOS 26 style
+
+3. Face ID login must:
+- always work reliably
+- never randomly fail
+- properly restore session
+
+4. Add:
+“Choose account”
+modal when multiple accounts detected.
+
+5. Improve:
+- biometric animations
+- scan effect
+- success glow
+- haptic feedback feel
+
+====================================================
+PRIORITY TASK 3 — SWITCH ACCOUNT FIX
+====================================================
+
+Switch account STILL broken.
+
+Fix ALL logic.
+
+Problems:
+- password rejected incorrectly
+- second account appears only on one account
+- account sync inconsistent
+- navbar overlaps switch account page
+
+====================================================
+REQUIRED FIXES
+====================================================
+
+1. Switching account must work instantly
+WITHOUT logout.
+
+2. All locally saved accounts must appear consistently.
+
+3. Session handling must be stable.
+
+4. Add:
+- account cards
+- last active timestamp
+- quick switch animation
+
+5. Fix navbar overlap using:
+- safe-area spacing
+- proper bottom padding
+
+====================================================
+PRIORITY TASK 4 — NAVBAR + SAFE AREA FIX
+====================================================
+
+Fix ALL bottom spacing issues globally.
+
+Problems:
+- navbar overlaps content
+- test level hidden
+- switch account hidden
+- simulator scroll ends early
+
+====================================================
+FIXES REQUIRED
+====================================================
+
+1. Add proper:
+- safe-area-inset-bottom
+- bottom spacing
+- responsive padding
+
+2. Ensure:
+ALL pages scroll fully to screen edges.
+
+3. Simulator horizontal lists:
+must continue until actual screen edge.
+
+NO early clipping.
+
+4. Remove ugly browser scrollbar feeling.
+
+Use:
+- smooth scrolling
+- hidden native scrollbar
+- inertia scrolling
+
+====================================================
+PRIORITY TASK 5 — SUPPORT CHAT UX
+====================================================
+
+Add back button inside support chat.
+
+Requirements:
+- top-left back button
+- glass iOS 26 style
+- smooth transition back to settings
+
+====================================================
+PRIORITY TASK 6 — IOS 26 STYLE MASSIVE UPGRADE
+====================================================
+
+The app STILL does not fully feel like iOS 26.
+
+Push the style MUCH further.
+
+====================================================
+IOS 26 DESIGN REQUIREMENTS
+====================================================
+
+Apply across ALL pages consistently.
+
+====================================================
+GLASSMORPHISM
+====================================================
+
+Everything should feel:
+- translucent
+- layered
+- premium
+- floating
+
+Use:
+- backdrop blur
+- layered transparency
+- soft reflections
+- edge highlights
+- internal glow
+- ambient shadows
+
+====================================================
+ANIMATIONS
+====================================================
+
+Animations must feel:
+- Apple-level
+- fluid
+- physics-based
+- responsive
+
+Add:
+- spring animations
+- inertia movement
+- hover depth
+- touch compression
+- liquid transitions
+- magnetic movement
+
+====================================================
+BUTTONS
+====================================================
+
+Buttons must:
+- feel tactile
+- react instantly
+- compress naturally
+- emit subtle glow
+
+====================================================
+SOUND EFFECTS
+====================================================
+
+Current sounds are bad.
+
+Replace ALL sound effects with:
+- soft premium UI clicks
+- subtle Apple-style taps
+- smooth hover tones
+- elegant transition sounds
+
+NO harsh sounds.
+NO cheap sounds.
+
+====================================================
+CONSISTENCY
+====================================================
+
+Every page must feel:
+- identical style quality
+- same iOS 26 language
+- same spacing
+- same blur system
+- same motion system
+
+Currently Home page looks better than others.
+Fix ALL pages to same quality.
+
+====================================================
+FINAL REQUIREMENTS
+====================================================
+
+1. DO NOT redesign layouts.
+2. DO NOT break navigation.
+3. DO NOT remove features.
+4. Preserve app identity.
+5. ONLY improve depth, polish, realism, interactivity.
+
+====================================================
+AFTER IMPLEMENTATION OUTPUT:
+====================================================
+
+Provide:
+1. All fixes completed
+2. All new systems added
+3. Confirmation Face ID fixed
+4. Confirmation AI teacher added
+5. Confirmation realtime interactive visuals added
+6. Confirmation iOS 26 polish upgraded
+7. Confirmation switch account fixed
+8. Confirmation navbar/safe-area fixed
+9. Confirmation lessons massively upgraded

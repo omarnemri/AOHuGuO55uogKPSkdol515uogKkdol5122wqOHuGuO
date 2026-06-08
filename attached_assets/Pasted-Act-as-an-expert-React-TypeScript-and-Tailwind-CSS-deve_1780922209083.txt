@@ -1,0 +1,50 @@
+Act as an expert React, TypeScript, and Tailwind CSS developer. Your primary and absolute task is to replace and completely rewrite the file `src/pages/inventory.tsx` (or your active inventory page file). You must safely integrate the data logic from the uploaded `orders.tsx` and `inventory.tsx` scripts into this single file while enforcing a strict monochromatic layout design. 
+
+Follow these precise development blueprints layout rules exactly:
+
+### 1. STRIP ALL BACKGROUND & TEXT COLORS (MONOCHROMATIC DESIGN)
+- Locate all component cards, badges, indicators, and labels. Completely strip out any colorful backgrounds, indicator boxes, or highlighting shades (remove all green, red, yellow, blue panels).
+- Every asset must adopt a high-fidelity monochromatic minimalist style: Use exclusively white, black, and neutral gray typography matching the dark-mode aesthetic. Muted alpha backgrounds like `rgba(255,255,255,0.04)` are permitted for subtle container grouping.
+
+### 2. CORE COMPONENT DOM PIPELINE (SINGLE INVENTORY VIEW)
+The bottom navigation bar pill layout must strictly map to this single page labeled "Inventory". The view page component container must render exactly these structural layout nodes in sequence:
+
+#### TOP WORKSPACE SECTION: THE INVENTORY OVERVIEW
+- Page Header: "Inventory"
+- Sub-Header Element: "Products" and a clickable standard modal trigger button labeled `+ Product`.
+- Horizontal Metric Strip List:
+  * [Stock] container rendering the text value: `150`
+  * [Sold] container rendering the text value: `0`
+  * [Active] container rendering the text value: `2`
+  * [Margin] container rendering the text value: `0.0%`
+  * [Flat Shipping Fee] container rendering the text value: `8 DT` followed by an inline link trigger saying `Edit`.
+- Product Collection Array Layout:
+  * Product Item Card 1: Title string: "t-shirt" | Category tag: "clothing" | Core Price: "80.00 DT" | Meta row labels: "Cost: 8.00 DT" and "Stock: 90" | Action items: Active link triggers for `Edit` and `Delete`.
+  * Product Item Card 2: Title string: "air force" | Category tag: "clothing" | Core Price: "80.00 DT" | Meta row labels: "Cost: 8.00 DT" and "Stock: 60" | Action items: Active link triggers for `Edit` and `Delete`.
+- Empty Fallback Layout State (Triggers if Products list length == 0):
+  * Icon representation: 📦
+  * Text header: "No products yet"
+  * Action explanation text: "Add products to start selling via Instagram Bot"
+- Baseline Accordion Trigger Bar: Text banner displaying: "Bundle Rules & Discounts — Add automatic discounts ▼"
+
+#### BOTTOM WORKSPACE SECTION: THE ORDERS HUB PIPELINE
+Append this layout code chunk cleanly inside the same page context block right below the inventory accordion:
+- Segment Heading Label: "Orders Hub"
+- Sub-Header Element: "Orders" and a clickable mock trigger button labeled `+ Order`.
+- Horizontal Tracker Matrix:
+  * [Pending] state badge counting: `2` (or 0 if array empty)
+  * [Processing] state badge counting: `0` (or 2 if processing active)
+  * [Delivered] state badge counting: `0`
+- Tab Filtering Navigation Controls: Render a 3-way navigation item array: `Pending` | `Processing` | `Delivered`.
+- Active Order Collection Cards View (Renders customer payloads matching the active selection tab state):
+  * Active Pending State Render (If dynamic count is 2):
+    * Customer Row 2: Name: "Aziz Nemri" | Phone text: "+216 80 648 802" | Pricing badge: "278.00 DT" | ID tag: "#2" | Region line: "1 item — القيروان" | Timestamp log: "Jun 7, 05:16 AM" | Interactive process layout element button: `Confirm & Send to Shipping →`
+    * Customer Row 1: Name: "Aziz Nemri" | Phone text: "+216 90 818 902" | Pricing badge: "88.00 DT" | ID tag: "#1" | Region line: "1 item — تونس العاصمة" | Timestamp log: "Jun 7, 05:15 AM" | Interactive process layout element button: `Confirm & Send to Shipping →`
+  * Alternative/Fallback View State Render (If dynamic count is 0 / empty tab fallback):
+    * Icon representation: 🎟️
+    * Text header: "No orders"
+    * Action explanation text: "New orders from Instagram Bot will appear here"
+
+### 3. CONTROLLER HOOK & TYPES SYNCHRONIZATION
+- Securely port over and sync all interface type definitions (`type Product`, `type Order`, `type OrderStatus`) and functional hooks (`useState`, `useEffect`, backend API fetch endpoints using the active account isolation parameter `userId`) directly from the uploaded source structures. 
+- Ensure that clicking tabs, managing state modals (`showAddModal`), deleting rows, and dynamic variables functions remain entirely unbroken and operate seamlessly within this unified single view layout layer.

@@ -1,0 +1,145 @@
+You are a senior full-stack engineer.
+
+You must FIX and UPGRADE the entire system without changing UI design.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT change UI design
+- DO NOT redesign frontend
+- ONLY improve logic, backend, and features
+
+========================
+🎯 MAIN GOAL
+========================
+Build a complete production-ready system with:
+
+- Feature access control system (modals)
+- Activation key subscription system
+- Admin support chat system (separate from AI chat)
+- Payment explanation system
+- AI chat history management
+
+========================
+🔐 FEATURE LOCK SYSTEM
+========================
+
+When user tries restricted feature:
+- Show centered modal popup
+- Shake animation
+- Haptic vibration (mobile)
+
+Message:
+"Your subscription is not active. Please activate your key."
+
+Buttons:
+- Go to Settings
+- Cancel
+
+DO NOT block pages, only block actions.
+
+========================
+💳 ACTIVATION KEY SYSTEM
+========================
+
+- Users activate subscription using activation key
+- Key validation via backend
+- Once valid:
+  - subscription_status = active
+  - expiration_date updated
+
+========================
+👨‍💻 ADMIN USER SYSTEM (IMPORTANT)
+========================
+
+Create ADMIN support system:
+
+- Admin receives all user "activation key requests"
+- Users can request help for:
+  - how to pay
+  - available payment methods
+  - subscription explanation
+
+Admin features:
+- view all requests
+- respond to users
+- manage activation manually if needed
+
+========================
+💬 SEPARATE SUPPORT CHAT (CRITICAL)
+========================
+
+Create a SECOND chat system:
+
+- "Support Chat" (NOT AI CHAT)
+
+Features:
+- real conversation with admin
+- used for payment help and activation support
+- not connected to AI responses
+- messages stored in database
+
+Users can:
+- ask how to pay
+- ask about plans
+- receive human-like admin replies
+
+========================
+🤖 AI CHAT (SEPARATE SYSTEM)
+========================
+
+AI Chat must remain separate from support chat.
+
+Add feature:
+- Users can DELETE any AI conversation
+- Each conversation stored per user only
+- Full privacy isolation
+
+Add:
+- "Delete conversation" button per chat
+
+========================
+💳 PAYMENT EXPLANATION SYSTEM
+========================
+
+Inside support chat:
+- Admin explains:
+  - payment methods
+  - subscription plans
+  - activation key usage
+  - pricing
+
+NO AUTOMATIC AI RESPONSES HERE
+
+========================
+🔐 ACCESS CONTROL RULE
+========================
+
+Allow access if:
+- subscription active
+OR
+- admin granted access
+
+Else:
+- trigger modal system only
+
+========================
+📱 SETTINGS IMPROVEMENT
+========================
+
+Settings must include:
+- Activation Key input
+- Subscription status
+- Expiration date
+- Support Chat button
+- Request activation button
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Explain system architecture
+2. Provide backend models
+3. Provide admin support chat system code
+4. Provide activation key logic
+5. Provide modal trigger logic

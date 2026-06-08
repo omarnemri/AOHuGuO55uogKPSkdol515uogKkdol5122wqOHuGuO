@@ -1,0 +1,416 @@
+You are now acting as:
+- a senior Apple Human Interface engineer
+- an iOS 26 motion designer
+- a premium software interaction architect
+- an advanced frontend animation engineer
+- a biometric authentication specialist
+
+This phase is EXTREMELY IMPORTANT.
+
+The app is good now, BUT it still does NOT fully feel like:
+REAL iOS 26 SOFTWARE.
+
+I want the user to COMPLETELY forget this is a website.
+
+The platform must feel:
+- native
+- cinematic
+- luxurious
+- futuristic
+- deeply polished
+- emotionally satisfying
+
+DO NOT redesign layouts.
+DO NOT change app structure.
+DO NOT change navigation flow.
+
+ONLY:
+- perfect
+- refine
+- polish
+- elevate
+
+==================================================
+🔥 PRIORITY #1 — ULTIMATE iOS 26 STYLE PERFECTION
+==================================================
+
+This is the MOST IMPORTANT TASK.
+
+Currently:
+the style is improved,
+BUT still not truly Apple-level.
+
+I want:
+THE BEST iOS 26 WEB EXPERIENCE POSSIBLE.
+
+==================================================
+MAKE THE ENTIRE APP FEEL:
+==================================================
+
+- like a native iPhone app
+- like Apple-designed software
+- like iOS 26 system UI
+- like visionOS-inspired glass
+- like premium Apple animations
+
+==================================================
+APPLY MASSIVE VISUAL UPGRADES TO ALL PAGES
+==================================================
+
+Upgrade:
+- Home
+- Lessons
+- AI Chat
+- Guide
+- Settings
+- Simulator
+- Exams
+- Subscription
+- Admin pages
+- Popups
+- Modals
+- Navbar
+- Inputs
+- Buttons
+- Toggles
+- Cards
+
+==================================================
+ULTRA PREMIUM GLASS SYSTEM
+==================================================
+
+Implement TRUE Apple liquid glass behavior:
+
+- dynamic glass transparency
+- layered blur depth
+- adaptive reflections
+- moving light reflections
+- cinematic edge lighting
+- liquid glow transitions
+- responsive lighting during motion
+- dynamic opacity based on scroll
+- subtle environmental reflections
+
+==================================================
+SURFACES MUST FEEL:
+==================================================
+
+- alive
+- reactive
+- premium
+- smooth
+- physical
+- luxurious
+
+==================================================
+APPLE-QUALITY MOTION SYSTEM
+==================================================
+
+Implement:
+- spring physics
+- elastic movement
+- smooth inertia
+- cinematic transitions
+- soft acceleration/deceleration
+- tactile compression
+- layered animations
+
+==================================================
+ALL INTERACTIONS MUST FEEL:
+==================================================
+
+- responsive
+- physical
+- elegant
+- emotional
+- satisfying
+
+==================================================
+🔥 BUTTONS MUST FEEL LIKE REAL iOS 26
+==================================================
+
+Current buttons are still not premium enough.
+
+Rebuild ALL interactions visually:
+
+==================================================
+BUTTON EFFECTS REQUIRED
+==================================================
+
+- liquid press effect
+- glass ripple
+- soft depth compression
+- subtle reflection movement
+- premium glow
+- soft bounce release
+- adaptive transparency
+- tactile feedback simulation
+
+==================================================
+BUTTON VISUAL QUALITY
+==================================================
+
+Buttons must look:
+- expensive
+- futuristic
+- Apple-designed
+- layered
+- immersive
+
+==================================================
+🔥 SOUND EFFECTS COMPLETE REBUILD
+==================================================
+
+Current sounds still feel:
+- cheap
+- generic
+- low quality
+
+Completely redesign ALL sound effects.
+
+==================================================
+SOUND STYLE REQUIRED
+==================================================
+
+Use:
+- soft Apple-like clicks
+- subtle tactile sounds
+- premium UI audio
+- futuristic glass taps
+- elegant transition sounds
+
+==================================================
+NO:
+==================================================
+
+- loud sounds
+- arcade sounds
+- harsh sounds
+- cheap UI noises
+
+==================================================
+SOUNDS MUST FEEL:
+==================================================
+
+- minimal
+- premium
+- luxurious
+- satisfying
+- deeply polished
+
+==================================================
+🔥 FACE ID SYSTEM FULL FIX
+==================================================
+
+Face ID currently works inconsistently.
+
+Rebuild biometric system properly.
+
+==================================================
+FIX:
+==================================================
+
+- unstable Face ID
+- failed restores
+- inconsistent biometric sessions
+- session persistence issues
+
+==================================================
+NEW MULTI-ACCOUNT FACE ID SYSTEM
+==================================================
+
+If SAME Face ID is linked to multiple accounts:
+
+show account selector UI.
+
+==================================================
+FLOW:
+==================================================
+
+1. User authenticates with Face ID
+2. System detects multiple linked accounts
+3. Beautiful iOS-style account picker appears
+4. User chooses which account to enter
+
+==================================================
+ACCOUNT PICKER UI
+==================================================
+
+Must feel:
+- native iOS
+- glassy
+- cinematic
+- elegant
+- smooth
+
+==================================================
+🔥 SWITCH ACCOUNT SYSTEM FIX
+==================================================
+
+Switch account is STILL broken.
+
+Problems:
+- accounts appear on one account but not another
+- inconsistent syncing
+- broken spacing
+- bad layout
+- unreliable switching
+
+==================================================
+FIX EVERYTHING:
+==================================================
+
+- stable multi-account detection
+- proper local account cache
+- synced account visibility
+- proper account memory
+- instant account switching
+
+==================================================
+SWITCH ACCOUNT UX
+==================================================
+
+Must feel:
+- instant
+- native
+- seamless
+- elegant
+
+NO forced logout.
+
+==================================================
+🔥 FIX TEST LEVEL + SETTINGS SAFE AREA
+==================================================
+
+Currently:
+Navbar overlaps content.
+
+Affected:
+- level test
+- settings
+- onboarding sections
+
+==================================================
+FIX:
+==================================================
+
+- safe-area spacing
+- navbar overlap
+- bottom padding
+- iPhone gesture area spacing
+- scroll cutoff issues
+
+==================================================
+ALL PAGES MUST:
+==================================================
+
+- respect iPhone safe areas
+- avoid navbar overlap
+- feel perfectly spaced
+
+==================================================
+🔥 NAVBAR PERFECTION PHASE
+==================================================
+
+Navbar still needs refinement.
+
+DO NOT redesign it.
+ONLY perfect it.
+
+==================================================
+FIX:
+==================================================
+
+- alignment
+- floating indicator
+- spacing
+- spring animation
+- blur quality
+- glow quality
+- safe-area integration
+- motion smoothness
+
+==================================================
+NAVBAR MUST FEEL:
+==================================================
+
+- magical
+- floating
+- native
+- Apple-level
+- cinematic
+
+==================================================
+🔥 TERMS & CONDITIONS UPGRADE
+==================================================
+
+Upgrade Terms & Conditions page massively.
+
+Make it:
+- beautiful
+- premium
+- readable
+- elegant
+- professional
+
+==================================================
+ADD:
+==================================================
+
+- better typography
+- glass sections
+- animated transitions
+- smooth reading flow
+- visual hierarchy
+- modern legal UI
+
+==================================================
+🔥 GLOBAL CONSISTENCY SYSTEM
+==================================================
+
+Fix ALL remaining inconsistencies.
+
+==================================================
+ENSURE:
+==================================================
+
+- same blur everywhere
+- same shadows everywhere
+- same motion timing everywhere
+- same border opacity everywhere
+- same glass depth everywhere
+- same lighting everywhere
+- same animation quality everywhere
+
+==================================================
+THE ENTIRE PLATFORM MUST FEEL:
+==================================================
+
+like ONE unified Apple-crafted ecosystem.
+
+==================================================
+🔥 FINAL EXPERIENCE TARGET
+==================================================
+
+The user must genuinely feel:
+
+"I am using a futuristic iOS 26 application,
+NOT a normal website."
+
+==================================================
+FINAL REQUIRED RESULT
+==================================================
+
+1. Massive iOS 26 visual perfection
+2. Ultra premium liquid glass UI
+3. Professional Apple-level animations
+4. Completely rebuilt premium sound effects
+5. Fully fixed Face ID system
+6. Multi-account Face ID selector
+7. Fully fixed switch account system
+8. Navbar perfected
+9. Safe-area issues fixed
+10. Terms page upgraded
+11. Entire app feels like native iOS software
+12. Same app identity preserved
+13. No redesign

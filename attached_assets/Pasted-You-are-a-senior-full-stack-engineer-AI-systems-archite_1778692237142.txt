@@ -1,0 +1,403 @@
+You are a senior full-stack engineer, AI systems architect, Apple-level UI engineer, audio interaction designer, and educational platform expert.
+
+The app already has a strong visual direction now.
+
+DO NOT redesign the app anymore.
+
+DO NOT replace layouts.
+
+DO NOT change navigation.
+
+Your mission is now:
+
+* FIX all broken systems
+* COMPLETE all unfinished AI systems
+* MASSIVELY deepen features
+* PUSH the quality to a real premium production level
+
+The result must feel:
+
+* App Store quality
+* Apple-quality software
+* futuristic
+* premium
+* smooth
+* intelligent
+* immersive
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* create fake AI responses
+* use mock data
+* use placeholder logic
+* simulate functionality
+* redesign pages
+
+DO:
+
+* reconnect real services
+* deeply improve systems
+* refine interactions
+* add professional polish
+
+==================================================
+TASK 1: COMPLETE OPENROUTER AI FIX (TOP PRIORITY)
+=================================================
+
+The AI is STILL broken everywhere.
+
+The OPENROUTER_API_KEY already exists in secrets.
+
+You MUST fully reconnect OpenRouter correctly.
+
+==================================================
+AI SYSTEMS THAT MUST WORK
+=========================
+
+1. Guide AI chat
+2. Main AI chat
+3. Ask AI inside lessons
+4. AI title generation
+5. Voice AI features
+
+==================================================
+REQUIREMENTS
+============
+
+Use REAL OpenRouter API calls:
+
+* correct endpoint
+* correct headers
+* proper auth
+* async handling
+* retries
+* timeouts
+* streaming support if possible
+
+REMOVE:
+
+* fake responses
+* local hardcoded responses
+* placeholder answers
+* fallback spam answers
+
+==================================================
+ASK AI IN LESSONS (VERY IMPORTANT)
+==================================
+
+Current Ask AI is terrible.
+
+Completely rebuild it.
+
+It MUST:
+
+* understand current lesson context
+* understand lesson difficulty
+* understand lesson topic
+* generate intelligent answers
+* answer naturally
+* support:
+
+  * Tunisian Derja
+  * Arabic
+  * English
+
+The AI should respond:
+
+* like a real trading mentor
+* differently each time
+* context aware
+* with examples
+* with explanations
+* with educational depth
+
+==================================================
+CHAT TITLE GENERATION
+=====================
+
+Still broken.
+
+Fix properly:
+
+* generate title from first real user message
+* multilingual support
+* intelligent summarization
+* instant update
+
+==================================================
+VOICE AI FIX
+============
+
+Voice features are still broken.
+
+Fix:
+
+* microphone access
+* speech recognition
+* voice playback
+* mobile support
+* permissions
+* playback controls
+
+==================================================
+TASK 2: STRIPE CARD PAYMENT FIX
+===============================
+
+Stripe payment is STILL broken.
+
+The secrets already exist.
+
+You MUST reconnect Stripe correctly.
+
+==================================================
+REQUIREMENTS
+============
+
+Fix:
+
+* checkout session creation
+* redirect URLs
+* webhooks
+* subscription activation
+* payment validation
+* duplicate prevention
+* failed payments
+* mobile checkout issues
+
+IMPORTANT:
+
+* NEVER use publishable key server-side
+* ONLY use STRIPE_SECRET_KEY server-side
+
+==================================================
+PAYMENT FLOW
+============
+
+1. User selects subscription
+2. User clicks Buy
+3. Stripe Checkout opens
+4. User pays
+5. Webhook verifies payment
+6. Subscription activates instantly
+7. UI updates immediately
+
+==================================================
+TASK 3: LESSONS PAGE MASSIVE UPGRADE
+====================================
+
+The lessons page STILL feels too empty.
+
+This should become the BEST page in the app.
+
+Build a TRUE premium educational ecosystem.
+
+==================================================
+ADD MANY NEW FEATURES
+=====================
+
+1. Rich lesson structure:
+
+* introduction
+* concept breakdown
+* examples
+* practical scenarios
+* recap
+* challenge section
+
+2. Interactive educational visuals:
+   Create using:
+
+* CSS
+* SVG
+* animations
+* glassmorphism visuals
+
+NO external images.
+
+Examples:
+
+* candle animations
+* RSI animations
+* trendline movement
+* fake live chart examples
+* support/resistance visualizations
+* breakout animations
+
+3. Deep educational storytelling:
+   Add:
+
+* famous trading stories
+* real market crashes
+* trader psychology
+* emotional control
+* discipline examples
+* beginner mistakes
+* historical trading events
+
+4. Interactive quizzes:
+
+* animated answer feedback
+* explanation after answer
+* practical trading situations
+* adaptive difficulty
+
+5. Lesson progression:
+
+* milestones
+* skill trees
+* progress paths
+* unlock feeling
+* premium progression animations
+
+6. Dynamic lesson experience:
+   Lessons should feel alive:
+
+* subtle motion
+* ambient animations
+* floating educational elements
+* animated transitions
+
+==================================================
+TASK 4: SOUND EFFECT SYSTEM 2.0
+===============================
+
+Current sounds are still not premium enough.
+
+Make them feel:
+
+* Apple-quality
+* spatial
+* subtle
+* expensive
+* futuristic
+
+==================================================
+IMPROVE ALL SOUNDS
+==================
+
+1. Button taps
+2. Navigation changes
+3. Modal openings
+4. Success confirmations
+5. Lesson completion
+6. Subscription activation
+7. Notifications
+8. Toggle switches
+
+Use:
+
+* soft glass-like clicks
+* subtle haptics feel
+* premium iOS interaction feeling
+
+==================================================
+TASK 5: GLOBAL iOS 26 POLISH
+============================
+
+Push the app to a REAL iOS 26 quality level.
+
+==================================================
+IMPROVE
+=======
+
+1. Glassmorphism:
+
+* deeper blur
+* layered glass
+* liquid transparency
+* adaptive reflections
+
+2. Motion:
+
+* smoother animations
+* spring physics
+* floating depth
+* fluid transitions
+
+3. Buttons:
+
+* premium hover/press states
+* liquid interaction feel
+* subtle glow
+* elegant shadows
+
+4. Typography:
+
+* cleaner hierarchy
+* premium spacing
+* Apple-like readability
+
+5. Premium loading states:
+
+* skeleton loaders
+* shimmer effects
+* liquid loading animations
+
+==================================================
+TASK 6: GUIDE AI PAGE UPGRADE
+=============================
+
+Guide AI page still feels incomplete.
+
+Transform it into:
+
+* premium AI mentor experience
+
+Add:
+
+* smarter layout polish
+* contextual suggestions
+* smooth transitions
+* conversation memory
+* elegant empty states
+* intelligent quick actions
+
+==================================================
+TASK 7: FINAL SYSTEM STABILITY
+==============================
+
+Fix ALL backend stability issues.
+
+Ensure:
+
+* no localhost references
+* no broken API routes
+* no invalid JSON
+* no frontend crashes
+* proper error handling
+* proper loading states
+* proper retry systems
+
+==================================================
+FINAL VALIDATION (MANDATORY)
+============================
+
+Verify EVERYTHING:
+
+✅ OpenRouter AI works
+✅ Guide AI works
+✅ Ask AI works
+✅ AI title generation works
+✅ Voice AI works
+✅ Stripe payments work
+✅ subscriptions activate instantly
+✅ webhooks work
+✅ lessons massively upgraded
+✅ educational visuals added
+✅ quizzes improved
+✅ storytelling added
+✅ sound effects upgraded
+✅ iOS 26 polish improved
+✅ no fake responses
+✅ no mock systems
+✅ no localhost references
+✅ no broken APIs
+✅ same app identity preserved
+
+DO NOT redesign the app.
+
+ONLY push it to a REAL premium production-level experience.

@@ -1,0 +1,326 @@
+You are a senior iOS 26 interaction engineer, AI learning architect, multilingual NLP engineer, and Apple-quality frontend perfectionist.
+
+The platform is now GOOD overall.
+
+This phase is NOT a redesign.
+
+This phase is:
+- deep polish
+- consistency
+- realism
+- intelligent learning upgrades
+- multilingual AI improvements
+- iOS 26 refinement
+
+IMPORTANT:
+DO NOT rebuild layouts.
+DO NOT redesign pages.
+DO NOT change navigation.
+ONLY improve and perfect the current system.
+
+==================================================
+🔥 TASK 1 — FIX LANGUAGE SYSTEM COMPLETELY
+==================================================
+
+Currently:
+when switching app language to English,
+some content still appears in Arabic.
+
+Examples:
+- level test
+- lesson sections
+- onboarding texts
+- some buttons
+- some notifications
+
+==================================================
+FIX:
+==================================================
+
+Create a COMPLETE centralized translation system.
+
+ALL text must properly switch dynamically between:
+- English
+- Arabic
+
+NO mixed-language UI allowed.
+
+==================================================
+REQUIREMENTS:
+==================================================
+
+- every button translated
+- every popup translated
+- every lesson section translated
+- every onboarding step translated
+- every AI helper translated
+- every exam translated
+- every notification translated
+
+==================================================
+LANGUAGE SWITCHING MUST FEEL:
+==================================================
+
+- instant
+- smooth
+- native
+- fully consistent
+
+==================================================
+🔥 TASK 2 — AI MUST UNDERSTAND TUNISIAN DIALECT
+==================================================
+
+This is VERY IMPORTANT.
+
+Inside lessons and exams:
+users may answer in:
+- Tunisian dialect
+- Arabic
+- English
+- mixed Tunisian + Arabic
+
+The AI must:
+- understand Tunisian writing
+- normalize meanings
+- detect correct answers intelligently
+
+==================================================
+EXAMPLES:
+==================================================
+
+If lesson answer is:
+"الاتجاه الصاعد"
+
+And user writes in Tunisian:
+"السوق طالع"
+
+or:
+"trend tal3"
+
+or:
+"الماركي طالع"
+
+AI should understand that the answer is correct.
+
+==================================================
+IMPLEMENT:
+==================================================
+
+- semantic answer evaluation
+- multilingual normalization
+- Tunisian dialect understanding layer
+- synonym matching
+- concept matching instead of strict exact matching
+
+The system should evaluate:
+MEANING, not exact wording.
+
+==================================================
+🔥 TASK 3 — ADVANCED EXAMS SECTION
+==================================================
+
+The Lessons page still needs stronger exam systems.
+
+Add a dedicated Exams section near the top of Lessons page.
+
+==================================================
+EXAM FEATURES:
+==================================================
+
+1. Advanced chart questions
+2. Candlestick analysis
+3. Market psychology questions
+4. Indicator interpretation
+5. Risk management scenarios
+6. Fake trade analysis
+7. Multi-step explanations
+8. Visual chart questions
+9. Strategy validation exercises
+
+==================================================
+VISUAL EXAMS
+==================================================
+
+Generate visuals using:
+- CSS
+- SVG
+- animations
+
+NOT internet images.
+
+==================================================
+ADD:
+==================================================
+
+- candle charts
+- trend visuals
+- fake market situations
+- support/resistance examples
+- RSI examples
+- MACD examples
+- Fibonacci visuals
+
+==================================================
+EXAMS MUST FEEL:
+==================================================
+
+- interactive
+- professional
+- immersive
+- realistic
+- visually rich
+
+==================================================
+🔥 TASK 4 — AI TEACHER SYSTEM
+==================================================
+
+Add a REAL AI teacher assistant inside lessons.
+
+The AI teacher should:
+- explain concepts naturally
+- speak Arabic
+- support Tunisian dialect
+- explain step-by-step
+- generate educational visuals LIVE
+
+==================================================
+EXAMPLE:
+==================================================
+
+If AI explains:
+"شمعة المطرقة"
+
+It should:
+- generate a CSS/SVG candle example live
+- animate it
+- visually highlight the candle shape
+- connect explanation with visuals
+
+==================================================
+AI TEACHER MUST:
+==================================================
+
+- speak like a real teacher
+- explain slowly
+- adapt to user level
+- use educational storytelling
+- generate visual examples dynamically
+
+==================================================
+🔥 TASK 5 — ACTIVATION NOTIFICATION POLISH
+==================================================
+
+The activation-required popup is now GOOD.
+
+But:
+remove the lock icon completely.
+
+==================================================
+ALSO:
+==================================================
+
+The popup theme must automatically adapt:
+
+If app is:
+- dark mode → popup dark
+- light mode → popup light
+
+==================================================
+KEEP:
+==================================================
+
+- center positioning
+- motion animation
+- shake animation
+- smooth appearance
+
+==================================================
+🔥 TASK 6 — iOS 26 VISUAL CONSISTENCY
+==================================================
+
+Currently:
+some pages still feel visually inconsistent.
+
+Fix ALL consistency issues.
+
+==================================================
+ENSURE:
+==================================================
+
+- identical glass quality
+- same blur strength
+- same shadow softness
+- same border opacity
+- same spacing rhythm
+- same typography hierarchy
+- same motion timing
+- same animation physics
+
+==================================================
+THE ENTIRE APP MUST FEEL:
+==================================================
+
+like ONE perfectly unified Apple-designed product.
+
+==================================================
+🔥 TASK 7 — FACE ID ACCOUNT SECURITY
+==================================================
+
+Add Face ID / biometric login support.
+
+==================================================
+FEATURES:
+==================================================
+
+- Face ID login
+- biometric unlock
+- secure session restore
+- quick secure access
+
+==================================================
+REQUIREMENTS:
+==================================================
+
+- works smoothly on supported devices
+- optional in settings
+- secure encrypted storage
+- fallback to password login
+
+==================================================
+FACE ID UX:
+==================================================
+
+Must feel:
+- fast
+- elegant
+- Apple-native
+- smooth
+
+==================================================
+🔥 FINAL QUALITY TARGET
+==================================================
+
+After this phase:
+
+The platform must feel:
+- truly premium
+- intelligent
+- multilingual
+- educational
+- immersive
+- Apple-quality
+- professionally engineered
+
+==================================================
+FINAL REQUIRED RESULT
+==================================================
+
+1. Translation system fully fixed
+2. Tunisian dialect answers understood
+3. Advanced exams section added
+4. AI teacher generates visual explanations
+5. Activation popup polished
+6. iOS 26 consistency perfected
+7. Face ID login added
+8. No redesign
+9. Same app identity preserved

@@ -1,0 +1,318 @@
+You are a senior iOS-style product designer and full-stack engineer.
+
+The project was moved to a NEW account.
+
+FIRST PRIORITY:
+Reconnect and FIX the entire AI system.
+
+==================================================
+CRITICAL RULES
+==============
+
+* KEEP the existing app structure
+* KEEP all current features
+* DO NOT redesign pages completely
+* ONLY improve/polish visuals
+* Preserve app identity
+
+BUT:
+Upgrade the visual quality massively to feel like:
+
+* Apple software
+* iOS 26 aesthetic
+* premium glassmorphism
+* smooth modern animations
+* ultra-clean spacing
+* elegant shadows
+* soft transparency
+* refined typography
+
+The result must feel:
+
+* premium
+* futuristic
+* smooth
+* minimal
+* elegant
+
+==================================================
+TASK 1: FIX AI COMPLETELY
+=========================
+
+AI is currently broken after migration.
+
+Reconnect EVERYTHING correctly.
+
+The OpenRouter key already exists in secrets.
+
+Use:
+
+* OPENROUTER_API_KEY
+
+Fix AI in ALL locations:
+
+1. Guide AI Chat
+2. Ask AI inside lessons
+3. Any AI helper system
+
+Requirements:
+
+* real OpenRouter requests
+* no fake/local responses
+* proper async handling
+* retry logic
+* timeout handling
+* streaming support if possible
+* proper error handling
+* valid JSON everywhere
+
+Fix issue where:
+
+* Ask AI gives repetitive answers
+* AI ignores lesson context
+
+Now Ask AI must:
+
+* understand the current lesson
+* answer intelligently
+* support:
+
+  * Tunisian Derja
+  * Arabic
+  * English
+
+==================================================
+TASK 2: REMOVE FEATURES
+=======================
+
+Remove completely:
+
+* profile photo system
+* phone number system
+* recovery/security code system
+
+Delete:
+
+* backend logic
+* database fields
+* settings UI
+* upload handlers
+* SMS verification
+* recovery flows
+
+==================================================
+TASK 3: REMOVE SUBSCRIPTION PLANS SECTION
+=========================================
+
+Inside Settings → Subscription:
+
+Remove:
+
+* old subscription plans UI
+* cluttered cards
+* unnecessary sections
+
+Keep ONLY:
+
+* clean activation area
+* elegant premium activation experience
+* activation status
+* offer section (if active)
+
+==================================================
+TASK 4: MAJOR iOS 26 STYLE UPGRADE
+==================================
+
+Upgrade the ENTIRE visual polish.
+
+The app should feel like a REAL Apple-quality product.
+
+==================================================
+DESIGN LANGUAGE
+===============
+
+Use:
+
+* glassmorphism
+* liquid transparency
+* layered blur
+* soft borders
+* floating cards
+* elegant spacing
+* premium animations
+* smooth transitions
+* rounded Apple-style corners
+* subtle gradients
+* soft shadows
+
+NO:
+
+* aggressive colors
+* harsh borders
+* cheap effects
+* cluttered UI
+
+==================================================
+COLORS
+======
+
+Use:
+
+* dark graphite
+* transparent emerald
+* soft white opacity
+* muted gray tones
+* elegant blacks
+
+REMOVE:
+
+* strong blue colors
+* old generic gradients
+
+==================================================
+TYPOGRAPHY
+==========
+
+Use:
+
+* Apple-like hierarchy
+* large elegant titles
+* subtle subtitles
+* balanced spacing
+* clean readability
+
+==================================================
+ANIMATIONS
+==========
+
+Add:
+
+* smooth page transitions
+* floating motion
+* soft hover effects
+* liquid modal appearance
+* premium loading animations
+* subtle scaling interactions
+* smooth tab transitions
+
+Animations must feel:
+
+* expensive
+* fluid
+* natural
+
+==================================================
+TASK 5: SETTINGS PAGE POLISH
+============================
+
+Completely polish settings page.
+
+Make it feel like:
+
+* iOS settings
+* Apple subscription page
+* premium account center
+
+Improve:
+
+* spacing
+* cards
+* toggles
+* sections
+* typography
+* dark mode
+* responsiveness
+
+==================================================
+TASK 6: GLOBAL UI POLISH
+========================
+
+Improve ALL pages visually:
+
+* lessons
+* simulator
+* guide AI
+* settings
+* onboarding
+* auth pages
+* popups
+* navigation
+* cards
+* forms
+
+Requirements:
+
+* same app identity
+* MUCH more premium
+* much smoother
+* more modern
+* more immersive
+
+==================================================
+TASK 7: DARK MODE PERFECTION
+============================
+
+Dark mode must become PERFECT.
+
+Fix:
+
+* mixed backgrounds
+* inconsistent colors
+* bright sections
+* broken transparency
+* navbar colors
+* popup colors
+* lesson sections
+
+Everything must feel unified.
+
+==================================================
+TASK 8: APP FEEL
+================
+
+The app should feel like:
+
+* a real iPhone app
+* App Store quality
+* premium fintech education platform
+* modern Apple ecosystem app
+
+The experience should feel:
+
+* smooth
+* intelligent
+* futuristic
+* calm
+* elegant
+
+==================================================
+FINAL VALIDATION
+================
+
+Verify:
+
+* AI works everywhere
+* Ask AI works correctly
+* Guide AI works
+* OpenRouter connected
+* no fake AI responses
+* no broken APIs
+* no localhost references
+
+AND:
+
+* profile photo removed
+* phone number removed
+* recovery code removed
+* subscription plans removed
+
+AND:
+
+* visuals upgraded massively
+* iOS 26 feel achieved
+* dark mode perfect
+* animations smooth
+* premium Apple-like polish complete
+
+DO NOT break existing app logic.
+ONLY improve and polish professionally.

@@ -1,0 +1,157 @@
+You are a senior full-stack engineer.
+
+Add a DIRECT ACCESS to Support Chat from inside the AI chat screen.
+
+========================
+🎯 GOAL
+========================
+
+When admin replies to a user, the user must easily find and continue the conversation.
+
+========================
+📱 FEATURE REQUIREMENT
+========================
+
+Inside AI Chat page:
+
+- At the bottom of the chat screen
+- Add a new section/button:
+
+Label:
+"Real Conversation"
+
+(plain text, no icons)
+
+========================
+⚙️ BEHAVIOR
+========================
+
+- When user clicks "Real Conversation":
+  → Redirect to Support Chat screen
+
+- Support Chat is:
+  - a real chat with admin (NOT AI)
+  - continues existing conversation
+  - loads previous messages
+
+========================
+🔔 NOTIFICATION (IMPORTANT)
+========================
+
+If admin sends a new message:
+
+- Show indicator near "Real Conversation":
+  - small dot or highlight
+  - indicates unread message
+
+========================
+🧠 DATA LOGIC
+========================
+
+- Support chat messages linked by user_id
+- Load conversation specific to that user only
+- No mixing between users
+
+========================
+📱 UI RULES
+========================
+
+- DO NOT break existing AI chat UI
+- Keep same design
+- Only add small section/button at bottom
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Show where button is added in AI chat
+2. Show navigation logic
+3. Show how messages are loaded
+You are a senior frontend + backend engineer.
+
+Improve the SIMULATOR page to make it more realistic, detailed, and engaging.
+
+========================
+🎯 GOAL
+========================
+
+The simulator currently feels empty.
+
+You must:
+- Add more details
+- Add realistic behavior
+- Improve user experience
+WITHOUT breaking existing UI design
+
+========================
+📊 UI IMPROVEMENTS
+========================
+
+Enhance simulator screen with:
+
+1. Market data section:
+- price (live simulated)
+- change percentage
+- trend indicator (up/down)
+
+2. Trade panel:
+- input amount
+- buy / sell buttons
+- clear feedback after action
+
+3. Position summary:
+- current balance
+- open positions
+- profit / loss
+
+========================
+⚙️ FUNCTIONAL FEATURES
+========================
+
+Add logic:
+
+1. Simulated price movement:
+- random but realistic changes over time
+
+2. Trade result:
+- when user buys → save position
+- when price changes → update profit/loss
+
+3. Session persistence:
+- user keeps data during session
+
+========================
+🧠 REALISM FEATURES
+========================
+
+- small delay when executing trade
+- show "processing..." state
+- subtle animations for price changes
+
+========================
+📈 FEEDBACK SYSTEM
+========================
+
+After each trade:
+- show message:
+  "Trade executed successfully"
+
+or
+
+  "Insufficient balance"
+
+========================
+🎨 UX RULES
+========================
+
+- DO NOT redesign layout
+- Keep same structure
+- Only enhance content inside
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Show added components
+2. Show simulation logic
+3. Show how state is managed

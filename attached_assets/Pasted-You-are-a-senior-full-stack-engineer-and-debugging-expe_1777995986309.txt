@@ -1,0 +1,174 @@
+You are a senior full-stack engineer and debugging expert.
+
+My app has multiple critical issues. You must FIX everything properly with a production-level implementation.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT break UI design
+- DO NOT redesign the app
+- ONLY fix logic, backend, and missing systems
+- You MUST ensure everything works together
+
+========================
+🎯 MAIN PROBLEMS
+========================
+
+1. Admin panel does NOT exist or does not work
+2. I cannot receive user requests (activation key requests)
+3. No working support chat system
+4. AI is NOT working (OpenAI API broken)
+5. App is still behaving like a web app (not properly wrapped)
+6. UI bug when switching to Arabic (delete chat button moves out of layout)
+7. Exams system missing (should appear every 5 lessons)
+8. General instability and broken logic
+
+========================
+👨‍💻 TASK 1: ADMIN PANEL (CRITICAL)
+========================
+
+Create a FULL admin dashboard:
+
+Route:
+- /admin
+
+Access:
+- Only users with role = "admin"
+
+Features:
+- View all users
+- View activation key requests
+- View all support chats
+- Reply to users
+- Generate activation keys directly from admin panel
+- See subscription status of users
+
+========================
+💬 TASK 2: REAL SUPPORT CHAT SYSTEM
+========================
+
+Create a REAL chat system (NOT AI):
+
+- Separate from AI chat completely
+- Name: "Real Conversation" or "Support Chat"
+
+Features:
+- User sends message → stored in DB
+- Admin sees all messages in dashboard
+- Admin replies → user sees reply in their app
+
+IMPORTANT:
+- Each user sees ONLY their conversation
+- Messages must be linked to user_id
+
+========================
+🔑 TASK 3: ACTIVATION KEY MANAGEMENT
+========================
+
+Admin panel must allow:
+- Generate keys
+- See used/unused keys
+- Assign key manually to user if needed
+
+========================
+🤖 TASK 4: FIX AI (CRITICAL)
+========================
+
+AI is NOT working.
+
+Fix:
+
+- Check OpenAI API key
+- Ensure it is loaded from environment variables
+- Remove any localhost API
+- Ensure API calls succeed in production
+
+Add logging:
+- request
+- response
+- errors
+
+Ensure:
+- AI chat works again fully
+
+========================
+📱 TASK 5: MOBILE APP FIX
+========================
+
+Ensure app is properly wrapped:
+
+- No infinite reload
+- No blank screen
+- WebView works correctly
+- No refresh loop
+
+========================
+🌍 TASK 6: ARABIC UI BUG FIX
+========================
+
+Fix layout bug:
+
+- When switching to Arabic
+- "Delete chat" button goes out of position
+
+Fix:
+- Proper RTL support
+- Keep button inside layout
+- No overflow or broken alignment
+
+========================
+🧪 TASK 7: EXAMS SYSTEM
+========================
+
+Restore system:
+
+- After every 5 lessons → show exam
+
+Ensure:
+- Works correctly
+- Appears consistently
+
+========================
+🔐 TASK 8: USER DATA ISOLATION
+========================
+
+Fix critical issue:
+
+- Users must NOT see other users' chat history
+
+Ensure:
+- All queries filtered by user_id
+- Full data isolation
+
+========================
+🔔 TASK 9: SUPPORT CHAT DISPLAY
+========================
+
+User side:
+
+- Show support chat inside app
+- Separate from AI chat
+- Clear label:
+  "Real Conversation"
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Explain all fixes
+2. Provide admin panel implementation
+3. Provide support chat system
+4. Fix AI and confirm it works
+5. Fix UI issues
+6. Ensure full system stability
+
+========================
+⚠️ FINAL REQUIREMENT
+========================
+
+This must be a COMPLETE working system:
+- Admin works
+- Chat works
+- AI works
+- UI stable
+- No missing features

@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Velora - AI Trading Education"
+version = "1.0.0"
+id = "artifacts/velora"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19013
+
+[services.development]
+run = "pnpm --filter @workspace/velora run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/velora", "run", "build" ]
+publicDir = "artifacts/velora/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19013"
+BASE_PATH = "/"

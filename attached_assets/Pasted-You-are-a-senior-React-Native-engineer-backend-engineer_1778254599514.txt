@@ -1,0 +1,264 @@
+You are a senior React Native engineer, backend engineer, dark-mode specialist, and educational platform architect.
+
+The mobile app STILL has critical problems.
+
+Your task now is to FIX the app completely WITHOUT changing the existing UI identity.
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* redesign the app
+* replace layouts
+* change navigation style
+* modify visual identity
+* replace components
+* simplify the app
+
+KEEP:
+
+* exact same design
+* exact same branding
+* exact same UI structure
+* exact same animations
+
+ONLY:
+
+* fix broken systems
+* fix dark mode
+* improve lessons deeply
+* stabilize the mobile app
+
+==================================================
+STEP 1 — FIX MOBILE APP NOT WORKING
+===================================
+
+The app still fails to run correctly.
+
+Find and fix ALL causes:
+
+* infinite reload loops
+* app crashes
+* white screen
+* broken routing
+* WebView failures
+* invalid API calls
+* hydration issues
+* React Native rendering errors
+* Expo configuration issues
+
+Ensure:
+
+* app launches normally
+* all screens open
+* navigation stable
+* no freeze
+* no reload loops
+
+==================================================
+STEP 2 — FIX LESSONS DARK MODE COMPLETELY
+=========================================
+
+Dark mode in lessons is STILL broken.
+
+Fix ALL lesson-related dark mode issues:
+
+* lesson background
+* cards
+* lesson text
+* titles
+* progress cards
+* Ask AI section
+* exams
+* charts
+* buttons
+* modals
+* headers
+* navigation
+
+Ensure:
+
+* NO white sections in dark mode
+* NO unreadable text
+* NO mixed colors
+* full global dark mode consistency
+
+Navbar and bottom navigation must also adapt correctly.
+
+==================================================
+STEP 3 — MASSIVE LESSONS UPGRADE
+================================
+
+Current lessons are too simple and shallow.
+
+Transform lessons into a PROFESSIONAL educational experience.
+
+IMPORTANT:
+Keep SAME UI style.
+Do NOT redesign lesson pages.
+
+==================================================
+LESSON IMPROVEMENTS
+===================
+
+1. Deep educational content
+
+Lessons must include:
+
+* detailed explanations
+* beginner-friendly teaching
+* advanced concepts progressively
+* real trading examples
+* market psychology
+* risk management
+* storytelling
+* historical market events
+* trader mistakes/examples
+
+2. Adaptive learning
+
+System must adapt to user level:
+
+* beginner
+* intermediate
+* advanced
+
+3. Rich visual explanations
+
+DO NOT use external internet images.
+
+Create educational visuals using:
+
+* CSS
+* SVG
+* animations
+* custom diagrams
+
+Examples:
+
+* candlestick explanation
+* support/resistance zones
+* trend movement
+* RSI explanation
+* moving average visuals
+
+4. Better structure
+
+Lessons must feel like:
+
+* real academy
+* real course
+* step-by-step learning path
+
+NOT:
+
+* short generic paragraphs
+
+5. Mandatory exams
+
+Keep:
+
+* exam every 5 lessons
+
+Improve:
+
+* dynamic questions
+* explanation after answers
+* progress tracking
+
+6. Lesson progress system
+
+Add:
+
+* lesson completion %
+* mastery tracking
+* weak-topic detection
+* recommended next lessons
+
+==================================================
+STEP 4 — FIX ASK AI INSIDE LESSONS
+==================================
+
+Ask AI inside lessons is STILL bad.
+
+Current problems:
+
+* repetitive answers
+* generic replies
+* wrong explanations
+
+FULLY FIX IT.
+
+Requirements:
+
+1. Inject lesson context dynamically
+2. Include:
+
+* lesson title
+* lesson topic
+* lesson content
+* current user level
+
+3. AI must answer:
+
+* intelligently
+* specifically
+* naturally
+
+4. No repeated template replies
+
+5. Use real OpenRouter API connection
+   NOT localhost
+   NOT fallback fake responses
+
+==================================================
+STEP 5 — MOBILE SAFE AREA FIXES
+===============================
+
+Fix:
+
+* bottom navbar too low on iPhone
+* content behind notch
+* bad keyboard overlap
+
+Use:
+
+* react-native-safe-area-context
+* proper insets
+
+Move bottom navbar slightly upward while preserving SAME style.
+
+==================================================
+STEP 6 — FINAL STABILITY FIXES
+==============================
+
+Add:
+
+* proper loading states
+* retry handling
+* graceful API errors
+* mobile optimization
+* memory leak prevention
+* stable navigation state
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Confirm:
+
+* mobile app fully working
+* no reload loops
+* no crashes
+* dark mode fixed fully
+* lessons upgraded deeply
+* Ask AI fixed correctly
+* safe areas fixed
+
+2. Confirm:
+
+* SAME UI preserved
+* NO redesign happened
+* original app identity untouched

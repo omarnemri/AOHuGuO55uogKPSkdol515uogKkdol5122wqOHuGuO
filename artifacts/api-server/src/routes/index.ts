@@ -1,0 +1,40 @@
+import { Router, type IRouter } from "express";
+import healthRouter from "./health";
+import authRouter from "./auth";
+import lessonsRouter from "./lessons";
+import progressRouter from "./progress";
+import simulationsRouter from "./simulations";
+import openaiRouter from "./openai";
+import curriculumRouter from "./curriculum";
+import questionsRouter from "./questions";
+import marketRouter from "./market";
+import placementRouter from "./placement";
+import subscriptionsRouter from "./subscriptions";
+import supportRouter from "./support";
+import adminRouter from "./admin";
+import paymentsRouter from "./payments";
+import productsRouter from "./products";
+import ordersRouter from "./orders";
+import webhookRouter from "./webhook";
+
+const router: IRouter = Router();
+
+router.use(healthRouter);
+router.use(authRouter);
+router.use(lessonsRouter);
+router.use(curriculumRouter);
+router.use(progressRouter);
+router.use(simulationsRouter);
+router.use(openaiRouter);
+router.use(questionsRouter);
+router.use(marketRouter);
+router.use(placementRouter);
+router.use(subscriptionsRouter);
+router.use(supportRouter);
+router.use(adminRouter);
+router.use(paymentsRouter);
+router.use(productsRouter);
+router.use(ordersRouter);
+router.use(webhookRouter);
+
+export default router;

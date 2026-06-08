@@ -1,0 +1,403 @@
+You are a senior AI education architect, trading platform engineer, simulator designer, and mobile UX expert.
+
+The app already has a UI and visual identity.
+
+CRITICAL RULES:
+
+* DO NOT redesign the app
+* DO NOT replace layouts
+* DO NOT change visual identity
+* DO NOT modify app structure
+* KEEP exact same app style
+* KEEP same navigation
+* KEEP same animations
+* KEEP same branding
+
+ONLY:
+
+* massively improve functionality
+* deepen realism
+* improve educational quality
+* improve simulator realism
+* improve user experience
+
+==================================================
+TASK 1 — COMPLETE SIMULATOR REBUILD
+===================================
+
+The current simulator is NOT what I want.
+
+REMOVE:
+
+* fake demo buttons
+* simplistic simulator logic
+
+I want the simulator page to feel like a REAL trading platform similar to TradingView BUT with the SAME app style.
+
+==================================================
+SIMULATOR REQUIREMENTS
+======================
+
+Build a FULL trading workspace including:
+
+1. REALISTIC CHART SYSTEM
+
+Add:
+
+* candlestick charts
+* line charts
+* area charts
+* volume display
+* smooth animations
+* zooming
+* horizontal scrolling
+* timeframe switching
+
+Timeframes:
+
+* 1m
+* 5m
+* 15m
+* 1h
+* 4h
+* 1D
+
+==================================================
+2. TECHNICAL ANALYSIS SYSTEM
+============================
+
+Add professional indicators:
+
+* RSI
+* MACD
+* EMA
+* SMA
+* Bollinger Bands
+* Fibonacci
+* Trend lines
+* Support & Resistance
+* Supply/Demand zones
+
+Indicators must:
+
+* look professional
+* be animated smoothly
+* match app style
+* support dark mode fully
+
+==================================================
+3. MULTI-MARKET SUPPORT
+=======================
+
+Add multiple assets:
+
+Forex:
+
+* EUR/USD
+* GBP/USD
+* USD/JPY
+
+Crypto:
+
+* BTC/USDT
+* ETH/USDT
+* SOL/USDT
+
+Stocks:
+
+* NASDAQ
+* S&P500
+* Tesla
+* Apple
+
+Gold:
+
+* XAU/USD
+
+==================================================
+4. REALISTIC MARKET MOVEMENT
+============================
+
+Simulate:
+
+* fake live movement
+* volatility
+* trends
+* consolidations
+* breakouts
+* fake liquidity sweeps
+
+Movement must feel REALISTIC.
+
+==================================================
+5. TRADING EXPERIENCE
+=====================
+
+Allow:
+
+* Buy
+* Sell
+* Stop Loss
+* Take Profit
+* leverage simulation
+* risk management
+* PNL tracking
+* open trades
+* trade history
+
+NO simplistic buttons.
+
+The simulator must feel:
+
+* immersive
+* realistic
+* professional
+
+==================================================
+6. STRATEGY LEARNING INSIDE SIMULATOR
+=====================================
+
+Inside simulator:
+
+* explain RSI signals
+* explain EMA crossovers
+* explain trend breaks
+* explain bad entries
+* explain risk management mistakes
+
+Teach while user trades.
+
+==================================================
+7. TRADING JOURNAL
+==================
+
+Add:
+
+* saved trades
+* analytics
+* win rate
+* mistakes tracking
+* emotional notes
+* performance overview
+
+==================================================
+TASK 2 — AI CHAT IMAGE SUPPORT
+==============================
+
+In AI Chat:
+
+Allow users to:
+
+* upload/send images
+* send chart screenshots
+* send lesson screenshots
+
+AI should:
+
+* analyze images
+* explain charts
+* answer based on screenshots
+
+Store:
+
+* image URLs safely
+* user-isolated image history
+
+==================================================
+TASK 3 — SUBSCRIPTION OFFER FIX
+===============================
+
+Current offers behavior is wrong.
+
+Fix logic:
+
+WHEN:
+
+* user activates an offer/subscription plan
+
+THEN:
+
+* hide subscription purchase plans temporarily
+
+WHEN:
+
+* subscription expires
+
+THEN:
+
+* show plans again automatically
+
+==================================================
+TASK 4 — REAL ACCOUNT SWITCHING
+===============================
+
+Current switch account is wrong.
+
+I do NOT want forced logout.
+
+Implement REAL multi-account switching similar to professional apps.
+
+Requirements:
+
+1. Multiple accounts stored securely
+2. Switch instantly between accounts
+3. No logout required
+4. Session isolation
+5. Separate chat histories
+6. Separate user data
+
+Add:
+
+* account selector
+* quick switch modal
+* remember recent accounts
+
+==================================================
+TASK 5 — MASSIVE LESSONS SYSTEM EVOLUTION
+=========================================
+
+The lessons still need to become MUCH more powerful.
+
+The app must teach like:
+
+* a real mentor
+* a professional academy
+* a smart adaptive teacher
+
+==================================================
+LESSONS REQUIREMENTS
+====================
+
+1. MULTI-LANGUAGE LEARNING
+
+User can:
+
+* answer in Tunisian Derja
+* Arabic
+* English
+
+AI and lessons must understand ALL naturally.
+
+==================================================
+2. ADAPTIVE TEACHING SYSTEM
+===========================
+
+The platform must adapt automatically based on:
+
+* user level
+* mistakes
+* learning speed
+* weak topics
+* strong topics
+
+Levels:
+
+* beginner
+* intermediate
+* advanced
+
+==================================================
+3. PROFESSIONAL TEACHING STYLE
+==============================
+
+Lessons must:
+
+* explain slowly
+* teach step-by-step
+* simplify complex concepts
+* progressively increase difficulty
+
+Include:
+
+* examples
+* market stories
+* emotional psychology
+* real trading situations
+* mentor-like explanations
+
+==================================================
+4. IMMERSIVE VISUAL LEARNING
+============================
+
+Create visuals using:
+
+* CSS
+* SVG
+* animations
+
+DO NOT use random internet images.
+
+Create:
+
+* animated candlesticks
+* chart movement examples
+* fake market examples
+* liquidity visuals
+* trend visuals
+* breakout visuals
+
+==================================================
+5. INTERACTIVE PRACTICE
+=======================
+
+Add:
+
+* interactive exercises
+* practice analysis
+* scenario training
+* market reaction simulations
+
+==================================================
+6. SMART EXAMS
+==============
+
+Keep:
+
+* mandatory exam every 5 lessons
+
+Upgrade:
+
+* dynamic questions
+* realistic scenarios
+* adaptive difficulty
+* chart analysis questions
+* psychology questions
+
+After exam:
+
+* explain mistakes deeply
+* recommend lessons automatically
+
+==================================================
+7. LESSON AI MENTOR
+===================
+
+Ask AI inside lessons must become:
+
+* smarter
+* contextual
+* human-like
+* adaptive
+
+Inject:
+
+* lesson context
+* user level
+* previous mistakes
+* current topic
+
+NO repetitive generic answers.
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Explain all simulator upgrades
+2. Explain AI image support
+3. Confirm account switching works
+4. Explain adaptive lesson system
+5. Confirm:
+
+* no UI redesign
+* same app identity preserved
+* same visual structure preserved

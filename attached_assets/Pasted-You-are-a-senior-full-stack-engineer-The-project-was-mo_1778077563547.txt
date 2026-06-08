@@ -1,0 +1,129 @@
+You are a senior full-stack engineer.
+
+The project was moved to a new account, so some systems are broken or missing.
+
+Your job is to FIX everything and RESTORE missing features WITHOUT changing UI design.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT change UI design
+- DO NOT change layout or structure
+- ONLY fix logic and functionality
+
+========================
+🗄️ TASK 1: RECONNECT SYSTEMS
+========================
+
+Since project was moved:
+
+1. Recreate database connection
+- Ensure all tables exist and work
+
+2. Fix AI integration
+- Ensure it uses correct API (OpenRouter or configured provider)
+- Remove any localhost or fake responses
+
+3. Fix email system
+- Ensure Gmail SMTP works correctly
+
+========================
+🌙 TASK 2: DARK MODE (FULL FIX)
+========================
+
+Dark mode is currently broken.
+
+Fix completely:
+
+- No half dark / half light pages
+- Apply dark mode globally to ALL components
+- Fix background, text, borders everywhere
+- Ensure consistency across all pages
+
+Implementation:
+- Use global theme system
+- Apply class to root (body or app root)
+- Fix ALL pages (chat, lessons, simulator, settings)
+
+IMPORTANT:
+- No UI breaking
+- Only fix colors
+
+========================
+💬 TASK 3: RESTORE SUPPORT CHAT
+========================
+
+Support chat is missing from settings.
+
+- Restore support chat access in settings
+- Ensure user can open support chat
+- Ensure messages work correctly
+
+========================
+🤖 TASK 4: FIX "ASK AI" IN LESSONS (CRITICAL)
+========================
+
+This is VERY IMPORTANT.
+
+Problem:
+- AI gives wrong answers
+- Repeats same responses
+- Feels like fake/local responses
+
+Fix:
+
+1. Ensure it calls REAL AI API
+2. Include lesson context in prompt
+3. Pass:
+   - lesson content
+   - user question
+
+4. Ensure dynamic responses (not static)
+5. Remove any hardcoded replies
+
+Result:
+- AI must answer correctly based on lesson
+
+========================
+💬 TASK 5: AI CHAT TITLE GENERATION
+========================
+
+Currently missing.
+
+Add:
+
+- Automatically generate chat title based on first message
+
+Example:
+User: "How does trading work?"
+Title: "Trading basics"
+
+Requirements:
+- Generate once (first message)
+- Save in database
+- Display in chat list
+
+========================
+🧪 TASK 6: GENERAL AI FIX
+========================
+
+- Ensure no fallback fake responses
+- Ensure API always returns real answers
+- Add error handling if API fails
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Confirm systems reconnected:
+   - database
+   - AI
+   - email
+
+2. Confirm:
+   - dark mode fully fixed
+   - support chat restored
+   - Ask AI works correctly
+   - chat titles generated
+
+3. Confirm no UI changes

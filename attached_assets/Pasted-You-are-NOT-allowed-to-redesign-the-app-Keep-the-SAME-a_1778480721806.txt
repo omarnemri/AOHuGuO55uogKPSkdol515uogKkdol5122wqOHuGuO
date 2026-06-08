@@ -1,0 +1,166 @@
+You are NOT allowed to redesign the app.
+
+Keep the SAME app identity, SAME layout structure, SAME visual style.
+
+Only FIX broken systems and improve alignment/logic.
+
+==================================================
+TASK 1: FIX SUBSCRIPTION PAGE UI
+================================
+
+The subscription/plans section in Settings looks bad and unorganized.
+
+Fix ALL of these issues:
+
+* bad spacing
+* broken alignment
+* inconsistent card sizes
+* ugly buttons
+* overflowing content
+* poor dark mode colors
+* wrong responsive behavior
+
+Make subscription cards:
+
+* perfectly aligned
+* smooth
+* premium looking
+* mobile optimized
+* same app style
+
+IMPORTANT:
+
+* NO redesign
+* NO blue colors
+* use transparent green / app colors only
+
+==================================================
+TASK 2: REMOVE THE WORD "STRIPE"
+================================
+
+Users should NEVER see the word:
+"Stripe"
+
+Instead show:
+
+* "Bank Card"
+* "Card Payment"
+
+Keep backend Stripe integration internally,
+but remove Stripe branding from UI completely.
+
+==================================================
+TASK 3: FIX PAYPAL COMPLETELY
+=============================
+
+PayPal is still not working.
+
+Fix:
+
+* invalid_client issues
+* wrong environment usage
+* broken auth flow
+* redirect problems
+* callback validation
+* subscription activation
+
+Requirements:
+
+* successful PayPal payment activates instantly
+* failed payment never activates
+* store payment status in database
+* proper error handling
+* valid JSON responses everywhere
+
+==================================================
+TASK 4: FIX CARD PAYMENT FLOW
+=============================
+
+Card payment flow still has issues.
+
+Fix ALL Stripe backend problems:
+
+* ensure SECRET key is used server-side
+* never use publishable key on backend
+* fix checkout session creation
+* fix webhook validation
+* fix mobile redirect handling
+* fix success/cancel return pages
+
+Again:
+DO NOT show the word "Stripe" in UI.
+
+==================================================
+TASK 5: PHONE NUMBER SYSTEM FIX
+===============================
+
+Phone verification is NOT working.
+
+Fix SMS system completely.
+
+Requirements:
+
+* SMS OTP delivery must work
+* OTP expiration
+* resend cooldown
+* error handling
+* verified/unverified status
+
+==================================================
+TASK 6: MOVE PHONE NUMBER INTO ACCOUNT INFO
+===========================================
+
+Do NOT keep phone verification isolated.
+
+Phone number must appear together with:
+
+* email
+* password
+* account info
+
+inside Settings account section.
+
+Flow:
+
+* add phone number
+* send OTP
+* verify
+* show verified badge
+
+==================================================
+TASK 7: SETTINGS PAGE POLISH
+============================
+
+Improve:
+
+* account section alignment
+* subscription section spacing
+* payment method organization
+* dark mode consistency
+
+Fix:
+
+* mixed colors
+* broken cards
+* white/black conflicts
+* text contrast
+
+==================================================
+TASK 8: FINAL VALIDATION
+========================
+
+After all fixes:
+
+Verify:
+
+* PayPal works
+* card payments work
+* SMS OTP works
+* subscription UI looks clean
+* no broken layouts
+* no blue colors
+* dark mode fully stable
+
+DO NOT redesign the app.
+DO NOT replace the existing style.
+ONLY fix and polish the current implementation.

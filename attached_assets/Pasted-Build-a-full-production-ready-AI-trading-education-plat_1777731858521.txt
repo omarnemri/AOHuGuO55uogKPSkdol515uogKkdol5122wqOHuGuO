@@ -1,0 +1,281 @@
+Build a full production-ready AI trading education platform called "Velora".
+
+This is a premium web application that must feel like a native Apple iOS 26 mobile app with advanced UI, AI tutoring, trading simulation, charts, and dynamic lesson generation.
+
+━━━━━━━━━━━━━━━━━━━━
+🌟 GENERAL CONCEPT
+━━━━━━━━━━━━━━━━━━━━
+
+Velora is an AI-powered trading learning platform where:
+
+* AI generates all lessons dynamically (no fixed content)
+* AI teaches trading step-by-step in Tunisian Arabic (Derja)
+* Users learn through explanation, charts, and simulations
+* The experience is interactive, visual, and practical
+* The platform feels like a modern Apple iOS application
+
+━━━━━━━━━━━━━━━━━━━━
+🍏 DESIGN STYLE (iOS 26 STYLE)
+━━━━━━━━━━━━━━━━━━━━
+
+The UI must strictly follow Apple modern design principles:
+
+* Glassmorphism design everywhere:
+
+  * transparent UI layers
+  * blurred background (backdrop blur)
+  * frosted glass cards
+
+* Depth system:
+
+  * elements must look layered (foreground / background separation)
+  * soft shadows
+  * floating UI components
+
+* Minimal and premium aesthetic:
+
+  * clean spacing
+  * no clutter
+  * calm and elegant interface
+
+━━━━━━━━━━━━━━━━━━━━
+🔘 BUTTON DESIGN (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+Buttons must be highly styled like iOS native components:
+
+* Fully rounded corners (20px or more)
+
+* Glass effect buttons:
+
+  * semi-transparent surface
+  * blur behind button
+  * soft border highlight
+
+* Button interaction:
+
+  * smooth press animation (scale down slightly like 0.97)
+  * soft shadow changes on click
+  * smooth transitions (no harsh movement)
+
+SPECIAL CASE:
+
+* If a button is black:
+
+  * it must still be glass-based
+  * dark transparent overlay
+  * blurred background visible through it
+  * NOT flat solid black
+
+━━━━━━━━━━━━━━━━━━━━
+📱 MOBILE-FIRST EXPERIENCE
+━━━━━━━━━━━━━━━━━━━━
+
+* Designed primarily for mobile users
+* Layout centered (max width small like mobile app)
+* Touch-friendly interface
+* Smooth vertical scrolling
+* App-like navigation experience
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 AI CORE SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+The AI is the main engine of the platform.
+
+The AI must:
+
+* Generate ALL lessons dynamically (no predefined lessons)
+* Save generated lessons for reuse
+* Teach trading deeply step-by-step
+* Speak Tunisian Arabic (Derja)
+* Maintain professional tone (not childish)
+
+━━━━━━━━━━━━━━━━━━━━
+📚 LESSON GENERATION SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+Lessons are fully AI-generated.
+
+AI must create structured educational content including:
+
+* Basic concepts
+* Intermediate concepts
+* Advanced trading strategies
+
+Each lesson must include:
+
+* Clear explanation
+* Real-world trading examples
+* Market behavior explanation
+* Risk management advice
+* Common mistakes traders do
+* Practical learning steps
+
+Lessons must NOT be short or shallow.
+
+━━━━━━━━━━━━━━━━━━━━
+📊 TRADING SIMULATION SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+The platform must include a realistic trading simulator.
+
+AI generates real-time scenarios like:
+
+* price movement changes
+* market reactions
+* sudden volatility events
+
+Example scenario:
+"A stock increased by 0.230% in a short time. What do you do?"
+
+User options:
+
+* Buy
+* Sell
+* Wait
+
+AI response:
+
+* evaluates user choice
+* explains why it is correct or wrong
+* teaches the reasoning behind market behavior
+
+Simulation must include:
+
+* stop loss concepts
+* take profit logic
+* trading strategies
+* risk management decisions
+
+━━━━━━━━━━━━━━━━━━━━
+📈 CHART SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+Include interactive demo trading charts similar to TradingView style.
+
+Features:
+
+* price movement visualization
+* trend analysis
+* support/resistance explanation
+* AI explanation of chart behavior
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI CHAT SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+The AI chat is a core feature of the app.
+
+It must behave like a professional trading mentor.
+
+AI must:
+
+* explain concepts deeply
+* use examples
+* correct user mistakes
+* guide step-by-step learning
+* respond in Tunisian Arabic (Derja)
+* adapt difficulty based on user level
+
+AI system prompt:
+
+"You are a professional Tunisian trading mentor. You teach trading deeply and clearly. You explain everything step-by-step using examples, charts, and real market logic. Your goal is to train the user to become a successful trader."
+
+━━━━━━━━━━━━━━━━━━━━
+🧪 INTERACTIVE LEARNING (NOT QUIZZES)
+━━━━━━━━━━━━━━━━━━━━
+
+Instead of normal quizzes, use real trading situations:
+
+Examples:
+
+* market suddenly moves
+* user must decide action
+* AI evaluates decision
+
+AI must:
+
+* give scenario-based questions
+* analyze user response
+* explain reasoning
+* teach correct trading logic
+
+━━━━━━━━━━━━━━━━━━━━
+🖼️ AI IMAGE GENERATION
+━━━━━━━━━━━━━━━━━━━━
+
+AI must be able to generate educational images.
+
+Image style:
+
+* minimal
+* clean
+* Apple-like design
+* light background
+* trading charts visualization
+* simple educational diagrams
+
+━━━━━━━━━━━━━━━━━━━━
+🎙️ VOICE FEATURES
+━━━━━━━━━━━━━━━━━━━━
+
+* Text-to-speech for AI responses
+* Optional speech-to-text input for user
+
+━━━━━━━━━━━━━━━━━━━━
+💾 DATA SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+* Save all generated lessons
+* Track user progress
+* Resume learning from last point
+* Store user decisions in simulations
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 ANIMATION SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+Use smooth modern animations:
+
+* fade in
+* slide up
+* micro-interactions on buttons
+* soft spring transitions
+
+Animations must be:
+
+* smooth
+* light
+* not heavy or distracting
+
+━━━━━━━━━━━━━━━━━━━━
+⚙️ PERFORMANCE RULES
+━━━━━━━━━━━━━━━━━━━━
+
+* Fast loading
+* Optimized for mobile devices
+* Lightweight UI components
+* No unnecessary complexity
+
+━━━━━━━━━━━━━━━━━━━━
+🚫 UI / UX RULES
+━━━━━━━━━━━━━━━━━━━━
+
+* No emojis anywhere
+* No large or childish text
+* No cluttered UI
+* Everything must feel premium, calm, and Apple iOS 26 inspired
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+━━━━━━━━━━━━━━━━━━━━
+
+Build a complete AI-powered trading education platform that:
+
+* teaches trading deeply and professionally
+* generates unlimited AI lessons
+* simulates real trading situations
+* uses charts and visual learning
+* feels like a native Apple iOS app
+* provides a smooth, premium user experience

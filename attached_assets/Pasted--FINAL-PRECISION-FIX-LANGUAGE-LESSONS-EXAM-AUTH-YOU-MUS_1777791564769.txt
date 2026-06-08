@@ -1,0 +1,189 @@
+🚨 FINAL PRECISION FIX – LANGUAGE + LESSONS + EXAM + AUTH
+
+YOU MUST FIX THESE EXACT ISSUES. DO NOT CHANGE OTHER PARTS.
+
+━━━━━━━━━━━━━━━━━━━━
+🌍 1. LANGUAGE SYSTEM (CRITICAL FIX)
+━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM:
+
+* English mode still shows Arabic text
+* Tunisian mode shows formal Arabic (Fosha), not Derja
+
+FIX:
+
+1. FULL TRANSLATION SYSTEM REQUIRED
+
+* ALL UI text must be stored in translation files:
+
+Example:
+
+translations = {
+en: { home: "...", lesson: "...", continue: "..." },
+tn: { home: "...", lesson: "...", continue: "..." }
+}
+
+2. TUNISIAN DERJA RULE:
+
+* MUST be real Tunisian dialect (NOT formal Arabic)
+  Examples:
+* "فهمت الدرس" → "فهمت الدرس"
+* "التالي" → "كمل"
+* "اختر الإجابة" → "اختار"
+
+3. NO MIXED LANGUAGE:
+
+* If English selected → 100% English
+* If Tunisian selected → 100% Derja
+
+━━━━━━━━━━━━━━━━━━━━
+📚 2. LESSON SYSTEM (MAJOR FIX)
+━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM:
+
+* lessons are simple QCM
+* no real learning
+
+FIX:
+
+Each lesson MUST be structured like:
+
+1. Explanation (Derja)
+2. Real example
+3. Practical exercise (NOT QCM)
+
+EXERCISE TYPES:
+
+* Writing answer (text input)
+
+* Calculation:
+  Example:
+  "عندك 100$ و leverage 1:100
+  السوق طاح -0.43%
+  احسب الخسارة"
+
+* Thinking question:
+  "شنوا تعمل في الحالة هذي و علاش؟"
+
+━━━━━━━━━━━━━━━━━━━━
+💬 3. INTERACTION INSIDE LESSON
+
+ADD:
+
+* "اسأل AI" button inside lesson
+
+USER CAN:
+
+* ask anything about lesson
+* AI answers instantly
+
+FLOW:
+
+* user reads lesson
+* asks questions if needed
+* clicks:
+  "فهمت" / "Continue"
+
+THEN:
+→ unlock exercises
+
+━━━━━━━━━━━━━━━━━━━━
+🧪 4. EXERCISE SYSTEM (UPGRADE)
+
+NO single question.
+
+Each lesson must include:
+
+* multiple exercises
+* mixed types:
+
+  * calculation
+  * reasoning
+  * short text answers
+
+AI MUST:
+
+* correct answers
+* explain mistakes
+* give step-by-step solution
+
+━━━━━━━━━━━━━━━━━━━━
+🧪 5. EXAM SYSTEM (CRITICAL FIX)
+
+PROBLEM:
+
+* exam not appearing
+
+FIX:
+
+RULE:
+
+AFTER 5 COMPLETED LESSONS:
+→ EXAM MUST AUTOMATICALLY UNLOCK
+
+EXAM CONTENT:
+
+* last 5 lessons
+* * 1 old lesson
+
+IF USER FAILS:
+
+* mark lesson RED
+* show:
+  "يلزمك تراجع الدرس هذا"
+
+IF USER PASSES:
+
+* still retest later
+
+━━━━━━━━━━━━━━━━━━━━
+📚 6. LESSON HISTORY
+
+ADD PAGE:
+
+* list of completed lessons
+* failed lessons (red)
+* allow revisit anytime
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 7. AUTH SYSTEM (GMAIL VERIFICATION)
+
+PROBLEM:
+
+* no real email verification
+
+FIX:
+
+USER REGISTRATION FLOW:
+
+1. user enters email
+2. system sends verification code to Gmail
+3. user enters code
+4. account is created
+
+REQUIREMENTS:
+
+* email must be linked to account
+* no account without verification
+
+━━━━━━━━━━━━━━━━━━━━
+⚠️ IMPORTANT RULES
+
+* lessons must NOT be QCM only
+* must include real thinking
+* must simulate real trading logic
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Fix system so that:
+
+✔ language fully correct (Derja / English)
+✔ lessons are deep + interactive
+✔ exercises are real (math + thinking)
+✔ AI helps inside lesson
+✔ exam unlocks correctly
+✔ gmail verification works
+✔ user truly learns trading

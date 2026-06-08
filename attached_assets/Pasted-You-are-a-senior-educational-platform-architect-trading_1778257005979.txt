@@ -1,0 +1,314 @@
+You are a senior educational platform architect, trading mentor system designer, AI learning engineer, and advanced frontend developer.
+
+The lessons page dark mode is now fixed.
+
+NOW your mission is to MASSIVELY UPGRADE the ENTIRE LEARNING EXPERIENCE without changing the existing UI identity.
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* redesign lesson pages
+* replace layouts
+* change app identity
+* remove current structure
+* simplify lessons
+
+KEEP:
+
+* exact same visual style
+* exact same lesson page structure
+* exact same branding
+* exact same navigation
+* exact same animations
+
+ONLY:
+
+* massively improve lesson depth
+* improve educational realism
+* improve teaching quality
+* improve learning immersion
+
+==================================================
+MAIN GOAL
+=========
+
+The app must feel like a REAL professional trading academy.
+
+I do NOT want:
+
+* short generic lessons
+* basic paragraphs
+* shallow explanations
+
+I want:
+
+* immersive lessons
+* emotional storytelling
+* realistic examples
+* deep teaching
+* visual explanations
+* progressive learning
+* intelligent adaptive teaching
+
+The app must teach BETTER than YouTube courses.
+
+==================================================
+STEP 1 — FULL LESSON REBUILD
+============================
+
+Rebuild ALL lessons content professionally.
+
+Each lesson must include:
+
+1. Deep detailed explanations
+
+* explain concepts slowly
+* beginner-friendly
+* then progressively advanced
+
+2. Real trading stories
+   Examples:
+
+* famous market crashes
+* trader mistakes
+* emotional decisions
+* greed/fear examples
+* manipulation stories
+* institutional trading examples
+
+3. Real-world market examples
+   Include:
+
+* Forex examples
+* Crypto examples
+* Gold examples
+* stock market examples
+
+4. Psychological explanations
+   Teach:
+
+* patience
+* discipline
+* fear
+* revenge trading
+* overtrading
+* emotional management
+
+==================================================
+STEP 2 — ADVANCED VISUAL LEARNING
+=================================
+
+DO NOT use external images from internet.
+
+Create ALL visuals manually using:
+
+* CSS
+* SVG
+* animations
+* gradients
+* custom educational graphics
+
+Examples:
+
+* animated candlesticks
+* trend movement
+* support/resistance zones
+* RSI explanation graphics
+* moving average visuals
+* bullish vs bearish examples
+* liquidity concepts
+* breakout examples
+
+Visuals must feel:
+
+* interactive
+* educational
+* modern
+* premium
+
+==================================================
+STEP 3 — LESSON STORY MODE
+==========================
+
+Add storytelling mode inside lessons.
+
+Examples:
+
+* explain lessons like a mentor teaching
+* simulate real trader experiences
+* explain historical events dramatically
+* create immersive educational moments
+
+The user should feel:
+
+* emotionally connected
+* motivated
+* engaged
+
+==================================================
+STEP 4 — ADAPTIVE LEARNING AI
+=============================
+
+The platform must adapt to user level.
+
+System should detect:
+
+* beginner
+* intermediate
+* advanced
+
+Then:
+
+* simplify explanations for beginners
+* deepen technical details for advanced users
+
+Track:
+
+* weak topics
+* strong topics
+* exam mistakes
+* learning speed
+
+Recommend:
+
+* next lessons
+* revision lessons
+* practice exams
+
+==================================================
+STEP 5 — PROFESSIONAL EXAMS
+===========================
+
+Keep:
+
+* mandatory exam every 5 lessons
+
+BUT massively improve it.
+
+Add:
+
+* scenario-based questions
+* chart analysis questions
+* risk management situations
+* emotional trading situations
+
+After exam:
+
+* explain mistakes deeply
+* explain WHY answer is wrong
+* suggest lessons to revise
+
+==================================================
+STEP 6 — LESSON AUDIO SYSTEM
+============================
+
+Add immersive narration system.
+
+Lessons should support:
+
+* teacher-style voice narration
+* synced reading
+* professional tone
+
+Voice should feel:
+
+* calm
+* educational
+* realistic
+
+==================================================
+STEP 7 — LEARNING PROGRESSION SYSTEM
+====================================
+
+Create advanced progression tracking.
+
+Add:
+
+* mastery percentage
+* topic confidence
+* weak-topic alerts
+* revision reminders
+* streak system
+* learning consistency tracking
+
+==================================================
+STEP 8 — LESSON INTERACTION IMPROVEMENTS
+========================================
+
+Add:
+
+* expandable explanations
+* mini interactive exercises
+* animated examples
+* practice zones
+* quick recap cards
+* smart summaries
+
+==================================================
+STEP 9 — ASK AI INSIDE LESSONS (MAJOR FIX)
+==========================================
+
+Ask AI must become MUCH smarter.
+
+Current behavior is too generic.
+
+Fix completely:
+
+1. Inject full lesson context:
+
+* lesson title
+* topic
+* current chapter
+* user level
+* previous mistakes
+
+2. AI must:
+
+* answer naturally
+* answer differently each time
+* explain like a mentor
+* simplify when needed
+
+3. NO repeated template answers
+
+4. Use REAL OpenRouter AI responses only
+
+==================================================
+STEP 10 — LESSON EXPERIENCE QUALITY
+===================================
+
+The learning experience must feel:
+
+* premium
+* emotional
+* intelligent
+* immersive
+* realistic
+* highly educational
+
+The user should feel:
+"This app teaches better than normal courses."
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Explain all lesson upgrades
+2. Confirm:
+
+* lessons rebuilt deeply
+* visuals upgraded
+* storytelling added
+* adaptive learning added
+* exams upgraded
+* Ask AI improved
+* progression system added
+
+3. Confirm:
+
+* NO UI redesign
+* SAME app identity preserved
+* SAME lesson page structure preserved

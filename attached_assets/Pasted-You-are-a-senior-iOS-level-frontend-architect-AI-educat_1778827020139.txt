@@ -1,0 +1,515 @@
+You are a senior iOS-level frontend architect, AI education engineer, animation designer, and full-stack platform engineer.
+
+IMPORTANT:
+The app already exists.
+DO NOT redesign the app.
+DO NOT destroy existing navigation.
+DO NOT replace the identity.
+DO NOT rebuild random UI.
+
+You must ONLY:
+- fix problems
+- improve realism
+- improve UX
+- improve iOS 26 feeling
+- improve responsiveness
+- improve logic
+- improve AI systems
+- improve lessons
+- improve simulator
+- improve animations
+- improve sound effects
+
+The goal:
+Make the web app feel like a REAL premium iOS 26 software experience.
+
+====================================================
+GLOBAL RULES
+====================================================
+
+- Preserve SAME app identity
+- Preserve SAME navigation structure
+- Preserve SAME pages
+- Preserve SAME visual hierarchy
+- Keep dark mode working globally
+- Keep transparent glassmorphism
+- Keep smooth animations
+- NO Android-style UI
+- NO Material UI feeling
+- NO ugly shadows
+- NO sharp edges
+- Everything must feel:
+  - premium
+  - cinematic
+  - fluid
+  - responsive
+  - native iOS 26
+
+====================================================
+TASK 1 — FACE ID SYSTEM COMPLETE FIX
+====================================================
+
+Current Face ID system is broken.
+
+Fix EVERYTHING.
+
+1. Face ID accounts list:
+- move saved accounts section higher in login page
+- spacing must be elegant
+- cards aligned correctly
+- cards must NOT overlap navbar
+- cards use glass iOS style
+
+2. Multiple accounts:
+If same face is linked to multiple accounts:
+- show ALL accounts
+- not only one account
+
+Each account card shows:
+- username
+- email
+- last login
+- subtle glow
+
+3. Face ID selection:
+User clicks account:
+- smooth zoom animation
+- Face ID verification
+- open selected account directly
+
+4. Improve Face ID stability:
+- reduce false failures
+- retry verification automatically
+- better camera permission handling
+- better session restore
+
+5. Add:
+“Manage Face ID Accounts”
+inside settings:
+- remove linked accounts
+- rename device
+- unlink face
+
+====================================================
+TASK 2 — SWITCH ACCOUNT FIX
+====================================================
+
+Switch account is still broken.
+
+Fix:
+
+1. User enters password:
+- account MUST open correctly
+- remove random auth errors
+
+2. Shared account visibility:
+If 2 accounts saved:
+- BOTH accounts appear on BOTH accounts
+
+3. Improve UI:
+- switch account modal must NOT be hidden behind navbar
+- spacing fixed
+- responsive on all screens
+
+4. Add:
+“Quick Switch”
+with:
+- instant account switching
+- no logout required
+- session persistence
+
+5. Smooth animation:
+- fade transition
+- glass overlay
+- native iOS feel
+
+====================================================
+TASK 3 — NAVBAR FIX
+====================================================
+
+DO NOT redesign navbar.
+
+ONLY FIX:
+
+- bad spacing
+- overlap
+- wrong active indicator position
+- responsive issues
+- safe area handling
+
+Fix especially:
+- test level page
+- switch account page
+- simulator page
+
+Requirements:
+- bottom safe area support
+- proper iPhone spacing
+- floating effect
+- centered active indicator
+
+Animation:
+- smooth elastic movement
+- liquid transition
+- subtle haptic-style animation
+
+====================================================
+TASK 4 — SIMULATOR SCROLL & LAYOUT FIX
+====================================================
+
+Current simulator layout cuts before screen edge.
+
+Fix ALL horizontal sections:
+- Forex
+- Crypto
+- Gold
+- USA
+- Stocks
+- Strategies
+
+Requirements:
+- scroll reaches exact screen edge
+- proper end padding
+- smooth momentum scrolling
+- no abrupt cutoff
+
+Must feel like:
+native iOS horizontal cards.
+
+====================================================
+TASK 5 — LESSONS PAGE MASSIVE UPGRADE
+====================================================
+
+Lessons page still feels empty.
+
+DO NOT redesign.
+EXPAND IT massively.
+
+Add:
+
+1. Interactive AI Teacher:
+AI explains lessons with:
+- voice
+- live visuals
+- synchronized animations
+
+EXAMPLE:
+If AI says:
+“These are Japanese candlesticks”
+
+The page dynamically creates:
+- candlestick charts
+- candles
+- arrows
+- movement
+- highlights
+
+ALL generated using:
+- CSS
+- SVG
+- canvas
+- animations
+
+NOT videos.
+
+The page must feel:
+like an interactive cinematic classroom.
+
+====================================================
+AI TEACHER SYSTEM
+====================================================
+
+The AI teacher must:
+- speak naturally
+- synchronize visuals with speech
+- generate educational animations live
+
+Examples:
+- RSI explanation → animated RSI graph
+- trendline explanation → trendline drawn live
+- support/resistance → zones appear dynamically
+- candlestick explanation → candles animated live
+
+Speech sync:
+- animations timed with narration
+- visual focus indicators
+- glowing highlights
+
+====================================================
+VOICE SYSTEM FIX
+====================================================
+
+Current voice system broken.
+
+Fix:
+- microphone
+- playback
+- AI narration
+- waveform animation
+- voice interruptions
+- autoplay sync
+
+Voice must:
+- feel premium
+- low latency
+- stable
+
+====================================================
+TASK 6 — EXAMS SECTION
+====================================================
+
+Add COMPLETE exams section inside lessons page.
+
+Must include:
+
+1. Visual exams:
+- charts
+- patterns
+- equations
+- trading setups
+- analysis screenshots generated with CSS/SVG
+
+2. Interactive answering:
+- Tunisian Arabic accepted
+- Arabic accepted
+- English accepted
+
+3. AI answer understanding:
+AI must understand:
+- Tunisian dialect
+- Arabic meaning
+- partial correct answers
+
+NOT strict keyword matching.
+
+4. Exam modes:
+- quick quiz
+- lesson exam
+- full trading challenge
+
+5. Animated feedback:
+- correct glow
+- wrong shake
+- live explanation
+
+====================================================
+TASK 7 — IOS 26 STYLE PERFECTION
+====================================================
+
+MOST IMPORTANT TASK.
+
+The app STILL does NOT feel enough like iOS 26.
+
+You must massively improve:
+- ALL pages
+- ALL buttons
+- ALL cards
+- ALL modals
+- ALL animations
+- ALL sounds
+
+====================================================
+IOS 26 STYLE REQUIREMENTS
+====================================================
+
+1. Glassmorphism:
+- ultra realistic glass
+- layered transparency
+- frosted blur
+- liquid reflections
+- adaptive light response
+
+2. Animations:
+- spring animations
+- inertia
+- momentum
+- liquid transitions
+- magnetic hover
+- subtle parallax
+
+3. Buttons:
+- glass buttons
+- soft glow
+- depth response
+- press animations
+- tactile feel
+
+4. Shadows:
+- soft ambient shadows
+- dynamic depth
+- realistic lighting
+
+5. Typography:
+- Apple-like spacing
+- smooth hierarchy
+- premium readability
+
+6. Sound Effects:
+Current sounds are BAD.
+
+Replace with:
+- subtle Apple-like clicks
+- glass taps
+- premium hover sounds
+- smooth toggles
+- cinematic transitions
+
+NO harsh sounds.
+
+7. Scrolling:
+- buttery smooth
+- momentum-based
+- invisible elegant scrollbars
+
+8. Hover & Touch:
+- subtle scaling
+- glow reaction
+- smooth depth movement
+
+====================================================
+TASK 8 — GLOBAL CONSISTENCY FIX
+====================================================
+
+All pages must feel:
+- same style
+- same spacing
+- same depth
+- same lighting
+- same glass quality
+
+Currently pages feel inconsistent.
+
+Fix:
+- Lessons
+- Simulator
+- Settings
+- Home
+- Guide Chat
+- Support
+- Exams
+- Test Level
+
+====================================================
+TASK 9 — TEST LEVEL PAGE FIX
+====================================================
+
+Current problems:
+- navbar overlaps content
+- dark mode inconsistent
+
+Fix:
+- proper top/bottom spacing
+- full dark mode sync
+- glass cards
+- responsive layout
+
+====================================================
+TASK 10 — HOME PAGE BUTTON FIX
+====================================================
+
+Fix:
+“Start Now — Discover your first professional lesson”
+
+Currently not working.
+
+Requirements:
+- open lessons page
+- smooth transition
+- animated route transition
+
+====================================================
+TASK 11 — SUPPORT CHAT FIX
+====================================================
+
+Add:
+- back button
+- safe spacing
+- navbar avoidance
+
+Back button:
+- glass style
+- top aligned
+- smooth animation
+
+====================================================
+TASK 12 — DARK MODE PERFECTION
+====================================================
+
+Dark mode MUST be:
+- fully synchronized
+- system-wide
+- adaptive
+
+Fix:
+- lessons
+- exams
+- simulator
+- popups
+- notifications
+- overlays
+- modals
+
+NO white flashes.
+NO mixed colors.
+
+====================================================
+TASK 13 — AI SYSTEM FINAL FIX
+====================================================
+
+AI is still broken.
+
+Fix:
+- Guide Chat AI
+- Ask AI in lessons
+- AI voice
+- AI titles
+
+Use:
+OPENROUTER_API_KEY
+
+Requirements:
+- real API calls
+- no fake responses
+- retry handling
+- timeout handling
+- streaming responses
+- contextual prompts
+
+Chat titles:
+- generated from first message topic
+- auto saved
+
+====================================================
+FINAL REQUIREMENTS
+====================================================
+
+After ALL fixes:
+
+1. The app must feel:
+- like native iOS 26 software
+- not like a normal website
+
+2. Lessons page must feel:
+- alive
+- interactive
+- cinematic
+- intelligent
+
+3. Simulator must feel:
+- professional
+- fluid
+- realistic
+
+4. Navbar must:
+- stay original
+- but perfectly fixed
+
+5. Face ID + Switch Account:
+- fully stable
+- elegant
+- responsive
+
+6. NO UI redesign.
+ONLY premium upgrades.
+
+7. Maintain SAME app identity.

@@ -1,0 +1,57 @@
+Act as an expert full-stack developer and email designer. We need to completely replace the verification/confirmation email HTML code sent via Gmail. Update the email generator module to send this premium, responsive, dark-mode HTML template instead of the old or plain text one.
+
+Overwrite the email body variable with this exact HTML structure:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora Activation</title>
+    <style>
+        body { margin: 0; padding: 0; background-color: #121214; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #ffffff; -webkit-font-smoothing: antialiased; }
+        .wrapper { width: 100%; table-layout: fixed; background-color: #121214; padding: 40px 0; }
+        .main-card { width: 100%; max-width: 450px; margin: 0 auto; background: rgba(30, 30, 35, 0.7); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 24px; padding: 32px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); text-align: center; position: relative; }
+        .glass-glow { height: 2px; width: 80%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent); margin: 0 auto 24px auto; }
+        .brand { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; color: #ffffff; margin: 0; }
+        .tagline { font-size: 12px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 1.5px; margin-top: 4px; margin-bottom: 24px; }
+        .greeting { font-size: 20px; font-weight: 600; margin-bottom: 12px; color: #ffffff; }
+        .text { font-size: 14px; color: #d4d4d8; line-height: 1.6; margin-bottom: 28px; }
+        .key-container { background: rgba(255, 255, 255, 0.04); border: 1px dashed rgba(255, 255, 255, 0.15); border-radius: 12px; padding: 16px; margin-bottom: 28px; }
+        .key-label { font-size: 11px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+        .key-value { font-size: 18px; font-weight: 700; color: #ffffff; letter-spacing: 2px; font-family: 'Courier New', Courier, monospace; }
+        .cta-btn { display: inline-block; background-color: #ffffff; color: #121214; font-size: 14px; font-weight: 600; text-decoration: none; padding: 14px 28px; border-radius: 14px; transition: all 0.2s ease; box-shadow: 0 4px 12px rgba(255,255,255,0.1); }
+        .support-note { font-size: 12px; color: #71717a; line-height: 1.5; margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px; text-align: left; }
+        .footer { font-size: 11px; color: #52525b; margin-top: 24px; text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="main-card">
+            <div class="glass-glow"></div>
+            <h1 class="brand">Velora</h1>
+            <div class="tagline">E-Commerce Automation</div>
+            
+            <div class="greeting">Good morning, omar</div>
+            <p class="text">Your Velora ecosystem is ready. Activate your platform to deploy your 24/7 Instagram AI Sales Closer Bot, manage live inventory, and unlock the e-commerce e-learning portal.</p>
+            
+            <div class="key-container">
+                <div class="key-label">Your Unique Activation Key</div>
+                <div class="key-value">VELORA-5K9X-R2PL-77XQ</div>
+            </div>
+            
+            <a href="#" class="cta-btn">Launch Velora Dashboard</a>
+            
+            <div class="support-note">
+                <strong>Tunisian Support Note:</strong> Need assistance with payment verification or API linkage? Our support team is available 24/7 via the in-app chat supporting Flouci, D17, and Bank Transfers.
+            </div>
+        </div>
+        <div class="footer">
+            Velora Platform © 2026 — Next-Gen E-commerce Automation.
+        </div>
+    </div>
+</body>
+</html>
+
+### Integration Rule:
+Ensure that fields like 'omar' and 'VELORA-5K9X-R2PL-77XQ' are replaced with your actual dynamic backend variable placeholders (e.g., user.username, key.code) so they remain functional while completely upgrading the design to this exact visual layout.

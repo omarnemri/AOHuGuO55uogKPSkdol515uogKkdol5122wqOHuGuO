@@ -1,0 +1,345 @@
+You are a senior full-stack engineer, Apple-level UI engineer, AI systems engineer, and educational product architect.
+
+The app is now visually excellent.
+DO NOT redesign anything anymore.
+
+ONLY fix the remaining issues and deepen the experience professionally.
+
+==================================================
+CRITICAL RULES
+==============
+
+* KEEP current iOS 26 style
+* KEEP current animations
+* KEEP current glassmorphism
+* KEEP current layout
+* KEEP current navigation
+* DO NOT downgrade visuals
+* DO NOT redesign pages
+
+ONLY:
+
+* fix missing logic
+* complete unfinished systems
+* deepen features
+* polish interactions
+
+==================================================
+TASK 1: FIX SUBSCRIPTION PURCHASE BUTTON
+========================================
+
+Subscription UI looks excellent now.
+
+BUT:
+When selecting:
+
+* 1 month
+* 3 months
+* 6 months
+
+The Buy button sometimes disappears.
+
+Fix:
+
+* selection state logic
+* rendering logic
+* responsive layout
+* z-index issues
+* overflow issues
+* conditional rendering bugs
+
+Requirements:
+
+* Buy button ALWAYS visible
+* smooth animated appearance
+* premium Apple-style CTA button
+* fixed on all devices
+
+==================================================
+TASK 2: RECONNECT ALL BACKEND SERVICES AFTER MIGRATION
+======================================================
+
+The project moved to a NEW account.
+
+Secrets already exist:
+
+* OPENROUTER_API_KEY
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+* STRIPE_SECRET_KEY
+* STRIPE_WEBHOOK_SECRET
+
+BUT systems are still not connected.
+
+Reconnect EVERYTHING correctly.
+
+==================================================
+2A — FIX OPENROUTER AI
+======================
+
+AI is STILL broken in:
+
+* Guide AI
+* Ask AI inside lessons
+* chat AI
+* title generation
+
+Requirements:
+
+* use OPENROUTER_API_KEY correctly
+* correct API endpoint
+* proper headers
+* async handling
+* retry logic
+* timeout handling
+* streaming support if possible
+
+IMPORTANT:
+Remove ALL fake/local responses completely.
+
+==================================================
+ASK AI FIX
+==========
+
+Ask AI inside lessons MUST:
+
+* understand lesson content
+* answer based on current lesson
+* support:
+
+  * Tunisian Derja
+  * Arabic
+  * English
+* generate intelligent answers
+* avoid repetitive responses
+
+==================================================
+CHAT TITLE FIX
+==============
+
+Chat titles must:
+
+* auto-generate from first message
+* update correctly
+* reflect real topic
+
+==================================================
+2B — FIX GMAIL EMAIL SYSTEM
+===========================
+
+Reconnect Gmail SMTP correctly.
+
+Fix:
+
+* verification emails
+* forgot password OTP
+* activation emails
+* resend code system
+
+Requirements:
+
+* stable delivery
+* expiration handling
+* retry logic
+* proper logging
+
+==================================================
+2C — FIX STRIPE PAYMENT SYSTEM
+==============================
+
+Reconnect Stripe completely.
+
+Requirements:
+
+* checkout session works
+* webhook works
+* instant activation works
+* subscription updates correctly
+* payment validation works
+* no invalid key usage
+* no publishable key server-side
+
+==================================================
+TASK 3: PREMIUM ACTIVATION POPUP
+================================
+
+The activation warning popup is STILL not implemented correctly.
+
+I want EXACTLY this behavior:
+
+Users CAN:
+
+* browse lessons
+* browse simulator
+* browse features
+
+BUT:
+when trying to USE locked premium functionality:
+
+SHOW:
+
+* centered popup
+* elegant glassmorphism modal
+* smooth appearance animation
+* subtle shake animation
+* vibration on mobile
+
+Popup message:
+"Your account requires activation"
+
+Add button:
+"Open Subscription"
+
+IMPORTANT:
+The button MUST redirect directly to:
+Settings → Subscription section
+
+NOT generic settings page.
+
+==================================================
+TASK 4: MASSIVE LESSONS PAGE UPGRADE
+====================================
+
+The lessons page still feels too empty.
+
+This page should be the MOST advanced page in the app.
+
+Transform it into a REAL premium educational experience.
+
+==================================================
+ADD MANY NEW FEATURES
+=====================
+
+1. Lesson overview system:
+
+* estimated duration
+* difficulty
+* skills learned
+* progress indicators
+
+2. Interactive learning:
+
+* collapsible explanations
+* animated diagrams
+* expandable examples
+* interactive market simulations
+
+3. Educational visuals:
+   Create using:
+
+* CSS
+* SVG
+* animations
+
+NO external images.
+
+Examples:
+
+* candlestick animations
+* trend movement
+* RSI visualization
+* support/resistance graphics
+* fake live examples
+
+4. Storytelling system:
+   Add:
+
+* trading history stories
+* real market events
+* psychology examples
+* trader mistakes
+* famous historical moments
+
+5. Advanced quizzes:
+
+* smarter questions
+* mixed difficulty
+* practical scenarios
+* interactive explanations after answers
+
+6. Progression system:
+
+* learning path
+* milestones
+* achievement system
+* visual progression
+
+7. Audio learning:
+   Improve voice lessons:
+
+* smoother playback
+* synced narration
+* premium controls
+* better voice UX
+
+8. Personalized learning:
+   Adapt lessons based on:
+
+* beginner
+* intermediate
+* advanced
+
+==================================================
+TASK 5: SOUND EFFECTS POLISH
+============================
+
+Current sounds are good BUT improve them further.
+
+Make sounds feel:
+
+* softer
+* richer
+* more Apple-like
+* more premium
+* spatial
+* subtle
+
+Improve:
+
+* button tap
+* modal open
+* navigation transitions
+* success feedback
+* activation success
+* lesson completion
+
+==================================================
+TASK 6: FINAL GLOBAL POLISH
+===========================
+
+Add more premium polish globally:
+
+* smoother transitions
+* refined spacing
+* better blur layers
+* softer shadows
+* premium loading states
+* elegant skeleton loaders
+* subtle floating motion
+
+==================================================
+FINAL VALIDATION
+================
+
+Verify ALL:
+
+✅ Buy button fixed
+✅ OpenRouter AI works
+✅ Ask AI works
+✅ AI chat works
+✅ AI titles work
+✅ Gmail emails work
+✅ Stripe works
+✅ activation popup works
+✅ popup redirects correctly
+✅ lessons page massively upgraded
+✅ educational visuals added
+✅ storytelling system added
+✅ sound effects improved
+✅ no fake AI responses
+✅ no localhost references
+✅ same iOS 26 identity preserved
+✅ no redesign regression
+
+DO NOT redesign the app.
+ONLY perfect and complete it professionally.

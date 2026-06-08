@@ -1,0 +1,158 @@
+You are a senior full-stack engineer.
+
+The app is working but has critical UI bugs and system issues.
+
+Your job is to FIX everything WITHOUT changing the design style.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT redesign UI
+- DO NOT change layout structure
+- ONLY fix broken parts and improve consistency
+- Keep original app style (NO blue color)
+
+========================
+🌙 TASK 1: DARK MODE FIX (CRITICAL)
+========================
+
+Problem:
+- Pages are half dark / half light
+- Inconsistent colors
+
+Fix:
+
+1. Apply dark mode globally to entire app
+2. Ensure ALL components follow same theme
+3. Fix:
+   - backgrounds
+   - text colors
+   - cards
+   - inputs
+   - chat
+   - lessons
+   - simulator
+
+4. Use ONE global theme system
+5. Ensure no white sections remain in dark mode
+
+IMPORTANT:
+- Keep same style
+- Only fix colors consistency
+
+========================
+📧 TASK 2: EMAIL (GMAIL) FIX
+========================
+
+Problem:
+- Verification codes not being delivered
+
+Fix:
+
+1. Use nodemailer with Gmail SMTP
+2. Ensure correct config:
+
+- host: smtp.gmail.com
+- port: 587
+- secure: false
+
+3. Use:
+- process.env.GMAIL_USER
+- process.env.GMAIL_APP_PASSWORD
+
+4. Add logs:
+- email sent
+- email error
+
+5. Ensure OTP codes are actually generated and saved
+
+========================
+🔢 TASK 3: STEP UI FIX (1-2-3)
+========================
+
+Problem:
+- Blue color is used (NOT allowed)
+- Circles are misaligned
+- Design breaks when resizing
+
+Fix:
+
+1. REMOVE blue color completely
+2. Use app color style (neutral / existing theme)
+3. Fix circle alignment:
+   - perfectly centered numbers
+   - consistent size
+4. Active step:
+   - use subtle highlight (NOT blue)
+5. Ensure responsive and stable
+
+========================
+📱 TASK 4: MOBILE ONLY MODE
+========================
+
+Make app work ONLY on mobile screens:
+
+1. Detect screen width
+2. If desktop:
+   - show message:
+     "This app is only available on mobile devices"
+
+3. Hide main app content on large screens
+
+========================
+🤖 TASK 5: ASK AI FIX (IMPORTANT)
+========================
+
+Problem:
+- Gives same repeated answers
+- Feels fake
+
+Fix:
+
+1. Ensure real API call (OpenRouter)
+2. Remove any static responses
+3. Include:
+   - lesson content
+   - user question
+
+4. Ensure dynamic answers
+
+========================
+📊 TASK 6: ADMIN USER HISTORY (IMPORTANT)
+========================
+
+Add full activity tracking:
+
+Track:
+
+- login attempts
+- password changes
+- email changes
+- activation key usage
+- subscription updates
+
+Store in database:
+
+user_activity_logs:
+- id
+- user_id
+- action
+- timestamp
+- metadata
+
+In admin panel:
+
+- show timeline per user
+- newest → oldest
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Confirm dark mode fully fixed
+2. Confirm email sending works
+3. Confirm UI steps fixed (no blue)
+4. Confirm mobile-only mode working
+5. Confirm user activity logs added
+6. Confirm Ask AI fixed
+7. Confirm NO UI redesign

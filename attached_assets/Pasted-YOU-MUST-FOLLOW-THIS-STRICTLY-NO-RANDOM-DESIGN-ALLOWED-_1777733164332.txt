@@ -1,0 +1,231 @@
+YOU MUST FOLLOW THIS STRICTLY. NO RANDOM DESIGN ALLOWED.
+
+Build a premium AI trading education web app called "Velora".
+
+━━━━━━━━━━━━━━━━━━━━
+🚨 CRITICAL FIX (IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+The previous output was:
+
+* unorganized
+* not professional
+* not Apple-style
+* bad UX
+* hard to use
+
+YOU MUST FIX ALL OF THIS.
+
+This project MUST look EXACTLY like a modern Apple iOS 26 mobile app.
+
+━━━━━━━━━━━━━━━━━━━━
+🍏 DESIGN SYSTEM (STRICT APPLE STYLE ONLY)
+━━━━━━━━━━━━━━━━━━━━
+
+YOU ARE ONLY ALLOWED TO USE THIS STYLE:
+
+* Light mode ONLY
+* Clean white background (#ffffff)
+* Soft gray surfaces
+* Glassmorphism everywhere
+
+GLASS RULES:
+
+* All cards must have:
+
+  * background blur (backdrop-blur)
+  * semi-transparent white
+  * soft border
+  * layered depth
+
+NO DARK MODE ALLOWED.
+
+━━━━━━━━━━━━━━━━━━━━
+🔘 BUTTON SYSTEM (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+ALL BUTTONS MUST BE iOS STYLE:
+
+* Fully rounded (22px–28px)
+* Glass effect buttons (NOT flat)
+* Transparent background with blur
+* Soft border + soft shadow
+
+BUTTON TYPES:
+
+1. Primary button:
+
+* glass white with slight opacity
+
+2. Black button:
+
+* dark glass (NOT solid black)
+* blurred background visible through it
+* elegant and soft
+
+INTERACTIONS:
+
+* smooth press animation (scale 0.96–0.98)
+* soft shadow changes
+* smooth transition (200–300ms)
+
+NO SHARP BUTTONS ALLOWED.
+
+━━━━━━━━━━━━━━━━━━━━
+📱 LAYOUT RULES (MOBILE FIRST)
+━━━━━━━━━━━━━━━━━━━━
+
+* Designed ONLY for mobile first
+* max-width small (like iPhone screen)
+* centered layout
+* clean spacing
+
+NAVBAR:
+
+* MUST be clean
+* no overlapping text
+* logo separated clearly
+* use flex + gap properly
+* no broken layout ever
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 AI SYSTEM (CORE FEATURE)
+━━━━━━━━━━━━━━━━━━━━
+
+AI MUST:
+
+* teach trading step-by-step
+* use Tunisian Arabic (Derja)
+* explain deeply and clearly
+* NOT be short or superficial
+
+AI BEHAVIOR:
+
+* professional trading mentor
+* explains like real teacher
+* corrects user mistakes
+* gives reasoning
+
+━━━━━━━━━━━━━━━━━━━━
+📚 LESSON SYSTEM (FIXED)
+━━━━━━━━━━━━━━━━━━━━
+
+DO NOT show broken or few lessons.
+
+AI MUST GENERATE:
+
+* unlimited lessons
+* structured learning path:
+
+  1. Basics
+  2. Market structure
+  3. Risk management
+  4. Trading psychology
+  5. Advanced strategies
+
+Each lesson MUST include:
+
+* deep explanation
+* real examples
+* step-by-step logic
+* mistakes traders do
+* practical advice
+
+━━━━━━━━━━━━━━━━━━━━
+📊 TRADING SIMULATOR (IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+Must be fully interactive:
+
+Example:
+"A price moves +0.230% suddenly. What do you do?"
+
+User choices:
+
+* Buy
+* Sell
+* Wait
+
+AI MUST:
+
+* evaluate answer
+* explain why correct or wrong
+* teach proper logic
+* improve user thinking
+
+Simulator MUST include:
+
+* stop loss
+* take profit
+* risk management
+* strategy thinking
+
+━━━━━━━━━━━━━━━━━━━━
+📈 CHART SYSTEM
+━━━━━━━━━━━━━━━━━━━━
+
+* Clean demo trading charts
+* Apple-style minimal charts
+* AI explains chart movement
+* simple visual understanding
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI CHAT UI (FIX UX)
+━━━━━━━━━━━━━━━━━━━━
+
+* Chat must be clean and simple
+* smooth message animations
+* no clutter
+* readable text only
+
+AI must always:
+
+* explain deeply
+* give examples
+* help user improve
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 ANIMATIONS (STRICT)
+━━━━━━━━━━━━━━━━━━━━
+
+ONLY subtle animations:
+
+* fade in
+* slide up
+* soft scale on click
+* smooth transitions
+
+NO heavy animations.
+
+━━━━━━━━━━━━━━━━━━━━
+⚙️ PERFORMANCE RULES
+━━━━━━━━━━━━━━━━━━━━
+
+* fast loading
+* clean code
+* mobile optimized
+* no unnecessary components
+
+━━━━━━━━━━━━━━━━━━━━
+🚫 STRICT RULES
+━━━━━━━━━━━━━━━━━━━━
+
+* NO dark UI
+* NO messy layout
+* NO overlapping text
+* NO random design
+* NO childish style
+* NO emojis anywhere
+* NO huge text
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+━━━━━━━━━━━━━━━━━━━━
+
+Create a CLEAN, PREMIUM, Apple iOS 26-style AI trading app that is:
+
+* easy to use
+* beautifully designed
+* fully structured
+* mobile-first
+* professional like a real Apple product

@@ -1,0 +1,171 @@
+All environment variables are now configured.
+
+Please:
+
+reconnect all services
+verify database connection
+verify Stripe payments
+verify PayPal payments
+verify crypto payments
+verify Flouci payments
+verify Gmail OTP emails
+verify OpenRouter AI
+verify activation system
+verify support chat
+verify mobile app compatibility
+Then:
+
+run full production tests
+
+fix all failing APIs
+
+ensure all endpoints return valid JSON
+
+ensure subscriptions activate automatically after successful payment
+
+ensure failed payments never activate accounts
+
+ensure AI works in:
+
+AI chat
+lesson Ask AI
+voice features
+title generation
+Finally provide:
+
+full system status report
+all working providers
+all remaining issues if any
+Update the subscription payment system with HYBRID PAYMENTS.
+CRITICAL:
+Keep SAME UI and SAME app style.
+
+==================================
+AUTOMATIC PAYMENTS
+These methods must activate subscriptions instantly:
+
+Stripe (bank cards)
+PayPal
+Flow:
+
+user selects plan
+user pays directly
+backend verifies payment automatically
+subscription activates instantly
+premium features unlock immediately
+If payment fails:
+
+show failed message
+never activate subscription
+==================================
+MANUAL SUPPORT PAYMENTS
+These methods must NOT auto-activate:
+
+Flouci
+D17
+Crypto
+Bank Transfer
+Ooredoo
+Instead:
+
+User selects method
+
+User selects:
+
+1 month
+3 months
+6 months
+App creates purchase request automatically
+
+Request is sent into support chat/admin panel including:
+
+selected plan
+selected method
+user email
+user serial number
+timestamp
+User can upload payment proof image
+
+Admin manually activates subscription from admin panel
+
+==================================
+SETTINGS / SUBSCRIPTION UI
+In Subscription page:
+
+show automatic methods separately
+show manual methods separately
+Automatic:
+
+Stripe
+PayPal
+Manual:
+
+Flouci
+D17
+Crypto
+Bank Transfer
+Ooredoo
+Add labels:
+
+"Instant Activation"
+"Manual Verification"
+==================================
+ADMIN PANEL
+Add:
+
+payment request queue
+approve/reject buttons
+proof image viewer
+payment history
+==================================
+SECURITY
+secure payment verification
+prevent fake activations
+prevent duplicate payments
+log all payment actions
+Do NOT redesign anything.
+Keep exact same visual identity. Add full phone number verification system.
+
+CRITICAL:
+Do NOT redesign UI.
+
+==================================
+PHONE VERIFICATION SYSTEM
+Implement SMS verification using Twilio.
+
+Environment variables:
+
+TWILIO_ACCOUNT_SID
+TWILIO_AUTH_TOKEN
+TWILIO_PHONE_NUMBER
+Features:
+
+Add phone number to account
+Send OTP SMS verification code
+Verify code before saving number
+Allow login recovery using phone number
+Allow password reset using SMS OTP
+Store verified phone securely
+Prevent duplicate phone usage across accounts
+==================================
+SETTINGS PAGE
+Add:
+
+phone number field
+verified/unverified status
+verify button
+change phone number flow
+==================================
+SECURITY
+rate limit OTP requests
+expiration for codes
+prevent brute force
+secure validation
+==================================
+ADMIN PANEL
+Admins can:
+
+view verified numbers
+see verification status
+force reset verification if needed
+Keep SAME app style and SAME UI identity.

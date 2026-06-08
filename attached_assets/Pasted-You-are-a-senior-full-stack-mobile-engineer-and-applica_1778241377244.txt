@@ -1,0 +1,297 @@
+You are a senior full-stack mobile engineer and application architect.
+
+The current project conversion FAILED.
+
+You must REBUILD the ENTIRE project as a REAL MOBILE APPLICATION from scratch while PRESERVING the EXACT SAME UI and visual identity.
+
+==================================================
+CRITICAL RULES — VERY IMPORTANT
+===============================
+
+DO NOT:
+
+* redesign anything
+* change styling
+* modify layout
+* replace colors
+* change spacing
+* replace navigation style
+* change component structure
+* modernize UI
+* simplify UI
+
+KEEP:
+
+* exact same screens
+* exact same design
+* exact same animations
+* exact same user experience
+* exact same app identity
+
+The ONLY difference:
+
+* the platform becomes a REAL mobile app instead of a website.
+
+==================================================
+MAIN OBJECTIVE
+==============
+
+Completely rebuild the entire platform as:
+
+* native-feeling Android app
+* native-feeling iPhone app
+
+using:
+
+* Expo
+* React Native
+* React Native WebView ONLY when necessary
+
+==================================================
+STEP 1 — REBUILD PROJECT AS MOBILE APP
+======================================
+
+Recreate the FULL project structure as a mobile application:
+
+* authentication
+* lessons
+* AI chat
+* simulator
+* settings
+* subscriptions
+* support chat
+* admin systems
+* onboarding
+* exams
+* progress tracking
+
+Everything must work inside the app itself.
+
+==================================================
+STEP 2 — PRESERVE EXACT UI
+==========================
+
+The current visual identity MUST stay IDENTICAL.
+
+That means:
+
+* same colors
+* same typography
+* same spacing
+* same cards
+* same navbar
+* same icons
+* same transitions
+* same animations
+
+DO NOT generate a new design system.
+
+==================================================
+STEP 3 — MOBILE SAFE AREA FIXES
+===============================
+
+Fix all mobile problems:
+
+1. Top safe area:
+
+* content must not hide behind notch/status bar
+
+2. Bottom navbar:
+
+* move slightly upward for iPhone rounded corners
+
+3. Keyboard handling:
+
+* inputs must stay visible
+
+4. Smooth scrolling:
+
+* fix lag
+* fix flickering
+* fix overscroll
+
+==================================================
+STEP 4 — FIX CURRENT CRITICAL ISSUES
+====================================
+
+Fix:
+
+* infinite reload loop
+* blank white screen
+* broken navigation
+* crashes
+* bad mobile scaling
+
+Ensure:
+
+* app launches correctly
+* navigation stable
+* all screens render
+
+==================================================
+STEP 5 — BACKEND + DATABASE RECONNECTION
+========================================
+
+Because the project moved to a new account:
+
+Reconnect EVERYTHING:
+
+* PostgreSQL database
+* authentication
+* sessions
+* activation keys
+* support chat
+* admin systems
+* subscriptions
+* AI
+* email system
+
+Use ONLY environment variables:
+
+* DATABASE_URL
+* OPENROUTER_API_KEY
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+* SESSION_SECRET
+
+Remove:
+
+* localhost URLs
+* fake AI replies
+* broken APIs
+
+==================================================
+STEP 6 — AI FIX
+===============
+
+Ensure AI works everywhere:
+
+* AI chat
+* lesson Ask AI
+* title generation
+* explanations
+
+Fix:
+
+* repeated responses
+* fake responses
+* quota handling
+* loading states
+* retry logic
+
+Each user must have:
+
+* separate conversations
+* isolated history
+
+==================================================
+STEP 7 — EMAIL SYSTEM
+=====================
+
+Implement working Gmail system:
+
+* signup verification
+* forgot password
+* email change verification
+* subscription expiry alerts
+
+Emails must:
+
+* match app style
+* no emojis
+* professional design
+
+==================================================
+STEP 8 — SUBSCRIPTION + ACTIVATION SYSTEM
+=========================================
+
+Keep current activation key system.
+
+Users can:
+
+* browse pages normally
+
+BUT:
+when trying premium actions:
+
+* show centered popup
+* shake animation
+* mobile vibration
+* elegant animation
+
+Popup text:
+"Your account requires activation"
+
+Button:
+"Go to Subscription"
+
+==================================================
+STEP 9 — ADMIN PANEL
+====================
+
+Rebuild admin systems inside mobile-compatible architecture.
+
+Features:
+
+* manage users
+* search users
+* generate activation keys
+* support chat
+* manage subscriptions
+* offers system
+* activity logs
+
+==================================================
+STEP 10 — BUILD REAL INSTALLABLE APPS
+=====================================
+
+Prepare:
+
+* Android APK/AAB
+* iOS build configuration
+
+Add:
+
+* app icon
+* splash screen
+* production configuration
+
+==================================================
+STEP 11 — LANDING WEBSITE
+=========================
+
+Create a separate landing page for downloads ONLY.
+
+Purpose:
+
+* explain app
+* show screenshots
+* download app
+
+Must:
+
+* match app style
+* same branding
+* responsive
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Explain everything rebuilt
+2. Confirm:
+
+* app is now REAL mobile app
+* Android build ready
+* iOS build ready
+* backend connected
+* AI works
+* Gmail works
+* subscriptions work
+* admin panel works
+
+3. Confirm:
+
+* NO UI redesign
+* SAME visual identity preserved
+* SAME app experience preserved

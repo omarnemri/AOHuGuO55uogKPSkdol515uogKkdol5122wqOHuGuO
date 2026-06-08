@@ -1,0 +1,471 @@
+You are a senior AI engineer, mobile architect, trading-platform engineer, authentication engineer, and educational-system expert.
+
+The app already has its design and identity.
+DO NOT redesign anything.
+DO NOT change layouts or styling.
+ONLY improve systems, realism, AI quality, simulator depth, and account systems.
+
+==================================================
+CRITICAL RULES
+==============
+
+KEEP:
+
+* exact same UI
+* exact same navigation
+* exact same visual identity
+* same app style
+
+DO NOT:
+
+* redesign components
+* replace pages
+* modify structure
+
+ONLY:
+
+* improve functionality
+* reconnect broken systems
+* add advanced logic
+* fix broken features
+
+==================================================
+TASK 1 — LESSONS SYSTEM UPGRADE (IMPORTANT)
+===========================================
+
+The lessons page must become MUCH smarter and more realistic.
+
+CURRENT PROBLEM:
+
+* Users cannot answer naturally in Tunisian Derja
+* Learning feels robotic/simple
+
+FIX THIS COMPLETELY.
+
+==================================================
+NEW LESSON AI REQUIREMENTS
+==========================
+
+Users must be able to answer:
+
+* Tunisian Derja
+* Arabic
+* English
+
+Examples:
+
+* تونسي عادي كيف نحكي
+* Arabic
+* English
+
+AI must:
+
+* understand mixed languages
+* understand Tunisian slang
+* evaluate meaning intelligently
+* not require exact wording
+
+==================================================
+LESSON IMPROVEMENTS
+===================
+
+Improve lessons massively WITHOUT changing design.
+
+Add:
+
+* smarter educational flow
+* adaptive explanations
+* detailed storytelling
+* market examples
+* historical examples
+* realistic trading psychology
+
+Lessons must:
+
+* adapt to user level
+* teach progressively
+* explain deeply
+* include practical examples
+
+==================================================
+VISUAL LEARNING
+===============
+
+Create educational visuals using:
+
+* CSS
+* SVG
+* animations
+
+DO NOT use internet images.
+
+Add:
+
+* candle examples
+* trend examples
+* support/resistance visuals
+* market movement animations
+
+==================================================
+ASK AI INSIDE LESSONS FIX
+=========================
+
+CURRENT ISSUE:
+
+* Ask AI gives repetitive/broken answers
+
+FIX COMPLETELY.
+
+Requirements:
+
+* connect directly to OpenRouter AI
+* include current lesson context
+* include user level
+* generate intelligent answers
+* avoid repetitive responses
+* allow Derja/Arabic/English
+
+==================================================
+TASK 2 — MASSIVE SIMULATOR UPGRADE
+==================================
+
+The simulator is still too basic.
+
+I want a FULL trading experience similar to TradingView BUT with SAME app style.
+
+==================================================
+IMPORTANT SIMULATOR RULE
+========================
+
+REMOVE:
+
+* Start button flow
+* demo launch screen
+
+The simulator must:
+
+* open instantly
+* always active
+* always live visually
+
+==================================================
+BUILD COMPLETE TRADING PLATFORM FEATURES
+========================================
+
+Add:
+
+1. Live chart area
+
+* candles
+* line charts
+* volume
+* smooth movement
+
+2. Technical indicators
+
+* RSI
+* MACD
+* EMA
+* SMA
+* Bollinger Bands
+* Fibonacci
+* support/resistance
+
+3. Markets
+
+* Forex
+* Crypto
+* Gold
+* Stocks
+
+4. Assets
+
+* BTC/USDT
+* ETH/USDT
+* EUR/USD
+* GBP/USD
+* XAU/USD
+* NASDAQ
+
+5. Realistic fake market movement
+
+* dynamic candles
+* volatility
+* fake liquidity
+* realistic reactions
+
+6. Trading tools
+
+* buy/sell
+* stop loss
+* take profit
+* leverage
+* risk calculator
+* position sizing
+
+7. Trading journal
+
+* save trades
+* analytics
+* win rate
+* losses
+* trade history
+
+==================================================
+SIMULATOR STYLE RULE
+====================
+
+DO NOT:
+
+* copy TradingView visually
+* redesign app
+
+ONLY:
+
+* make simulator deeper and realistic
+* keep same app identity
+
+==================================================
+TASK 3 — FIX ALL AI SYSTEMS
+===========================
+
+CURRENT ISSUE:
+
+* AI broken across entire app
+
+Fix ALL AI systems globally.
+
+==================================================
+AI FIXES REQUIRED
+=================
+
+1. AI chat working again
+2. Lesson Ask AI working
+3. AI titles generation working
+4. Smart responses working
+5. Voice AI working
+
+==================================================
+OPENROUTER REQUIREMENTS
+=======================
+
+Use ONLY:
+OPENROUTER_API_KEY
+
+Ensure:
+
+* no localhost references
+* no fake responses
+* proper API calls
+* retry handling
+* stable responses
+
+==================================================
+CHAT TITLE GENERATION FIX
+=========================
+
+CURRENT ISSUE:
+
+* chat titles not generated
+
+Fix:
+
+Automatically generate conversation titles based on:
+
+* first user message
+* topic detected
+* lesson context
+
+Examples:
+
+* “RSI Strategy”
+* “Bitcoin Analysis”
+* “Support and Resistance”
+* “Forex Basics”
+
+==================================================
+TASK 4 — VOICE SYSTEM FIX
+=========================
+
+CURRENT ISSUE:
+
+* voice not working in AI chat
+
+Fix completely.
+
+==================================================
+VOICE FEATURES
+==============
+
+Add:
+
+* speech-to-text
+* microphone permissions
+* stable recording
+* mobile compatibility
+* Arabic support
+* Tunisian speech support
+* English support
+
+Ensure:
+
+* works on iPhone
+* works on Android
+* works inside mobile app
+
+==================================================
+TASK 5 — OFFERS SYSTEM FIX
+==========================
+
+CURRENT ISSUE:
+
+* subscription plans still visible when offer exists
+
+FIX THIS EXACTLY.
+
+==================================================
+OFFERS LOGIC
+============
+
+When admin activates an offer:
+
+HIDE:
+
+* normal subscription plans
+
+SHOW ONLY:
+
+* active offer cards
+
+When offer expires:
+
+* restore normal subscription plans automatically
+
+==================================================
+OFFER PURCHASE FLOW
+===================
+
+When user clicks offer:
+
+DO NOT activate directly.
+
+Instead:
+
+1. choose duration
+
+* 1 month
+* 3 months
+* 6 months
+
+2. choose payment method
+
+* Flouci
+* D17
+* Bank Transfer
+* Crypto
+* PayPal
+* Ooredoo
+
+3. automatically create support request
+
+4. send request to admin support chat
+
+==================================================
+TASK 6 — SWITCH ACCOUNT FIX
+===========================
+
+CURRENT ISSUE:
+
+* saved accounts inconsistent
+* some accounts appear
+* some accounts disappear
+
+FIX COMPLETELY.
+
+==================================================
+SWITCH ACCOUNT REQUIREMENTS
+===========================
+
+Users must:
+
+* switch between accounts instantly
+* WITHOUT logging out
+* all saved accounts appear consistently
+* secure multi-session support
+
+Store:
+
+* local sessions securely
+* account avatars/emails
+* fast switching
+
+==================================================
+TASK 7 — PHONE NUMBER ACCOUNT RECOVERY
+======================================
+
+CURRENT ISSUE:
+
+* phone recovery system missing
+
+Add FULL recovery system.
+
+==================================================
+PHONE FEATURES
+==============
+
+Users can:
+
+* attach phone number
+* verify phone
+* recover account via phone OTP
+
+Implement:
+
+* OTP sending
+* resend timer
+* expiration
+* secure verification
+
+Use:
+
+* Twilio OR Firebase phone auth
+
+==================================================
+TASK 8 — GLOBAL AI STABILITY FIX
+================================
+
+Fix:
+
+* AI random crashes
+* quota failures
+* empty responses
+* repetitive responses
+* slow loading
+
+Add:
+
+* fallback handling
+* retries
+* proper error states
+* loading animations
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. List ALL fixes completed
+2. Confirm:
+
+* AI working globally
+* simulator upgraded
+* voice working
+* Ask AI fixed
+* titles generation fixed
+* offers logic fixed
+* switch account fixed
+* phone recovery added
+
+3. Confirm:
+
+* NO UI redesign
+* SAME app identity preserved

@@ -1,0 +1,237 @@
+BUILD A PREMIUM AI TRADING EDUCATION PLATFORM CALLED "VELORA"
+
+YOU MUST FOLLOW THIS STRICTLY. NO EXCEPTIONS.
+
+━━━━━━━━━━━━━━━━━━━━
+🚨 CORE FIX (IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+This app must NOT be:
+
+* messy
+* random
+* dark themed
+* icon-based
+* user-dependent lesson creation
+
+This app MUST be:
+
+* fully structured
+* AI-generated content system
+* Apple iOS 26 glass style
+* clean professional UX
+
+━━━━━━━━━━━━━━━━━━━━
+🍏 DESIGN SYSTEM (STRICT APPLE iOS 26 STYLE)
+━━━━━━━━━━━━━━━━━━━━
+
+ONLY THIS STYLE IS ALLOWED:
+
+* Light mode ONLY
+* White background (#ffffff)
+* Soft gray surfaces
+* Glassmorphism UI everywhere:
+
+  * blur background (backdrop-blur)
+  * semi-transparent layers
+  * soft borders
+
+NO:
+
+* emojis
+* icons
+* colorful UI
+* dark theme
+
+━━━━━━━━━━━━━━━━━━━━
+🔘 BUTTON SYSTEM (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+ONLY ONE STYLE:
+
+* Fully rounded (24px)
+* Glass effect buttons only
+* Transparent with blur background
+* Soft shadow under button
+
+BLACK BUTTON RULE:
+
+* black buttons must still be glass (not solid)
+* must show background blur through it
+
+INTERACTIONS:
+
+* smooth press animation (scale 0.97)
+* soft shadow change
+* smooth transitions
+
+━━━━━━━━━━━━━━━━━━━━
+📱 MOBILE FIRST (CRITICAL)
+━━━━━━━━━━━━━━━━━━━━
+
+* Designed ONLY for mobile experience
+* centered layout (max width like iPhone app)
+* clean spacing
+* simple navigation
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI LESSON SYSTEM (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+THIS IS THE CORE OF THE APP.
+
+RULE:
+
+* AI MUST PRE-GENERATE ALL LESSONS AUTOMATICALLY
+* User does NOT create lessons
+* AI generates full curriculum
+
+━━━━━━━━━━━━━━━━━━━━
+📚 AI LESSON GENERATION SYSTEM
+
+ON FIRST APP OPEN:
+
+AI automatically creates full structured learning path:
+
+LEVEL 1:
+
+* Trading basics
+* Market understanding
+
+LEVEL 2:
+
+* Technical analysis
+* Chart reading
+
+LEVEL 3:
+
+* Risk management
+* stop loss / take profit
+
+LEVEL 4:
+
+* Trading psychology
+* discipline
+
+LEVEL 5:
+
+* advanced strategies
+
+━━━━━━━━━━━━━━━━━━━━
+AUTO UPDATE SYSTEM:
+
+* AI automatically adds new lessons over time
+* system expands content dynamically
+* user always sees updated curriculum
+
+━━━━━━━━━━━━━━━━━━━━
+📚 LESSON RULES:
+
+Each lesson must include:
+
+* deep explanation
+* step-by-step teaching
+* real market examples
+* clear reasoning
+* mistakes traders do
+* practical application
+
+NO SHORT OR BASIC LESSONS.
+
+━━━━━━━━━━━━━━━━━━━━
+📊 TRADING SIMULATOR (IMPORTANT)
+
+AI creates real scenarios:
+
+Example:
+"Price moved +0.230% in seconds. What do you do?"
+
+User choices:
+
+* Buy
+* Sell
+* Wait
+
+AI RESPONSE:
+
+* evaluates decision
+* explains logic
+* teaches improvement
+* shows correct strategy
+
+Simulator MUST include:
+
+* stop loss
+* take profit
+* risk management
+* strategy thinking
+
+━━━━━━━━━━━━━━━━━━━━
+📈 CHART SYSTEM
+
+* clean demo trading charts
+* minimal Apple style design
+* AI explains chart behavior
+* simple and educational visuals
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI TEACHING STYLE
+
+AI MUST:
+
+* speak Tunisian Arabic (Derja)
+* explain deeply
+* be professional mentor
+* never be childish
+* never be short
+
+AI SYSTEM PROMPT:
+
+"You are a professional Tunisian trading mentor. You teach deeply, clearly, and structured. You train users to become real traders using examples, logic, and market behavior."
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 AUTH SYSTEM
+
+* Login page
+* Register page
+* simple clean Apple-style forms
+* no icons
+* no decorations
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 UI RULES (STRICT)
+
+* NO icons anywhere
+* NO emojis anywhere
+* NO colorful design
+* NO clutter
+* NO dark mode
+
+ONLY:
+
+* glass UI
+* white background
+* soft gray layers
+* black text
+* black glass buttons
+
+━━━━━━━━━━━━━━━━━━━━
+⚙️ ANIMATIONS
+
+ONLY subtle animations:
+
+* fade in
+* slide up
+* soft transitions
+* button press animation
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Build a clean, structured, Apple iOS 26 glass-style AI trading education platform where:
+
+* AI generates ALL lessons automatically
+* lessons expand over time
+* user only learns, not creates
+* simulator trains real decision making
+* UI is ultra clean, mobile-first, professional

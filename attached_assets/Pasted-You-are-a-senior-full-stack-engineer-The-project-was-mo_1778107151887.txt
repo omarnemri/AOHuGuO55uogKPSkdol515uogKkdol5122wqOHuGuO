@@ -1,0 +1,235 @@
+You are a senior full-stack engineer.
+
+The project was moved to a new account and multiple systems are broken or incomplete.
+
+Your job is to FIX everything and ADD advanced features WITHOUT changing UI design.
+
+========================
+🚨 STRICT RULES
+========================
+- DO NOT redesign UI
+- DO NOT change layout structure
+- ONLY fix and improve
+- DO NOT use blue color anywhere (strict)
+
+========================
+🌙 TASK 1: DARK MODE FULL FIX (CRITICAL)
+========================
+
+Problem:
+- Dark mode is broken
+- body is not updating
+- some parts stay white
+
+Fix COMPLETELY:
+
+1. Apply dark mode to <body> and root container
+2. Ensure ALL components inherit theme
+3. Fix:
+   - titles
+   - text
+   - backgrounds
+   - cards
+   - inputs
+   - chat
+   - lessons
+   - simulator
+   - nav bar
+
+4. Use global theme system:
+   - add/remove "dark" class on body
+
+5. Ensure:
+   - NO white sections in dark mode
+   - perfect contrast
+   - no mixed themes
+
+========================
+📧 TASK 2: FIX EMAIL (GMAIL)
+========================
+
+Project moved → email broken
+
+Fix:
+
+1. Use nodemailer (SMTP only)
+2. Config:
+   host: smtp.gmail.com
+   port: 587
+   secure: false
+
+3. Use:
+   process.env.GMAIL_USER
+   process.env.GMAIL_APP_PASSWORD
+
+4. Add logs:
+   - email sent
+   - email failed
+
+5. Ensure:
+   - OTP codes are generated
+   - OTP stored in DB
+   - email actually sent
+
+========================
+🤖 TASK 3: FIX AI (CRITICAL)
+========================
+
+AI stopped working after migration.
+
+Fix:
+
+1. Ensure correct provider (OpenRouter)
+2. Use:
+   process.env.OPENROUTER_API_KEY
+
+3. Remove:
+   - localhost
+   - fake/static responses
+
+4. Ensure:
+   - real API responses
+   - no repeated answers
+
+5. Fix "Ask AI in lessons":
+   - send lesson content + user question
+   - dynamic response
+
+========================
+🔢 TASK 4: STEP UI FIX (1-2-3)
+========================
+
+Fix:
+
+- REMOVE blue color completely
+- circles must be perfectly centered
+- same size always
+- responsive
+
+Active step:
+- use app theme color (NOT blue)
+
+========================
+👨‍💻 TASK 5: ADMIN PANEL FULL UPGRADE
+========================
+
+Add FULL control system:
+
+1. Admin dashboard:
+   - view all users
+   - edit users
+   - activate/deactivate users
+   - edit email
+   - fix user issues
+
+2. User activity logs:
+   track:
+   - login
+   - password change
+   - email change
+   - subscription changes
+   - key activation
+
+3. Show timeline per user
+
+========================
+💬 TASK 6: ADMIN CHAT SYSTEM
+========================
+
+Add internal admin chat:
+
+- admins can talk with each other
+- real-time or stored messages
+- separate from user chat
+
+========================
+💸 TASK 7: OFFERS SYSTEM
+========================
+
+Add ability for admins to create offers:
+
+- discount percentage (ex: 60%)
+- duration
+- apply to subscriptions
+
+Store:
+- offer_value
+- start_date
+- end_date
+
+Apply automatically in app
+
+========================
+💬 TASK 8: SUPPORT CHAT PURCHASE FLOW
+========================
+
+Improve support chat:
+
+When user wants to buy key:
+
+1. User sends request:
+   - payment method
+   - subscription duration
+
+2. Store request in DB
+
+3. Send to admin panel
+
+4. Admin can:
+   - reply
+   - guide payment
+   - confirm purchase
+
+========================
+🗄️ TASK 9: DATABASE RECHECK
+========================
+
+Since migration:
+
+- ensure all tables exist
+- reconnect DB
+- fix missing data
+
+========================
+📱 TASK 10: STABILITY
+========================
+
+- fix crashes
+- ensure all APIs return valid JSON
+- no infinite loading
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Confirm:
+   - dark mode fully fixed
+   - AI working
+   - email working
+   - admin panel upgraded
+
+2. Confirm:
+   - support purchase flow works
+   - offers system works
+
+3. Confirm NO UI redesign
+
+IMPORTANT DARK MODE FIX:
+
+Also fix the bottom navigation bar completely.
+
+Requirements:
+- navbar must fully support dark mode
+- background colors must switch correctly
+- icons and text must remain readable
+- active tab colors must match app theme
+- no white/gray mismatched sections
+
+Apply dark mode to:
+- Home tab
+- Lessons tab
+- Simulator tab
+- Guide tab
+- Settings tab
+
+Ensure navbar updates instantly when theme changes.

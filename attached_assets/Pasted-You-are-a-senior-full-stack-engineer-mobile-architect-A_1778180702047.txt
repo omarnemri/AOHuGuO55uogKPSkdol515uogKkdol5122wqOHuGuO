@@ -1,0 +1,469 @@
+You are a senior full-stack engineer, mobile architect, AI product designer, and educational platform expert.
+
+The project was moved to a new account, so EVERYTHING must be reconnected correctly:
+
+* database
+* AI
+* Gmail/email system
+* admin systems
+* activation systems
+* mobile app build
+
+The app ALREADY has a design and visual identity.
+
+CRITICAL RULES:
+
+* DO NOT redesign anything
+* DO NOT change the UI structure
+* DO NOT replace layouts
+* DO NOT create a different style
+* ONLY improve logic, realism, depth, and functionality
+* Preserve EXACT same app identity
+* Replace ALL blue colors with transparent green or app theme colors
+
+==================================================
+CRITICAL FIX 1: RECONNECT EVERYTHING AFTER MIGRATION
+====================================================
+
+Because the project moved to a new account:
+
+Reconnect and verify:
+
+* PostgreSQL database
+* all tables
+* OpenRouter AI
+* Gmail SMTP
+* sessions/auth
+* admin systems
+* activation keys
+* support chat
+* user subscriptions
+
+Use environment variables only:
+
+* DATABASE_URL
+* OPENROUTER_API_KEY
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+* SESSION_SECRET
+
+Ensure:
+
+* no localhost references remain
+* no fake AI responses
+* no broken APIs
+* all endpoints return valid JSON
+
+==================================================
+TASK 1: MASSIVE TRADING SIMULATOR REBUILD
+=========================================
+
+The current simulator is NOT advanced enough.
+
+I want a COMPLETE trading experience similar to TradingView but keeping SAME app style.
+
+Build a FULL simulator page including:
+
+1. Real charts
+
+* candle charts
+* line charts
+* volume
+* smooth animations
+
+2. Technical analysis tools:
+
+* RSI
+* MACD
+* Moving Average
+* EMA
+* Bollinger Bands
+* Trend lines
+* Support/Resistance
+* Fibonacci
+
+3. Multiple markets:
+
+* Forex
+* Crypto
+* Gold
+* Stocks
+
+4. Switching assets:
+
+* EUR/USD
+* GBP/USD
+* BTC/USDT
+* ETH/USDT
+* XAU/USD
+* NASDAQ
+* etc.
+
+5. Realistic demo trading:
+
+* Buy/Sell
+* Take Profit
+* Stop Loss
+* position sizing
+* leverage simulation
+* PNL tracking
+* fake live market movement
+
+6. Trading journal:
+
+* save trades
+* performance analytics
+* win rate
+* trade history
+
+7. Strategy education:
+
+* explain indicators
+* explain setups
+* explain risk management
+
+IMPORTANT:
+
+* SAME app style
+* NO redesign
+* NO TradingView copy visually
+* Just same realism/features
+
+==================================================
+TASK 2: OFFERS SYSTEM FIX (IMPORTANT)
+=====================================
+
+Current offers system is incomplete.
+
+Fix:
+
+1. When admin creates an offer:
+
+* users MUST see it in:
+  Settings → Subscription
+
+2. Offer card must show:
+
+* discount %
+* old price
+* new price
+* duration
+* expiration countdown
+
+3. When user clicks offer:
+   DO NOT activate directly.
+
+Instead:
+
+* open purchase request flow
+* user chooses:
+
+  * 1 month
+  * 3 months
+  * 6 months
+
+Then:
+
+* choose payment method
+* send full order automatically to support chat/admin panel
+
+==================================================
+TASK 3: PAYMENT SYSTEM
+======================
+
+Default plans:
+
+* 1 month = 1.99$
+* 3 months = 4.99$
+* 6 months = 9.99$
+
+Payment methods:
+
+* Flouci
+* D17
+* Bank Transfer
+* Crypto
+* PayPal
+* Ooredoo
+
+Support chat purchase flow:
+
+* user selects plan
+* user selects payment method
+* order sent to admins
+* admin replies manually
+
+==================================================
+TASK 4: ADVANCED ADMIN PANEL
+============================
+
+The admin panel is STILL incomplete.
+
+Add FULL CONTROL SYSTEM:
+
+1. Search system:
+
+* search by email
+* search by serial number
+* search by username
+
+2. Open support chat directly from user profile
+
+3. Full subscription control:
+
+* activate user
+* deactivate user
+* extend subscription
+* custom expiration dates
+* activate ALL users button
+
+4. Emergency admin tools:
+
+* disable account
+* reset account
+* clear user support chat
+* force password reset
+
+5. Activity monitoring:
+
+* login attempts
+* password changes
+* email changes
+* activation usage
+* suspicious activity
+
+6. Internal admin chat:
+
+* admins talk together
+* separate from user support
+
+==================================================
+TASK 5: LESSONS SYSTEM COMPLETE REBUILD
+=======================================
+
+The lessons are NOT deep enough.
+
+This app must teach users PROFESSIONALLY.
+
+Build a COMPLETE educational experience.
+
+1. Adaptive learning:
+
+* beginner users → simple explanations
+* intermediate users → deeper concepts
+* advanced users → professional strategies
+
+2. Entry skill test:
+
+* shown after signup
+* determines user level
+
+3. Rich educational lessons:
+
+* long detailed explanations
+* storytelling
+* market history
+* real examples
+* old trading stories
+* trader psychology
+
+4. Visual learning:
+   DO NOT use internet images.
+
+Create visuals using:
+
+* CSS
+* SVG
+* animations
+* custom educational graphics
+
+Examples:
+
+* candle diagrams
+* market movement
+* trend examples
+* support/resistance visuals
+
+5. Audio lessons:
+
+* teacher-like narration
+* synced with lessons
+
+6. Better structure:
+
+* step-by-step
+* progressive learning
+* no short/simple lessons
+
+7. Exams:
+
+* mandatory after every 5 lessons
+
+==================================================
+TASK 6: DARK MODE FULL FIX (LESSONS STILL BROKEN)
+=================================================
+
+Dark mode is STILL broken in lessons.
+
+Fix EVERYTHING:
+
+* lesson backgrounds
+* cards
+* charts
+* titles
+* text
+* popups
+* progress bars
+* exam sections
+
+Ensure:
+
+* NO mixed white/black areas
+* NO broken colors
+* navbar fully supports dark mode
+* body theme updates globally
+
+==================================================
+TASK 7: PREMIUM FEATURE ACCESS UX
+=================================
+
+Current popup system is still wrong.
+
+I DO NOT want pages locked.
+
+Users should:
+
+* browse lessons
+* browse simulator
+* browse features
+
+BUT when trying to USE premium actions:
+
+Show centered popup:
+
+* smooth motion
+* shake animation
+* vibration on mobile
+* elegant app style
+
+Message:
+"Your account requires activation"
+
+Button:
+"Go to Subscription"
+
+Button redirects user to settings/subscription.
+
+==================================================
+TASK 8: REMOVE BLUE COLOR COMPLETELY
+====================================
+
+Anywhere blue exists:
+
+* replace with transparent green
+* or existing app theme color
+
+Especially:
+
+* forgot password flow
+* progress steps
+* circles
+* active indicators
+
+Fix:
+
+* alignment
+* responsiveness
+* sizing issues
+
+==================================================
+TASK 9: ACCOUNT MANAGEMENT
+==========================
+
+Add in settings:
+
+* logout
+* switch account
+* quick account switching
+
+==================================================
+TASK 10: SECURITY HARDENING
+===========================
+
+Implement strong security:
+
+* encrypted sessions
+* bcrypt passwords
+* SQL injection protection
+* rate limiting
+* auth middleware
+* admin route protection
+* prevent cross-user access
+* secure database access
+* secure API validation
+
+==================================================
+TASK 11: CONVERT TO REAL MOBILE APP
+===================================
+
+Convert the platform into REAL installable applications:
+
+* iPhone app
+* Android app
+
+Requirements:
+
+* preserve exact same UI
+* same experience
+* Expo/React Native wrapper allowed
+* optimized mobile navigation
+* smooth animations
+
+==================================================
+TASK 12: CREATE LANDING WEBSITE
+===============================
+
+Create a public website matching the app style.
+
+Purpose:
+
+* explain app
+* show features
+* explain learning system
+* explain simulator
+* explain subscriptions
+* allow app download
+
+Include:
+
+* iPhone download button
+* Android download button
+
+Must:
+
+* match app branding
+* feel premium
+* responsive
+* modern
+* same visual identity
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. List ALL fixes and upgrades
+2. Confirm:
+
+* database connected
+* AI working
+* Gmail working
+* simulator upgraded
+* admin panel upgraded
+* dark mode fixed
+* mobile apps created
+* landing website created
+
+3. Confirm:
+
+* NO UI redesign
+* SAME app identity preserved

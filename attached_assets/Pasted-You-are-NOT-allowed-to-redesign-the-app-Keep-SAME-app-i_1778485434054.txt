@@ -1,0 +1,260 @@
+You are NOT allowed to redesign the app.
+
+Keep:
+
+* SAME app identity
+* SAME layout
+* SAME visual style
+* SAME navigation
+
+ONLY fix systems, logic, polish, and missing features.
+
+==================================================
+TASK 1: REMOVE PAYPAL COMPLETELY
+================================
+
+Remove PayPal entirely from:
+
+* frontend
+* backend
+* settings
+* payment logic
+* environment checks
+
+Keep ONLY:
+
+INSTANT ACTIVATION:
+
+* Bank Card payment (Stripe internally)
+
+MANUAL METHODS:
+
+* Flouci
+* D17
+* Crypto
+* Bank Transfer
+* Ooredoo
+
+==================================================
+TASK 2: CARD PAYMENT = INSTANT ACTIVATION
+=========================================
+
+For card payments:
+
+* user pays directly
+* system verifies automatically
+* subscription activates instantly
+* no support/admin approval
+
+Requirements:
+
+* fix Stripe backend completely
+* use ONLY secret keys server-side
+* fix checkout sessions
+* fix webhooks
+* fix redirects
+* ensure mobile compatibility
+* never show the word "Stripe" in UI
+* show only:
+  "Bank Card"
+
+==================================================
+TASK 3: ADVANCED SUPPORT CHAT
+=============================
+
+Upgrade support chat completely.
+
+Users must be able to create support tickets for:
+
+* payment problems
+* account problems
+* feature bugs
+* AI issues
+* lesson problems
+* simulator problems
+* subscription issues
+* recovery requests
+
+Add:
+
+* category selector
+* status badges
+* timestamps
+* image uploads
+* admin replies
+* close conversation button
+
+==================================================
+TASK 4: ACCOUNT RECOVERY CODE SYSTEM
+====================================
+
+VERY IMPORTANT.
+
+When a user creates an account for the FIRST time:
+
+Generate:
+
+* unique recovery/security code
+
+Requirements:
+
+* user can ONLY see it ONCE
+* allow:
+
+  * copy button
+  * screenshot recommendation
+* store encrypted version in database
+
+Purpose:
+If account gets stolen:
+
+* user contacts support
+* user provides recovery code
+* admin verifies ownership
+* admin can:
+
+  * change email
+  * reset password
+  * issue new recovery code
+
+After recovery:
+
+* old recovery code invalidates
+* new one generated automatically
+
+==================================================
+TASK 5: FIX SUBSCRIPTION PAGE DESIGN
+====================================
+
+Subscription page is still visually broken.
+
+Fix:
+
+* overflowing cards
+* bad spacing
+* ugly alignment
+* inconsistent sizes
+* dark mode issues
+* mobile responsiveness
+* button placement
+
+Requirements:
+
+* premium look
+* centered layout
+* smooth animations
+* SAME app style
+* NO redesign
+* NO blue colors
+
+==================================================
+TASK 6: FIX PHONE SMS VERIFICATION
+==================================
+
+SMS OTP still does not arrive.
+
+Fix completely:
+
+* Twilio integration
+* OTP delivery
+* resend cooldown
+* expiration handling
+* mobile compatibility
+* country code support
+
+If Twilio env vars are missing:
+
+* show clear admin warning
+* never silently fail
+
+==================================================
+TASK 7: PROFILE PHOTO SYSTEM
+============================
+
+Add profile photos.
+
+Users can:
+
+* upload profile image
+* change image
+* remove image
+
+Requirements:
+
+* secure upload handling
+* compression
+* mobile optimized
+* dark mode compatible
+
+==================================================
+TASK 8: FIX AI COMPLETELY
+=========================
+
+AI is STILL broken.
+
+Fix ALL AI systems:
+
+1. AI Chat
+2. Ask AI inside lessons
+3. Voice AI
+
+Requirements:
+
+* reconnect OpenRouter correctly
+* remove fake/static responses
+* add retry logic
+* proper error handling
+* timeout handling
+* valid JSON responses
+* streaming support if available
+
+==================================================
+TASK 9: FIX LESSONS ASK AI
+==========================
+
+Ask AI inside lessons must:
+
+* understand lesson context
+* answer intelligently
+* avoid repeated responses
+* support:
+
+  * Tunisian Derja
+  * Arabic
+  * English
+
+==================================================
+TASK 10: CHAT TITLE GENERATION
+==============================
+
+AI chats still do not generate titles.
+
+Fix:
+
+* auto-generate title from first real message
+* titles must reflect conversation topic
+* update instantly
+* multilingual support
+
+==================================================
+FINAL VALIDATION
+================
+
+After all fixes verify:
+
+* card payment works
+* subscriptions activate instantly
+* SMS OTP works
+* AI chat works
+* lesson Ask AI works
+* voice AI works
+* support chat works
+* profile photos work
+* recovery codes work
+* dark mode stable
+* no broken layouts
+* no localhost references
+* no fake AI responses
+
+DO NOT redesign anything.
+ONLY improve and fix existing systems.

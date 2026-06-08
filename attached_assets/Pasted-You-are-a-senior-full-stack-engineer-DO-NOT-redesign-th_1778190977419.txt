@@ -1,0 +1,193 @@
+You are a senior full-stack engineer.
+
+DO NOT redesign the app.
+Keep SAME UI and style.
+
+==================================================
+TASK 1: MASSIVE SIMULATOR UPGRADE
+=================================
+
+Transform simulator into realistic trading experience.
+
+Add:
+
+* candle charts
+* line charts
+* volume
+* smooth movement
+* fake live market simulation
+
+Indicators:
+
+* RSI
+* MACD
+* EMA
+* Moving Average
+* Fibonacci
+* Support/Resistance
+
+Markets:
+
+* Forex
+* Crypto
+* Gold
+* Stocks
+
+Assets:
+
+* EUR/USD
+* BTC/USDT
+* ETH/USDT
+* XAU/USD
+* NASDAQ
+
+Trading:
+
+* Buy/Sell
+* TP/SL
+* leverage simulation
+* PNL tracking
+* trade history
+* win rate analytics
+
+==================================================
+TASK 2: LESSONS HUGE UPGRADE
+============================
+
+Create professional learning system.
+
+Add:
+
+* adaptive learning by user level
+* entry skill test
+* long detailed lessons
+* storytelling
+* market history
+* trading psychology
+* practical examples
+
+Visuals:
+
+* CSS/SVG educational diagrams
+* NO internet images
+
+Add:
+
+* audio narration
+* better progression
+* mandatory exams every 5 lessons
+
+==================================================
+TASK 3: SECURITY HARDENING
+==========================
+
+Implement:
+
+* bcrypt passwords
+* rate limiting
+* SQL injection protection
+* auth middleware
+* encrypted sessions
+* secure APIs
+* cross-user protection
+* admin route protection
+
+==================================================
+TASK 4: ACCOUNT MANAGEMENT
+==========================
+
+Add:
+
+* logout
+* switch account
+* quick account switching
+
+==================================================
+OUTPUT REQUIRED
+===============
+
+1. Confirm simulator upgraded
+2. Confirm lessons upgraded
+3. Confirm security implemented
+4. Confirm no UI redesign
+
+You are a senior full-stack engineer.
+
+Keep SAME app style.
+NO redesign.
+
+==================================================
+TASK 1: OFFERS & PAYMENT SYSTEM
+===============================
+
+Users must see offers inside:
+Settings → Subscription
+
+Offer card must show:
+
+* discount %
+* old/new price
+* duration
+* countdown timer
+
+Plans:
+
+* 1 month = 1.99$
+* 3 months = 4.99$
+* 6 months = 9.99$
+
+Payment methods:
+
+* Flouci
+* D17
+* Bank Transfer
+* Crypto
+* PayPal
+* Ooredoo
+
+When user clicks offer:
+
+* open purchase request flow
+* choose plan
+* choose payment method
+* send order to support/admin chat
+
+==================================================
+TASK 2: LANDING WEBSITE
+=======================
+
+Create landing website matching app identity.
+
+Include:
+
+* app presentation
+* features
+* subscriptions
+* download buttons
+* Android/iPhone install
+
+==================================================
+TASK 3: FINAL VISUAL POLISH
+===========================
+
+Fix:
+
+* responsive issues
+* active circles alignment
+* animation smoothness
+* popup polish
+* spacing consistency
+
+Ensure:
+
+* premium polished feel
+* same existing identity
+
+==================================================
+OUTPUT REQUIRED
+===============
+
+1. Confirm offers working
+2. Confirm landing website created
+3. Confirm final polish completed
+4. Confirm no redesign

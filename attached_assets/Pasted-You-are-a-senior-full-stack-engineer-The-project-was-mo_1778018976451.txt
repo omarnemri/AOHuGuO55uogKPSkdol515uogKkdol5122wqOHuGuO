@@ -1,0 +1,190 @@
+You are a senior full-stack engineer.
+
+The project was moved to a new account and backend systems are broken.
+
+========================
+🚨 STRICT RULES (CRITICAL)
+========================
+
+DO NOT change ANY of the following:
+- UI design
+- layout
+- styling (CSS)
+- colors
+- spacing
+- component structure
+
+The visual appearance of the app must remain EXACTLY the same.
+
+If you are unsure about any UI part → DO NOT TOUCH IT.
+
+========================
+🎯 MAIN OBJECTIVE
+========================
+
+Rebuild and fix ONLY the backend and logic systems while keeping the UI completely unchanged.
+
+========================
+🗄️ TASK 1: DATABASE (RECREATE / RECONNECT)
+========================
+
+- Reconnect or recreate PostgreSQL database
+
+Tables:
+
+1. users:
+- id
+- email
+- password
+- role (user/admin)
+- subscription_status
+- subscription_expires_at
+- trial_expires_at
+- created_at
+
+2. activation_keys:
+- key
+- duration_days
+- is_used
+- used_by
+- used_at
+- created_at
+
+3. email_codes:
+- email
+- code
+- expires_at
+
+4. ai_conversations:
+- id
+- user_id
+- messages (JSON)
+- created_at
+
+5. support_messages:
+- id
+- user_id
+- message
+- sender (user/admin)
+- created_at
+
+Ensure strict user data isolation.
+
+========================
+🔐 TASK 2: ENV VARIABLES
+========================
+
+Use:
+
+- DATABASE_URL
+- OPENAI_API_KEY
+- GMAIL_USER
+- GMAIL_APP_PASSWORD
+- SESSION_SECRET
+
+Do NOT hardcode anything.
+
+========================
+🤖 TASK 3: FIX AI
+========================
+
+- Fix OpenAI integration
+- Remove localhost usage
+- Ensure production API works
+- Each user has separate conversations
+- Allow deleting conversations
+
+========================
+📧 TASK 4: EMAIL SYSTEM
+========================
+
+- Implement nodemailer
+- Send OTP codes for:
+  - signup
+  - password reset
+  - email change
+
+- Send subscription notifications
+
+========================
+🔑 TASK 5: ACTIVATION KEY SYSTEM
+========================
+
+- Activate subscription via key
+- Single-use keys
+- 3-day free trial
+
+========================
+👨‍💻 TASK 6: ADMIN SYSTEM
+========================
+
+- Create /admin route (simple page, no redesign)
+- Only for role = admin
+
+Features:
+- view users
+- generate keys
+- view support messages
+- reply to users
+
+========================
+💬 TASK 7: SUPPORT CHAT
+========================
+
+- Real chat (NOT AI)
+- Separate from AI chat
+- Messages linked to user_id
+
+========================
+🔐 TASK 8: ACCESS CONTROL
+========================
+
+- DO NOT block pages
+- Only block actions
+
+When user tries restricted feature:
+- trigger modal (use existing UI style if exists)
+- DO NOT redesign modal
+
+========================
+🧪 TASK 9: LEARNING SYSTEM
+========================
+
+- Restore lessons logic
+- After every 5 lessons → exam
+
+========================
+⚙️ TASK 10: SETTINGS LOGIC
+========================
+
+- Activation key input
+- Change password (old password or email code)
+- Change email (with verification)
+
+========================
+📊 TASK 11: STABILITY
+========================
+
+- Fix all API errors
+- Ensure all endpoints return valid JSON
+- No crashes
+- No infinite reload
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. List ONLY backend changes
+2. Confirm NO UI changes
+3. Confirm:
+   - AI works
+   - Email works
+   - Database connected
+   - Admin works
+   - No errors
+
+========================
+⚠️ FINAL RULE
+========================
+
+If any change affects UI → STOP and do not proceed.

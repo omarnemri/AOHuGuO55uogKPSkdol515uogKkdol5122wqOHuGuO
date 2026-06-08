@@ -1,0 +1,173 @@
+You are a senior mobile architect and React/Expo engineer.
+
+IMPORTANT:
+The app ALREADY has a complete UI and design.
+
+Your job is ONLY to convert the existing WEBSITE into a REAL MOBILE APPLICATION without changing ANYTHING visually.
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* redesign UI
+* change layout
+* modify CSS style
+* replace components
+* change navigation structure
+* touch existing frontend design
+* modify spacing/colors/fonts
+
+KEEP:
+
+* exact same app appearance
+* exact same screens
+* exact same animations
+* exact same branding
+
+ONLY:
+
+* wrap the platform into a real mobile app
+* optimize mobile behavior
+* fix mobile compatibility
+
+==================================================
+TASK 1 — CONVERT WEBSITE TO REAL APP
+====================================
+
+Convert the project into:
+
+* Android app
+* iPhone app
+
+Use:
+
+* Expo
+* React Native
+* WebView wrapper ONLY if necessary
+
+IMPORTANT:
+The app must visually look IDENTICAL to the current website.
+
+==================================================
+TASK 2 — FIX MOBILE SAFE AREAS
+==============================
+
+Fix iPhone/Android safe areas.
+
+Problems to fix:
+
+* top content hidden behind notch/status bar
+* bottom navbar too low on rounded iPhone edges
+
+Fix:
+
+* proper safe area handling
+* navbar spacing
+* top blur/header spacing
+* smooth scrolling
+
+DO NOT redesign navbar.
+
+==================================================
+TASK 3 — FIX MOBILE PERFORMANCE
+===============================
+
+Fix:
+
+* reload loops
+* white screen
+* infinite refresh
+* mobile lag
+* crashes
+
+Ensure:
+
+* app opens instantly
+* smooth transitions
+* stable navigation
+
+==================================================
+TASK 4 — MOBILE RESPONSIVENESS
+==============================
+
+The app should ONLY be optimized for phone screens.
+
+Fix:
+
+* overflow issues
+* broken sizing
+* text overflow
+* bottom navbar spacing
+* keyboard overlap
+* modal sizing
+
+DO NOT make desktop redesigns.
+
+==================================================
+TASK 5 — PRESERVE EXISTING SYSTEMS
+==================================
+
+Ensure existing systems still work:
+
+* AI chat
+* lessons
+* simulator
+* settings
+* subscriptions
+* support chat
+* admin panel
+
+DO NOT break backend connections.
+
+==================================================
+TASK 6 — CREATE INSTALLABLE BUILDS
+==================================
+
+Prepare:
+
+* Android APK/AAB
+* iOS build configuration
+
+Add:
+
+* app icon
+* splash screen
+* app name
+* mobile permissions
+
+==================================================
+TASK 7 — LANDING DOWNLOAD PAGE
+==============================
+
+Create a SIMPLE landing page ONLY for downloading the app.
+
+Keep SAME app identity.
+
+Include:
+
+* app preview
+* Android download button
+* iPhone download button
+
+DO NOT redesign main platform.
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Confirm:
+
+* mobile app created
+* Android build ready
+* iPhone build ready
+* safe areas fixed
+* no reload loops
+* no white screen
+
+2. Confirm:
+
+* SAME UI preserved
+* NO redesign
+* existing app untouched visually

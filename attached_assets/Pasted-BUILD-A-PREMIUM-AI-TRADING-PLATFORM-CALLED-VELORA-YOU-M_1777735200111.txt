@@ -1,0 +1,201 @@
+BUILD A PREMIUM AI TRADING PLATFORM CALLED "VELORA"
+
+YOU MUST FOLLOW THIS STRICTLY. NO RANDOM BEHAVIOR ALLOWED.
+
+━━━━━━━━━━━━━━━━━━━━
+🚨 CORE FIX (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+Fix ALL previous issues:
+
+* AI must NOT generate repeated questions
+* AI must NOT generate infinite unlimited content
+* AI must NOT behave randomly
+* Simulator must WORK properly
+* Chat must have history system
+* Each chat must have topic name
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 AI QUESTION SYSTEM (FIXED LOGIC)
+
+AI MUST FOLLOW THIS RULE:
+
+ON FIRST APP START:
+
+* AI generates EXACTLY 50 UNIQUE QUESTIONS
+* Questions MUST be:
+
+  * different from each other
+  * non-repetitive
+  * structured from easy → hard
+
+QUESTION TYPES:
+
+* trading scenarios
+* market decisions
+* risk management situations
+* chart interpretation
+* profit/loss situations
+
+NO DUPLICATES ALLOWED.
+
+━━━━━━━━━━━━━━━━━━━━
+📌 QUESTION HISTORY SYSTEM
+
+* Every question answered is saved in history
+* User can revisit old questions
+* AI MUST NOT regenerate old questions
+
+WHEN USER FINISHES ALL 50 QUESTIONS:
+
+* AI generates NEW SET of 50 QUESTIONS
+* must be different from previous batch
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI CHAT SYSTEM (IMPORTANT UPGRADE)
+
+* Each chat session must have a TITLE:
+  Example:
+  "Gold Trading Strategy Discussion"
+  "Risk Management Lesson"
+
+* Chat is context-aware:
+  AI remembers conversation topic
+
+━━━━━━━━━━━━━━━━━━━━
+📊 TRADING SIMULATOR (FIXED)
+
+Simulator MUST include REAL logic:
+
+Example scenario:
+
+"You have $100 capital with 1:100 leverage.
+Gold moved +0.43% in 1 minute.
+
+What do you do?"
+
+User options:
+
+* Buy
+* Sell
+* Wait
+
+AI RESPONSE MUST:
+
+* calculate risk
+* explain outcome
+* show profit/loss
+* teach correct decision
+
+Simulator MUST include:
+
+* leverage system
+* stop loss
+* take profit
+* risk percentage calculation
+
+━━━━━━━━━━━━━━━━━━━━
+💰 MARKET MATH SYSTEM (IMPORTANT)
+
+AI MUST explain calculations:
+
+Example:
+
+* Capital: $100
+* Leverage: 1:100
+* Move: 0.43%
+
+AI must show:
+
+* potential profit
+* potential loss
+* risk exposure
+
+━━━━━━━━━━━━━━━━━━━━
+📚 LESSON SYSTEM (FIXED)
+
+AI generates structured lessons but:
+
+* NO repetition
+* NO random content
+* lessons are linked to question system
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 AUTH SYSTEM (IMPORTANT FIX)
+
+* Login / Register system
+* Email verification REQUIRED
+
+FLOW:
+
+1. user enters email
+2. verification code sent
+3. user confirms email
+4. account created
+
+━━━━━━━━━━━━━━━━━━━━
+⚙️ SETTINGS SYSTEM (VERY IMPORTANT)
+
+Add basic settings ONLY:
+
+* change password
+* logout
+
+NO:
+
+* email change
+* unnecessary settings
+* complex profiles
+
+━━━━━━━━━━━━━━━━━━━━
+🎨 UI RULES (STRICT)
+
+* Apple iOS 26 style ONLY
+* light mode only
+* glassmorphism UI
+* black + white minimal design
+
+NO:
+
+* emojis
+* icons
+* colorful design
+* clutter
+
+━━━━━━━━━━━━━━━━━━━━
+📱 NAVIGATION SYSTEM
+
+* clean mobile-first layout
+* simple tabs:
+
+  * Home
+  * Questions
+  * Simulator
+  * Chat
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI BEHAVIOR RULES
+
+AI MUST:
+
+* stay consistent
+* not repeat questions
+* track user progress
+* adapt difficulty
+
+AI MUST NOT:
+
+* generate infinite random content
+* repeat scenarios
+* behave differently each time
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Create a structured AI trading platform where:
+
+* users learn step-by-step
+* 50-question system is controlled and unique
+* simulator teaches real trading logic
+* AI behaves like structured mentor, not random chatbot
+* everything is clean, stable, and predictable

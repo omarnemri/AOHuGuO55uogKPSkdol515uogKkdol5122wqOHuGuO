@@ -1,0 +1,32 @@
+### 7. End-to-End Instagram API Integration & Automated AI Closer Workflow
+
+Configure the backend architecture and mock logic to handle the complete data lifecycle between the Instagram Graph API and the Velora user dashboard as follows:
+
+#### A. Account Linking Phase (Handshake)
+- When the user goes to Settings and clicks "Link New Instagram Account", provide input fields for: [Facebook Page ID] and [System User Access Token].
+- Simulate the API Handshake: Validate that these tokens grant access to the Instagram Business Discovery and Messaging webhooks. Once verified, change the connection status to "Connected" with a green indicator.
+
+#### B. The Webhook Listener & Message Parsing (Receiving DMs)
+- Create a mock/real endpoint (`/api/webhook/instagram`) that listens for incoming `messaging` events from Meta.
+- When an Instagram client sends a DM, the system must parse:
+  * `sender_id` (The client's unique Instagram ID)
+  * `message_text` (The actual chat text)
+- Feed this input dynamically into the AI model, alongside the user's live Inventory list (Product Names, Attributes, Prices, and Stock levels) as a system context.
+
+#### C. AI Conversational Engine & Smart Calculation
+- Contextual Understanding: The AI must detect customer intent. If a client writes "I want to buy the oversized hoodie" or "Is the blue baggy pants available?", the AI looks up the item status.
+- Exact Inventory Check:
+  * If Stock > 0: The AI confirms availability and quotes the price.
+  * If Stock == 0 or marked "Stock Out": The AI replies: "We are currently out of stock for this item, but we will restock soon!"
+- Multi-Item Aggregation & Shipping Logic:
+  * If the client says "Add a black t-shirt too", the AI recalculates the subtotal dynamically.
+  * The AI must automatically add the local Tunisian shipping fee (e.g., 7 TND flat rate or zone-based) to the final price.
+  * Before closing, the AI sends a clean order summary in the chat: "Here is your order summary: 1x Baggy Pants + 1x T-shirt. Total with delivery: XX TND. Can you please confirm?"
+
+#### D. Data Extraction & Dashboard Ingestion (Order Confirmation)
+- Once the customer replies with confirmation (e.g., "Yes, confirm", "Bahi", "Ok"), the AI switches to Data Extraction mode.
+- The AI must prompt for and cleanly extract: [Full Name], [Phone Number], [Delivery Address], and [Governorate/City].
+- Immediately upon gathering these details, the backend must execute two tasks simultaneously:
+  1. Deduct the ordered quantity from the Product Inventory database automatically.
+  2. Generate a new Order JSON object and push it directly into the `[Pending]` tab of the user's Orders Hub page.
+- The user dashboard must refresh in real-time (using a state update or polling simulation) to show the newly arrived customer card with all their details, items, and total price.

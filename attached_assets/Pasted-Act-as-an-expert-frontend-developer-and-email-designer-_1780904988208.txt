@@ -1,0 +1,24 @@
+Act as an expert frontend developer and email designer. Create a premium, fully responsive HTML email template for the Velora (Tijara 7ora) account activation / confirmation email. This email will be sent via Gmail to users when they request or receive their activation key.
+
+### Design & Visual Guidelines (Matching Velora UI):
+- **Theme:** Modern Dark Mode. Background color should be a rich, deep charcoal/dark grey (`#121214`), NOT pure pitch black.
+- **Card Layout:** The main content must be contained in a clean, centered card with smooth rounded corners (`24px`), a subtle border (`1px solid rgba(255,255,255,0.08)`), and a soft box-shadow.
+- **Typography:** Clean, premium sans-serif font stack (e.g., Inter, system-ui, Helvetica).
+- **Accents:** Use a glowing, low-opacity silver/white gradient line at the top of the card to match the premium iOS glassmorphism style of the app dashboard.
+- **Buttons:** Large, minimalist action button with a sleek dark background (`#222225`), white text, and premium rounding (`12px` or more).
+
+### Email Content & Structure (In English with local Tunisian context):
+1. **Header:** - Minimalist brand name "Velora" at the top in bold, clean text.
+   - Small status tag: "E-Commerce Automation".
+2. **Greeting & Introduction:**
+   - "Good morning, omar" (Use dynamic username placeholder).
+   - "Your Velora ecosystem is ready. Activate your platform to deploy your 24/7 Instagram AI Sales Closer Bot, manage live inventory, and unlock the e-commerce e-learning portal."
+3. **The Activation Key Block:**
+   - Inside a sleek, highlighted monochromatic code block, display the unique activation key placeholder: `VELORA-XXXX-XXXX-XXXX`.
+   - Provide a direct action button underneath labeled: "Launch Velora Dashboard & Activate".
+4. **Tunisian Support Note:**
+   - Include a small, elegant note at the bottom: "Need assistance with payment verification or API linkage? Our support team is available 24/7 via the in-app chat supporting Flouci, D17, and Bank Transfers."
+5. **Footer:**
+   - Monochromatic text: "Velora Platform © 2026 — Next-Gen E-commerce Automation."
+
+Ensure the HTML uses inline CSS for perfect rendering in Gmail (both mobile and desktop apps) and looks absolutely flawless.

@@ -1,0 +1,228 @@
+BUILD A PREMIUM AI TRADING PLATFORM CALLED "VELORA"
+
+YOU MUST FOLLOW THIS STRICTLY. NO DEVIATIONS.
+
+━━━━━━━━━━━━━━━━━━━━
+🇹🇳 LANGUAGE RULES
+━━━━━━━━━━━━━━━━━━━━
+
+* ALL TEXT in the app MUST be in Tunisian Arabic (Derja)
+* AI MUST speak ONLY Derja (simple, clear, professional)
+* No English UI text except technical hidden code
+
+━━━━━━━━━━━━━━━━━━━━
+🍏 UI STYLE (iOS 26 APPLE STYLE)
+━━━━━━━━━━━━━━━━━━━━
+
+The entire app must look exactly like a modern iPhone iOS 26 system:
+
+DESIGN:
+
+* Light mode ONLY
+* Clean white background
+* Soft gray surfaces
+* Glassmorphism everywhere
+
+GLASS STYLE:
+
+* blur background (backdrop-blur)
+* transparent layers
+* soft borders
+* floating cards
+
+━━━━━━━━━━━━━━━━━━━━
+🔘 BUTTON SYSTEM (VERY IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━
+
+ALL BUTTONS MUST BE:
+
+* Fully rounded (iOS style)
+* Glass buttons (not solid)
+* Soft blur behind them
+* Subtle shadow
+
+BLACK BUTTON RULE:
+
+* black must be glass black (transparent + blur)
+* NOT flat black
+
+INTERACTIONS:
+
+* smooth press animation (scale 0.97)
+* soft shadow change
+* fluid transitions
+
+━━━━━━━━━━━━━━━━━━━━
+📱 ANIMATIONS (iOS STYLE)
+━━━━━━━━━━━━━━━━━━━━
+
+ONLY smooth Apple-like animations:
+
+* fade in
+* slide up
+* soft spring motion
+* micro-interactions
+
+NO heavy animations.
+
+━━━━━━━━━━━━━━━━━━━━
+⚙️ SETTINGS SYSTEM (LIKE IPHONE)
+
+Create a real iPhone-style settings page:
+
+LAYOUT:
+
+* clean list style
+* glass cards
+* grouped sections
+
+SETTINGS MUST INCLUDE:
+
+1. Account
+
+* change password
+* logout
+
+2. App Settings
+
+* language (locked to Derja only UI)
+
+3. Security
+
+* email verification already done at signup
+
+STYLE:
+
+* exactly like iPhone settings app
+* clean spacing
+* soft separators
+* glass background
+
+━━━━━━━━━━━━━━━━━━━━
+🔐 AUTH SYSTEM
+
+* Register / Login pages
+* Email verification required
+* clean Apple-style forms
+* no icons
+* no emojis
+
+FLOW:
+
+1. user enters email
+2. receives code
+3. verifies email
+4. account created
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 AI SYSTEM (CORE)
+
+AI MUST:
+
+* speak Tunisian Arabic (Derja only)
+* teach trading step-by-step
+* behave like professional mentor
+* not be childish
+* explain deeply
+
+━━━━━━━━━━━━━━━━━━━━
+📚 QUESTION SYSTEM (FIXED RULES)
+
+* AI generates EXACTLY 50 questions per session
+* questions MUST NOT repeat
+* questions must be structured:
+  easy → medium → hard
+
+TYPES:
+
+* trading scenarios
+* market decisions
+* risk management
+* chart logic
+* profit/loss reasoning
+
+WHEN 50 QUESTIONS FINISH:
+
+* generate new 50 UNIQUE questions
+
+━━━━━━━━━━━━━━━━━━━━
+📊 TRADING SIMULATOR (IMPORTANT)
+
+AI MUST simulate real trading:
+
+Example:
+"You have 100$ capital with 1:100 leverage.
+Gold moved +0.43% in 1 minute.
+What do you do?"
+
+OPTIONS:
+
+* Buy
+* Sell
+* Wait
+
+AI MUST:
+
+* calculate profit/loss
+* explain risk
+* show result clearly
+* teach correct decision
+
+━━━━━━━━━━━━━━━━━━━━
+💰 MATH SYSTEM
+
+AI MUST ALWAYS explain:
+
+* capital
+* leverage
+* percentage move
+* profit/loss calculation
+
+━━━━━━━━━━━━━━━━━━━━
+📈 LESSON SYSTEM
+
+* AI generates structured lessons automatically
+* lessons are connected to questions
+* no repetition
+* deep explanations only
+
+━━━━━━━━━━━━━━━━━━━━
+📱 NAVIGATION (iOS STYLE)
+
+Simple bottom navigation:
+
+* Home
+* Questions
+* Simulator
+* Chat
+* Settings
+
+ALL must look like iOS app tabs
+
+━━━━━━━━━━━━━━━━━━━━
+🤖 AI BEHAVIOR RULES
+
+AI MUST:
+
+* track user progress
+* adapt difficulty
+* avoid repetition
+* stay consistent
+
+AI MUST NOT:
+
+* be random
+* repeat questions
+* generate chaotic content
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+Build a clean, structured, Apple iOS 26-style AI trading app that:
+
+* speaks Tunisian Arabic
+* feels exactly like iPhone system app
+* teaches trading step-by-step
+* includes simulator + math logic
+* generates structured non-repetitive questions
+* provides premium professional UX

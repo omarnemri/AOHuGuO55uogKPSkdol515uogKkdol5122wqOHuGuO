@@ -1,0 +1,387 @@
+You are a senior backend engineer, authentication architect, AI systems engineer, database architect, and mobile platform security expert.
+
+The project was moved to a new account, so ALL backend systems must be rebuilt and reconnected correctly WITHOUT changing the existing UI design.
+
+==================================================
+CRITICAL RULES
+==============
+
+DO NOT:
+
+* redesign the app
+* modify layouts
+* change app structure
+* replace styling
+* change navigation
+
+KEEP:
+
+* exact same UI
+* exact same app identity
+* exact same user experience
+
+ONLY:
+
+* rebuild backend systems
+* reconnect APIs
+* fix infrastructure
+* improve authentication/security
+
+==================================================
+TASK 1 — FULL DATABASE REBUILD
+==============================
+
+Create and reconnect a COMPLETE PostgreSQL database from scratch.
+
+Create ALL required tables properly.
+
+==================================================
+REQUIRED TABLES
+===============
+
+1. users
+
+* id
+* serial_number
+* username
+* email
+* phone_number
+* password_hash
+* role
+* subscription_status
+* subscription_plan
+* subscription_expires_at
+* free_trial_expires_at
+* email_verified
+* phone_verified
+* created_at
+* updated_at
+
+2. activation_keys
+
+* id
+* activation_key
+* duration_months
+* is_used
+* used_by
+* used_at
+* created_at
+
+3. ai_conversations
+
+* id
+* user_id
+* title
+* messages_json
+* created_at
+* updated_at
+
+4. support_chats
+
+* id
+* user_id
+* admin_id
+* status
+* created_at
+
+5. support_messages
+
+* id
+* chat_id
+* sender_type
+* message
+* image_url
+* created_at
+
+6. email_verifications
+
+* id
+* user_id
+* email
+* code
+* expires_at
+* verified
+
+7. phone_verifications
+
+* id
+* user_id
+* phone_number
+* code
+* expires_at
+* verified
+
+8. password_reset_codes
+
+* id
+* user_id
+* code
+* expires_at
+* used
+
+9. offers
+
+* id
+* title
+* discount_percent
+* old_price
+* new_price
+* duration_months
+* expires_at
+* active
+
+10. activity_logs
+
+* id
+* user_id
+* action
+* ip_address
+* created_at
+
+==================================================
+DATABASE REQUIREMENTS
+=====================
+
+Ensure:
+
+* strict user data isolation
+* indexed queries
+* secure relations
+* cascade cleanup
+* optimized performance
+
+==================================================
+TASK 2 — AI SYSTEM RECONNECTION
+===============================
+
+Reconnect FULL AI system using OpenRouter.
+
+Use ONLY:
+OPENROUTER_API_KEY
+
+Requirements:
+
+1. AI Chat fully working
+2. Lesson Ask AI fully working
+3. AI title generation working
+4. AI image analysis working
+
+Fix:
+
+* quota issues
+* fake responses
+* repeated answers
+* broken APIs
+* localhost references
+
+==================================================
+AI REQUIREMENTS
+===============
+
+Each user must have:
+
+* isolated AI history
+* separate chats
+* separate memory
+
+Add:
+
+* retry handling
+* loading states
+* graceful errors
+* streaming responses if possible
+
+==================================================
+TASK 3 — EMAIL SYSTEM (FULLY WORKING)
+=====================================
+
+Reconnect Gmail SMTP correctly.
+
+Use:
+
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+
+Implement:
+
+1. Signup verification
+
+* send OTP code to email
+
+2. Forgot password
+
+* send reset code
+
+3. Change email verification
+
+* verify NEW email before replacing
+
+4. Subscription expiry alerts
+
+5. Welcome emails
+
+==================================================
+EMAIL REQUIREMENTS
+==================
+
+Emails must:
+
+* match app branding
+* professional
+* NO emojis
+* mobile friendly
+* dark mode friendly
+
+==================================================
+TASK 4 — PHONE NUMBER VERIFICATION
+==================================
+
+Add FULL phone verification system.
+
+Users can:
+
+* add phone number
+* verify phone using OTP SMS
+
+Implement:
+
+* send verification code
+* verify code
+* resend timer
+* expiration handling
+
+==================================================
+PHONE AUTH FEATURES
+===================
+
+Use:
+
+* Twilio OR Firebase Auth
+
+Environment variables:
+
+* TWILIO_ACCOUNT_SID
+* TWILIO_AUTH_TOKEN
+* TWILIO_PHONE_NUMBER
+
+OR Firebase phone auth if easier.
+
+==================================================
+TASK 5 — AUTHENTICATION SECURITY
+================================
+
+Implement strong security:
+
+* bcrypt password hashing
+* secure sessions
+* JWT/session protection
+* CSRF protection
+* SQL injection prevention
+* rate limiting
+* auth middleware
+* admin middleware
+* secure cookies
+* encrypted sensitive data
+
+==================================================
+TASK 6 — ACCOUNT RECOVERY SYSTEM
+================================
+
+Users must be able to:
+
+1. Forgot password
+
+* receive email OTP
+* set new password
+
+2. Recover account via phone
+
+* verify identity using SMS OTP
+
+3. Change email securely
+
+* verify NEW email first
+
+4. Change password securely
+
+* require old password OR OTP verification
+
+==================================================
+TASK 7 — ADMIN SYSTEM RECONNECTION
+==================================
+
+Reconnect ALL admin systems.
+
+Admin panel must include:
+
+* user search
+* user management
+* support chats
+* activation key generation
+* subscription management
+* activity logs
+* offers system
+* manual account activation
+
+==================================================
+TASK 8 — API STABILITY
+======================
+
+Fix ALL API problems.
+
+Ensure:
+
+* all endpoints return valid JSON
+* no crashes
+* proper error handling
+* no undefined responses
+* stable mobile compatibility
+
+==================================================
+TASK 9 — MOBILE APP BACKEND SUPPORT
+===================================
+
+Ensure backend fully supports:
+
+* Android app
+* iPhone app
+* mobile sessions
+* mobile authentication
+* mobile uploads
+
+==================================================
+ENVIRONMENT VARIABLES
+=====================
+
+Use ONLY:
+
+* DATABASE_URL
+* OPENROUTER_API_KEY
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+* SESSION_SECRET
+* TWILIO_ACCOUNT_SID
+* TWILIO_AUTH_TOKEN
+* TWILIO_PHONE_NUMBER
+
+NO localhost references anywhere.
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Explain ALL backend systems rebuilt
+2. Confirm:
+
+* database connected
+* AI working
+* Gmail working
+* phone verification working
+* admin systems working
+* subscriptions working
+* APIs stable
+
+3. Confirm:
+
+* no UI redesign
+* same app identity preserved

@@ -1,0 +1,164 @@
+You are a senior full-stack engineer and system architect.
+
+CRITICAL RULES:
+
+* DO NOT redesign the app
+* DO NOT change layout or visual identity
+* Keep EXACT same UI style
+* ONLY improve backend, logic, realism, features, and stability
+
+==================================================
+PRIORITY 1: RECONNECT EVERYTHING AFTER MIGRATION
+================================================
+
+The project moved to a new account.
+
+Reconnect and verify:
+
+* PostgreSQL database
+* all tables and migrations
+* OpenRouter AI
+* Gmail SMTP
+* auth/session system
+* activation system
+* support chat
+* admin panel
+* subscriptions
+
+Use ONLY env variables:
+
+* DATABASE_URL
+* OPENROUTER_API_KEY
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+* SESSION_SECRET
+
+Ensure:
+
+* no localhost references
+* no fake AI replies
+* all APIs return valid JSON
+* all systems production-ready
+
+==================================================
+PRIORITY 2: FIX AI COMPLETELY
+=============================
+
+Fix ALL AI systems:
+
+1. Main AI chat:
+
+* stable responses
+* no quota/localhost issues
+* no repetitive answers
+
+2. Ask AI inside lessons:
+
+* MUST use lesson context dynamically
+* intelligent answers related to lesson topic
+* no generic repeated responses
+
+3. Auto-generate chat titles:
+
+* based on first message topic
+
+4. Separate user data completely:
+
+* no cross-user chat history leaks
+
+==================================================
+PRIORITY 3: DARK MODE FULL FIX
+==============================
+
+Dark mode is STILL broken.
+
+Fix:
+
+* lessons pages
+* navbar
+* cards
+* text
+* charts
+* popups
+* body background
+* settings pages
+
+Ensure:
+
+* no mixed white/black sections
+* no broken themes
+* consistent dark mode everywhere
+
+Replace ALL blue colors:
+
+* use transparent green or app theme colors
+
+==================================================
+PRIORITY 4: PREMIUM ACCESS UX FIX
+=================================
+
+DO NOT lock pages.
+
+Users can browse normally.
+
+BUT:
+when trying premium actions:
+
+* show centered popup
+* smooth motion
+* shake animation
+* vibration on mobile
+
+Message:
+"Your account requires activation"
+
+Button:
+"Go to Subscription"
+
+Redirect to:
+Settings → Subscription
+
+==================================================
+PRIORITY 5: ADMIN PANEL CORE FIXES
+==================================
+
+Add:
+
+* search users by email or ID
+* open support chat from user profile
+* activate/deactivate subscriptions
+* extend expiration dates
+* force activation
+* clear support chats
+* internal admin chat
+
+==================================================
+PRIORITY 6: MOBILE APP CONVERSION
+=================================
+
+Convert project into REAL installable app:
+
+* Android
+* iPhone
+
+Keep EXACT same UI.
+
+Expo/React Native wrapper allowed.
+
+==================================================
+OUTPUT REQUIRED
+===============
+
+1. Confirm:
+
+* AI fixed
+* database connected
+* Gmail working
+* dark mode fixed
+* admin panel fixed
+* mobile app created
+
+2. Confirm:
+
+* NO UI redesign
+* SAME visual identity preserved

@@ -1,0 +1,353 @@
+You are a senior iOS 26 software designer, frontend architect, interaction engineer, and educational platform expert.
+
+The app already has a good base now, but many parts are still incomplete, inconsistent, or not fully matching the iOS 26 premium experience.
+
+Your mission:
+- PERFECT the existing app
+- DO NOT redesign layouts
+- DO NOT change app identity
+- ONLY improve quality, realism, polish, and functionality
+
+==================================================
+🚨 STRICT RULES
+==================================================
+
+DO NOT:
+- redesign pages
+- replace layouts
+- change navigation structure
+- rebuild the app visually
+
+KEEP:
+- same app identity
+- same structure
+- same navigation
+- same UX flow
+
+ONLY:
+- polish
+- enrich
+- fix
+- improve
+
+==================================================
+🔥 TASK 1 — TRUE iOS 26 STYLE EVERYWHERE
+==================================================
+
+The style improved slightly, BUT:
+many buttons, cards, and components still do NOT feel like real iOS 26 software.
+
+I want EVERY component in the app to fully match the iOS 26 design language.
+
+==================================================
+APPLY iOS 26 STYLE TO:
+==================================================
+
+- ALL buttons
+- ALL cards
+- ALL popups
+- ALL inputs
+- ALL modals
+- ALL tabs
+- ALL lesson widgets
+- ALL simulator widgets
+- ALL navbar items
+- ALL progress bars
+- ALL dropdowns
+- ALL notifications
+
+==================================================
+REQUIRED iOS 26 EFFECTS
+==================================================
+
+Implement REAL Apple-quality effects:
+
+1. Liquid glass surfaces
+2. Dynamic transparency
+3. Frosted blur layers
+4. Adaptive reflections
+5. Glass depth stacking
+6. Soft ambient shadows
+7. Floating interface feeling
+8. Premium cinematic lighting
+9. Smooth rounded geometry
+10. Subtle glow reflections
+11. Elegant motion physics
+
+==================================================
+BUTTONS MUST FEEL:
+==================================================
+
+- tactile
+- soft
+- premium
+- glassy
+- responsive
+- alive
+
+==================================================
+BUTTON INTERACTIONS
+==================================================
+
+Add:
+- Apple-style press animation
+- depth compression
+- smooth release bounce
+- liquid hover glow
+- premium motion easing
+- subtle light reflections moving during press
+
+==================================================
+🔥 SOUND EFFECTS IMPROVEMENT
+==================================================
+
+Current sound effects are still weak.
+
+Improve ALL UI sounds:
+- button tap sounds
+- popup sounds
+- success sounds
+- navigation sounds
+- toggle sounds
+
+Make them:
+- soft
+- premium
+- subtle
+- Apple-inspired
+- futuristic
+- satisfying
+
+NO loud or cheap sounds.
+
+==================================================
+🔥 TASK 2 — MASSIVE LESSONS PAGE UPGRADE
+==================================================
+
+The Lessons page STILL feels empty and unfinished.
+
+This must become:
+- the richest page
+- the most interactive page
+- the core of the entire app
+
+Currently:
+- too much empty space
+- missing educational widgets
+- missing useful tools
+- lacks immersion
+
+==================================================
+ADD MANY NEW FEATURES TO LESSONS PAGE
+==================================================
+
+Add ALL of these:
+
+==================================================
+LEARNING FEATURES
+==================================================
+
+- daily learning goals
+- learning streaks
+- mastery percentage
+- smart recommendations
+- lesson roadmap
+- progress timeline
+- lesson categories
+- beginner/intermediate/advanced filters
+- favorite lessons
+- continue learning section
+- recently viewed lessons
+- lesson bookmarks
+
+==================================================
+TRADING EDUCATION FEATURES
+==================================================
+
+- trading psychology section
+- risk management lessons
+- emotional discipline section
+- market history stories
+- famous trader stories
+- strategy spotlights
+- candlestick encyclopedia
+- chart pattern guides
+- fake live examples
+- market reaction simulations
+
+==================================================
+INTERACTIVE LEARNING
+==================================================
+
+- mini quizzes
+- instant practice cards
+- swipe learning cards
+- interactive examples
+- animated trading examples
+- expandable deep explanations
+- visual breakdowns
+- challenge widgets
+
+==================================================
+VISUAL EDUCATIONAL SYSTEM
+==================================================
+
+DO NOT use internet images.
+
+Create EVERYTHING using:
+- CSS
+- SVG
+- gradients
+- animations
+- custom educational illustrations
+
+Examples:
+- animated candles
+- trend movement
+- support/resistance zones
+- RSI movement
+- MACD visualization
+- fake market simulations
+
+==================================================
+MAKE LESSONS FEEL:
+==================================================
+
+- immersive
+- alive
+- intelligent
+- premium
+- educational
+- futuristic
+- professional
+
+The user should feel:
+this is a REAL next-generation learning platform.
+
+==================================================
+🔥 TASK 3 — FIX LESSONS PAGE STYLE
+==================================================
+
+Lessons page styling is STILL inconsistent.
+
+Fix:
+- spacing
+- alignment
+- card sizes
+- section depth
+- typography hierarchy
+- dark mode
+- glass layering
+- animation consistency
+
+Remove:
+- empty areas
+- dead spaces
+- weak sections
+
+==================================================
+🔥 TASK 4 — FIX AI VOICE COMPLETELY
+==================================================
+
+AI Voice in chat still does NOT work properly.
+
+Completely rebuild/fix voice system.
+
+==================================================
+VOICE FEATURES REQUIRED
+==================================================
+
+1. Voice recording
+2. Voice playback
+3. AI voice responses
+4. Stable microphone permissions
+5. Smooth waveform animation
+6. Recording states
+7. Playback controls
+8. Better audio UI
+
+==================================================
+VOICE UX
+==================================================
+
+Voice experience must feel:
+- smooth
+- modern
+- premium
+- responsive
+- Apple-quality
+
+==================================================
+🔥 TASK 5 — FIX ALL BROKEN FEATURES
+==================================================
+
+Currently:
+Home page button:
+
+"Start Now — Discover Your First Professional Lesson"
+
+does NOT work.
+
+Fix ALL broken routes, buttons, actions, and navigation flows across the app.
+
+==================================================
+VERIFY EVERYTHING:
+==================================================
+
+- buttons
+- links
+- routes
+- lesson opens
+- simulator opens
+- AI actions
+- settings actions
+- modals
+- animations
+
+NO dead interactions allowed.
+
+==================================================
+🔥 TASK 6 — REMOVE MOBILE APP + DOWNLOAD WEBSITE
+==================================================
+
+I no longer want:
+- mobile app wrapper
+- install website
+- download pages
+
+REMOVE:
+- mobile app build logic
+- install prompts
+- download app sections
+- PWA install sections
+- landing download pages
+
+KEEP ONLY:
+- the main web platform
+
+==================================================
+🔥 TASK 7 — FINAL QUALITY TARGET
+==================================================
+
+The final result must feel like:
+
+- Apple-designed software
+- futuristic educational platform
+- premium iOS 26 web app
+- cinematic UI
+- smooth luxurious interactions
+
+==================================================
+FINAL RESULT REQUIRED
+==================================================
+
+1. ALL components match iOS 26 quality
+2. ALL buttons upgraded
+3. Sound effects improved
+4. Lessons page massively enriched
+5. Lessons page no longer empty
+6. Voice AI fully working
+7. All broken buttons/routes fixed
+8. Mobile app/download system removed
+9. Entire platform feels premium and complete
+10. Same app identity preserved

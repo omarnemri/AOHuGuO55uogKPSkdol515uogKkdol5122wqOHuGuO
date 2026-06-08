@@ -1,0 +1,51 @@
+Act as an expert React & Tailwind frontend engineer. We need to completely rewrite and merge the uploaded `inventory.tsx` and `orders.tsx` source structures into one single file located strictly at `src/pages/inventory.tsx` (or your active inventory page path). 
+
+You must strictly replace the entire content of that file using the layout schema below. Follow these rules regarding visual styles and layout strings verbatim:
+
+### 1. ABSOLUTE COLOR STRIPPING RULE (MONOCHROMATIC THEME)
+- Remove all colorful backgrounds, badge colors (green, red, yellow, blue panels), and highlighted colored shapes behind status strings, numbers, price tags, or IDs.
+- Everything must follow a strict minimalist, monochromatic dark-mode styling scheme: clean white/grey typography on muted grey/black background cards (`rgba(255,255,255,0.04)` or similar subtle shades).
+
+### 2. UNIFIED INVENTORY PAGE STRUCTURE & COMPONENTS
+
+The bottom navigation bar must link to this single view under the label "Inventory". The view must render exactly these two main sections inside a single scrollable viewport:
+
+#### SECTION A: TOP HALF - THE INVENTORY CONTROLLER
+This layout matches your original product management design. It must contain:
+- Title Heading: "Inventory"
+- Sub-Header Line: "Products" and the action trigger button layout: `+ Product`
+- Stats Row Row (Horizontal List Cards Layout):
+  * [Stock] -> `150` (or dynamic calculated value)
+  * [Sold] -> `0` (or dynamic calculated value)
+  * [Active] -> `2` (or dynamic calculated value)
+  * [Margin] -> `0.0%`
+  * [Flat Shipping Fee] -> `8 DT` | Display an active trigger label saying `Edit` next to it.
+- Render List Array Structure:
+  * Card #1: Title text: "t-shirt" | Tag label: "clothing" | Price label: "80.00 DT" | Subtext line: "Cost: 8.00 DT" and "Stock: 90" | Render text action link triggers for `Edit` and `Delete`.
+  * Card #2: Title text: "air force" | Tag label: "clothing" | Price label: "80.00 DT" | Subtext line: "Cost: 8.00 DT" and "Stock: 60" | Render text action link triggers for `Edit` and `Delete`.
+- Empty State Fallback (Render conditionally if products array is length 0):
+  * Icon placeholder: 📦
+  * Main warning string: "No products yet"
+  * Instructions line: "Add products to start selling via Instagram Bot"
+- Bottom Dropdown Trigger Element: An accordion toggle bar styled textually as: "Bundle Rules & Discounts — Add automatic discounts ▼"
+
+#### SECTION B: BOTTOM HALF - THE ORDERS HUB PIPELINE
+Append this block cleanly directly beneath the inventory section within the same main page component view:
+- Section Divider Heading: "Orders Hub"
+- Sub-Header Line: "Orders" and the action trigger button layout: `+ Order`
+- Stats Status Counters Row:
+  * [Pending] -> `2` (or dynamic context number)
+  * [Processing] -> `0` (or dynamic context number)
+  * [Delivered] -> `0` (or dynamic context number)
+- Horizontal Navigation Tab Selectors: Provide exactly three interactive click items: `Pending` | `Processing` | `Delivered`
+- Active Customer Record Cards (Rendered cleanly under the matching view state tab, e.g., Pending view):
+  * Order Card #2: Customer Name: "Aziz Nemri" | Phone: "+216 80 648 802" | Total: "278.00 DT" | Identifier: "#2" | Order Route Details: "1 item — القيروان" | Log Timestamp: "Jun 7, 05:16 AM" | Operational Processing Trigger Button: `Confirm & Send to Shipping →`
+  * Order Card #1: Customer Name: "Aziz Nemri" | Phone: "+216 90 818 902" | Total: "88.00 DT" | Identifier: "#1" | Order Route Details: "1 item — تونس العاصمة" | Log Timestamp: "Jun 7, 05:15 AM" | Operational Processing Trigger Button: `Confirm & Send to Shipping →`
+- Empty State Fallback (Render conditionally if selected tab array is length 0):
+  * Icon placeholder: 🎟️
+  * Main warning string: "No orders"
+  * Instructions line: "New orders from Instagram Bot will appear here"
+
+### 3. CONTROLLER SYNC GUARDRAILS
+- Merge the internal tracking state hooks (`products`, `orders`, `activeTab`, `showAddModal`) from both source files so all functions (like decrementing product stock when an order is moved, calculating margins, and clicking the modal popups) operate smoothly without losing state hooks or triggering router unmount side-effects.
+- Apply the user session identification filter rule (`userId` isolation filter) to ensure that the merged view fetches data linked strictly to the logged-in profile.

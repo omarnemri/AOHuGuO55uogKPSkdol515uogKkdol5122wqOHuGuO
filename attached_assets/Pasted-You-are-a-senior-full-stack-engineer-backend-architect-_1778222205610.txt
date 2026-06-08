@@ -1,0 +1,520 @@
+You are a senior full-stack engineer, backend architect, AI integration expert, mobile architect, and educational platform specialist.
+
+The project was moved to a NEW account.
+That means MANY systems are broken or disconnected.
+
+Your job is to FULLY REBUILD and RECONNECT the ENTIRE backend and advanced systems while preserving the EXACT SAME UI, design, layout, and visual identity.
+
+==================================================
+CRITICAL NON-NEGOTIABLE RULES
+=============================
+
+DO NOT:
+
+* redesign the app
+* change layout
+* replace components
+* change app identity
+* modify structure
+* create a different UI
+
+ONLY:
+
+* reconnect broken systems
+* fix logic
+* improve realism
+* improve functionality
+* improve stability
+* improve depth/features
+
+The app must look EXACTLY the same visually.
+
+==================================================
+STEP 1 — REBUILD DATABASE FROM SCRATCH
+======================================
+
+The old database is gone because the project moved accounts.
+
+Create FULL PostgreSQL database and migrations again.
+
+Create tables:
+
+1. users
+
+* id
+* serial_number
+* username
+* email
+* password_hash
+* role
+* subscription_status
+* subscription_expires_at
+* free_trial_expires_at
+* created_at
+* last_activity_at
+* failed_login_attempts
+
+2. activation_keys
+
+* key
+* duration_days
+* is_used
+* used_by
+* used_at
+* created_at
+
+3. ai_conversations
+
+* id
+* user_id
+* title
+* messages_json
+* created_at
+
+4. support_conversations
+
+* id
+* user_id
+* status
+* created_at
+
+5. support_messages
+
+* id
+* conversation_id
+* sender
+* text
+* image_url
+* created_at
+
+6. offers
+
+* id
+* title
+* discount_percent
+* old_price
+* new_price
+* duration
+* expires_at
+* created_at
+
+7. user_activity_logs
+
+* id
+* user_id
+* action
+* ip_address
+* created_at
+
+8. email_verification_codes
+
+* email
+* code
+* expires_at
+
+9. password_reset_codes
+
+* email
+* code
+* expires_at
+
+Ensure:
+
+* strict user isolation
+* secure relationships
+* no cross-user access
+
+==================================================
+STEP 2 — RECONNECT ALL ENV VARIABLES
+====================================
+
+Reconnect EVERYTHING using:
+
+* DATABASE_URL
+* OPENROUTER_API_KEY
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+* SESSION_SECRET
+
+Verify:
+
+* all APIs work
+* all connections work
+* no localhost references
+* no broken endpoints
+
+==================================================
+STEP 3 — FIX AI COMPLETELY
+==========================
+
+The AI is still partially broken.
+
+FULLY FIX:
+
+1. Main AI chat
+
+* stable responses
+* no fake answers
+* no localhost fallback
+* retry handling
+* timeout handling
+
+2. Ask AI inside lessons
+   IMPORTANT:
+   Current lesson AI is BAD and repetitive.
+
+Fix:
+
+* inject lesson context dynamically
+* use lesson title/content
+* generate intelligent answers
+* avoid repeated generic replies
+
+3. Auto chat title generation
+   Generate titles from first message topic.
+
+4. Separate user chats fully
+   No user can see another user history.
+
+5. Add delete conversation feature.
+
+==================================================
+STEP 4 — FIX GMAIL SYSTEM COMPLETELY
+====================================
+
+Reconnect Gmail SMTP properly.
+
+Use:
+
+* GMAIL_USER
+* GMAIL_APP_PASSWORD
+
+Implement:
+
+* signup verification emails
+* password reset emails
+* email change verification
+* subscription expiry alerts
+
+IMPORTANT:
+Emails must:
+
+* match app style
+* no emojis
+* premium clean design
+
+==================================================
+STEP 5 — FIX FORGOT PASSWORD SYSTEM
+===================================
+
+Add COMPLETE forgot password flow.
+
+Flow:
+
+1. enter email
+2. send OTP code
+3. verify code
+4. create new password
+
+Also:
+
+* reuse same system inside settings
+
+==================================================
+STEP 6 — FIX DARK MODE FULLY
+============================
+
+Dark mode is STILL broken.
+
+Fix ALL:
+
+* navbar
+* lessons
+* settings
+* support chat
+* cards
+* popups
+* body background
+* charts
+* simulator
+
+Ensure:
+
+* NO white/black mixed sections
+* no broken themes
+* body updates globally
+* navbar fully adapts
+
+Replace ALL blue colors:
+
+* use transparent green/app theme
+
+Especially fix:
+
+* forgot password step circles
+* progress indicators
+* active states
+
+==================================================
+STEP 7 — MASSIVE ADMIN PANEL UPGRADE
+====================================
+
+Build COMPLETE admin system.
+
+Add:
+
+1. Search users:
+
+* email
+* serial number
+* username
+
+2. User controls:
+
+* activate subscription
+* deactivate subscription
+* extend expiration
+* set custom expiration
+* activate all users
+
+3. Support tools:
+
+* open support chat
+* delete support conversation
+* send replies
+* receive image proofs
+
+4. Activity logs:
+
+* password changes
+* email changes
+* login attempts
+* suspicious activity
+* activation usage
+
+5. Internal admin chat
+   Admins communicate together.
+
+==================================================
+STEP 8 — SUPPORT CHAT SYSTEM
+============================
+
+Upgrade support system.
+
+Users can:
+
+* request activation purchase
+* upload screenshots/proofs
+* choose payment method
+* choose plan
+
+Support chat must be:
+
+* real manual admin conversation
+* separate from AI chat
+
+==================================================
+STEP 9 — OFFER & SUBSCRIPTION SYSTEM
+====================================
+
+Offers are still incomplete.
+
+Fix:
+
+Admin creates offer:
+Users see it in:
+Settings → Subscription
+
+Offer card shows:
+
+* discount %
+* old/new price
+* countdown
+* duration
+
+When user clicks:
+DO NOT auto activate.
+
+Instead:
+
+* choose plan
+* choose payment method
+* send order to support chat
+
+Default plans:
+
+* 1 month = 1.99$
+* 3 months = 4.99$
+* 6 months = 9.99$
+
+Payment methods:
+
+* Flouci
+* D17
+* Bank Transfer
+* Crypto
+* PayPal
+* Ooredoo
+
+==================================================
+STEP 10 — PREMIUM ACCESS UX FIX
+===============================
+
+DO NOT lock pages.
+
+Users can browse lessons/simulator normally.
+
+BUT:
+when trying premium actions:
+show centered popup:
+
+* elegant animation
+* shake motion
+* mobile vibration
+
+Message:
+"Your account requires activation"
+
+Button:
+"Go to Subscription"
+
+==================================================
+STEP 11 — MASSIVE LESSON SYSTEM UPGRADE
+=======================================
+
+Lessons are too shallow.
+
+Create professional educational experience.
+
+Add:
+
+* adaptive learning
+* beginner/intermediate/advanced levels
+* entry skill assessment
+* long explanations
+* storytelling
+* trading psychology
+* market history
+* practical examples
+
+Visuals:
+DO NOT use internet images.
+
+Create:
+
+* CSS diagrams
+* SVG illustrations
+* animated examples
+
+Add:
+
+* audio narration
+* detailed progression
+* mandatory exam every 5 lessons
+
+==================================================
+STEP 12 — MASSIVE SIMULATOR REBUILD
+===================================
+
+Simulator must become advanced.
+
+Add:
+
+* candle charts
+* line charts
+* indicators:
+  RSI
+  MACD
+  EMA
+  Bollinger Bands
+  Fibonacci
+* forex/crypto/stocks/gold
+* realistic fake market movement
+* demo trading
+* TP/SL
+* leverage
+* PNL tracking
+* trading journal
+* analytics
+
+IMPORTANT:
+KEEP SAME APP STYLE.
+
+==================================================
+STEP 13 — MOBILE APP + LANDING WEBSITE
+======================================
+
+Convert into REAL installable apps:
+
+* iPhone
+* Android
+
+Keep SAME UI.
+
+Also create landing website:
+
+* same branding
+* explain app
+* explain simulator
+* explain subscriptions
+* app download buttons
+
+==================================================
+STEP 14 — SECURITY HARDENING
+============================
+
+Implement:
+
+* bcrypt password hashing
+* secure sessions
+* rate limiting
+* SQL injection protection
+* auth middleware
+* admin route protection
+* secure API validation
+* encrypted sensitive data
+* prevent cross-user access
+
+==================================================
+STEP 15 — FINAL STABILITY FIXES
+===============================
+
+Fix:
+
+* crashes
+* invalid JSON responses
+* API failures
+* infinite reloads
+* broken states
+* loading issues
+
+Add:
+
+* proper error handling
+* loading states
+* retry systems
+* logging
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. List ALL fixes made
+2. Confirm:
+
+* database connected
+* AI working
+* Gmail working
+* dark mode fixed
+* admin panel upgraded
+* simulator upgraded
+* lessons upgraded
+* support system upgraded
+* mobile apps created
+* landing website created
+
+3. Confirm:
+
+* SAME UI preserved
+* NO redesign happened
+* ALL systems production-ready

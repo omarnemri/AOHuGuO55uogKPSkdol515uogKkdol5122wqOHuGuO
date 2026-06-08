@@ -1,0 +1,169 @@
+🚨 CRITICAL FIX PROMPT – VELORA AI SYSTEM MUST WORK
+
+YOU MUST FIX ALL FUNCTIONAL ISSUES. UI IS OK, NOW FIX LOGIC.
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 1. AI QUESTION GENERATION NOT WORKING (CRITICAL)
+━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM:
+
+* AI shows "generating questions" but produces nothing
+* system not saving questions
+* no real data stored
+
+SOLUTION (MANDATORY):
+
+YOU MUST IMPLEMENT REAL STATE SYSTEM:
+
+* On app start:
+  → generate exactly 50 questions
+  → store them in database or local storage
+
+* Questions must be:
+
+  * saved in array state
+  * persist after refresh
+  * accessible anytime
+
+DATA STRUCTURE:
+questions = [
+{ id, question, type, difficulty, answered:false }
+]
+
+━━━━━━━━━━━━━━━━━━━━
+🔁 2. NO REAL GENERATION (FIX AI RESPONSE)
+
+AI MUST:
+
+* actually return JSON data
+* NOT just text
+* NOT fake loading
+
+FORMAT REQUIRED:
+
+{
+"questions": [
+{
+"id": 1,
+"question": "situation trading ...",
+"answerOptions": ["Buy","Sell","Wait"],
+"correctAnswer": "Buy"
+}
+]
+}
+
+IF NOT JSON → SYSTEM FAILS
+
+━━━━━━━━━━━━━━━━━━━━
+💬 3. AI CHAT NOT RESPONDING (CRITICAL FIX)
+
+PROBLEM:
+
+* user sends message
+* no response
+
+FIX:
+
+* ensure API call is working
+* always return message even fallback
+
+RULE:
+IF AI FAILS → return:
+"صار خطأ، حاول مرة أخرى"
+
+CHAT MUST:
+
+* save history
+* show messages instantly
+* then AI response
+
+━━━━━━━━━━━━━━━━━━━━
+📊 4. SIMULATOR NOT WORKING (CRITICAL FIX)
+
+PROBLEM:
+
+* simulator buttons do nothing
+
+FIX:
+
+YOU MUST IMPLEMENT REAL LOGIC ENGINE:
+
+INPUT:
+
+* capital
+* leverage
+* price movement %
+
+CALCULATION EXAMPLE:
+profit = capital * leverage * move%
+
+SIMULATOR FLOW:
+
+1. show scenario
+2. user selects (Buy/Sell/Wait)
+3. system calculates result
+4. AI explains outcome
+
+NO BUTTON CAN BE NON-FUNCTIONAL
+
+━━━━━━━━━━━━━━━━━━━━
+🧠 5. AI MUST ALWAYS RESPOND
+
+RULE:
+
+* every user input MUST get response
+* no empty state allowed
+* no silent failure
+
+FALLBACK:
+if AI fails → use local response engine
+
+━━━━━━━━━━━━━━━━━━━━
+💾 6. DATA PERSISTENCE (IMPORTANT)
+
+YOU MUST STORE:
+
+* questions
+* answers
+* simulator results
+* chat history
+
+USE:
+
+* localStorage OR backend DB
+
+NO DATA LOSS AFTER REFRESH
+
+━━━━━━━━━━━━━━━━━━━━
+⚙️ 7. SYSTEM HEALTH CHECK
+
+ON APP START:
+
+* check AI status
+* check questions loaded
+* check simulator engine active
+
+IF ANY FAIL → auto repair or fallback mode
+
+━━━━━━━━━━━━━━━━━━━━
+🚨 8. DEBUG MODE (MANDATORY)
+
+ADD LOGS:
+
+* "AI loaded"
+* "Questions generated"
+* "Simulator active"
+* "Chat connected"
+
+━━━━━━━━━━━━━━━━━━━━
+🎯 FINAL GOAL
+
+MAKE SURE:
+
+✔ AI actually generates 50 questions
+✔ Chat always responds
+✔ Simulator fully functional
+✔ Data is saved and persistent
+✔ No fake UI states
+✔ Everything works in real logic, not just design

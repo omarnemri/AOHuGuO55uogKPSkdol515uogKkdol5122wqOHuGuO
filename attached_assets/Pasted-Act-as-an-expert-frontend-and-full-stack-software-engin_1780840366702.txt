@@ -1,0 +1,105 @@
+Act as an expert frontend and full-stack software engineer. Your task is to completely refactor the codebase to transition it from an "AI Trading" app to an "E-commerce Automation & Free Trade Platform (Tijara 7ora)" called "Velora". You must strictly fix the requested UI/UX bugs, enforce the new navigation layout, and replace every piece of static text and logic with the specific data provided below.
+
+### 1. CRITICAL UI/UX & STYLING FIXES
+- Fix iOS Glassmorphism (Harsh White Glow): On the Home page and ALL other sub-pages, the top row cards ([DAYS], [ORDERS/LESSONS], [SCORE]) have an excessively harsh, bright white glassy finish at the top overlay border. Lower the opacity of the white glass filter significantly. Soften the frosted glass layer to make it premium, dark-toned, and subtly integrated into the background without any bright white halos.
+- Fix Lessons Page Title Background Bug: On the Lessons page, the top title block ("Lessons — Learn the concept, then practice") is wrapped in a solid, non-transparent black background block that breaks the layout and ruins the side padding/gradients. Remove this solid black wrapper. Force the title container to be completely transparent or seamlessly blended into the main page background.
+- Navbar Restructuring: The bottom navigation bar must strictly contain exactly 5 navigation tabs matching this layout: [Home] | [Lessons] | [Inventory & Orders] | [Guide] | [Settings]. Restore the missing [Guide] route link to the navbar immediately.
+- Consolidate Inventory & Orders Hub: Merge the inventory controls and the client orders system into a single, unified view mapped to the [Inventory & Orders] navigation link. The top half must handle product inventory, and the bottom half must list the incoming order pipelines.
+
+### 2. PAGE-BY-PAGE CONTENT & LOGIC REFACTOR
+
+#### A. HOME PAGE
+Completely overwrite the template using these exact values and dynamic logic:
+- Header: "Good morning", Username: "omar", Subtitle: "Level: Beginner", App Brand: "Velora"
+- Metric Cards (Top Row):
+  * Card 1: Title: "DAYS" | Value: `0` | Subtext: "streak" (Increments dynamically by +1 every day the user opens the app).
+  * Card 2: Title: "ORDERS" | Value: `0` | Subtext: "done" (The maximum target cap must dynamically represent the Total Stock of products from the inventory panel).
+  * Card 3: Title: "SCORE" | Value: `0%` | Subtext: "correct" (Tracks actual completed quiz scores).
+- Trending Products Block (Live Tag):
+  * "t-shirt" | "80.00 DT" | "+0.00%"
+  * "air force" | "80.00 DT" | "+0.00%"
+  (Percentages and trends must dynamically update based on simulated checkout triggers).
+- Today's Opportunity Block: "Market calm — analysis shows high engagement on reels tonight. Good time to launch ad campaigns."
+- Tip of the Day Block (Sales Analysis Header): "Use clear, high-quality product photos. Image quality is the #1 factor that drives purchase decisions."
+- Supply Chain & Logistics Watch Block: "Local delivery companies reporting peak season delays. Adjust delivery timeframes to 48h-72h."
+- Opportunities Sub-box: "Niche clothing items are scaling fast this week due to upcoming seasonal changes."
+- Your Learning Progress Component: Display a tracking bar showing "0 / 50" with subtext "Keep learning to reach Intermediate level". Add a dynamic action button: "Start Now — Discover your first e-commerce lesson ›"
+- Quick Access Grid Links: 
+  * [ Lessons ] -> Learn + Practice
+  * [ Orders ] -> Customer orders
+  * [ AI Guide ] -> Ask anything
+  * [ Settings ] -> Account & API
+
+#### B. LESSONS PAGE
+- Main Title: "Lessons — Learn the concept, then practice"
+- Sub-tabs: [Lessons] | [History]
+- Learning Progress Header: "Your Learning Progress — 0/295" with a "Start First Lesson" action button.
+- CRITICAL REMOVAL - Key Terms System: Completely wipe out the trading definitions ("Stop Loss", "Take Profit", "R:R", "Leverage", "Pip", "Confluence", "Pullback", "Support", "Resistance", "FOMO"). In their place, inject these explicit E-commerce core terms:
+  * ROAS (Return on Ad Spend): Total revenue generated divided by targeted marketing costs.
+  * Pixel Tracking: Code snippet used to track customer behavior patterns on retail landing pages.
+  * Sourcing Rate: The baseline product unit manufacturing or purchase cost from wholesale suppliers.
+  * Fulfillment: The operation cycle of verifying, packaging, and dispatching items to local couriers.
+  * Cost Per Purchase (CPP): The exact marketing budget spent to close one single unique client deal.
+- Topics Grid (Scrub all trading chart references and replace with these):
+  1. Title: "E-commerce Scenario" | Subtext: "Real market scenarios — master situational response" | Tag: "New" | Progress: "0/78"
+  2. Title: "Inventory & Supply Chain Mgmt" | Subtext: "Risk management and capital preservation" | Tag: "New" | Progress: "0/60"
+  3. Title: "P&L & ROI Calc" | Subtext: "P&L calculations and leverage math" | Tag: "New" | Progress: "0/50"
+  4. Title: "Marketing Decision" | Subtext: "When to enter and when to wait — decision mastery" | Tag: "New" | Progress: "0/60"
+  5. Title: "Analytics & Performance" | Subtext: "Chart reading and candlestick patterns" | Tag: "New" | Progress: "0/47"
+- Quote of the Day: Update the motivation engine to dynamically generate e-commerce brand scaling and customer retention quotes. Scrub old financial quotes (e.g., remove Paul Tudor Jones).
+
+#### C. UNIFIED INVENTORY & ORDERS HUB WORKSPACE
+- Top Section - Product Inventory Dashboard:
+  * Overview Stats: Stock: `150` | Sold: `0` | Active: `2` | Margin: `0.0%` | Flat Shipping Fee: `8 DT` | [Edit Button]
+  * Item 1 Card: "t-shirt" | Category: "clothing" | Price: "80.00 DT" | "Cost: 8.00 DT" | "Stock: 90" | Include [Edit] and [Delete] controls.
+  * Item 2 Card: "air force" | Category: "clothing" | Price: "80.00 DT" | "Cost: 8.00 DT" | "Stock: 60" | Include [Edit] and [Delete] controls.
+  * Features: Global "+ Product" addition trigger, and an expandable dropdown for "Bundle Rules & Discounts — Add automatic discounts ▼".
+- Bottom Section - Orders Log Pipeline:
+  * Tab Selectors: [Pending: 2] | [Processing: 0] | [Delivered: 0]
+  * Visual Cleanliness Rule: Remove all bright backgrounds or colored shapes behind text/numbers. Ensure typography is strictly clean and monochromatic.
+  * Order Card #2 (Pending): Customer: "Aziz Nemri" | Phone: "+216 80 648 802" | Total: "278.00 DT" | Info: "1 item — القيروان" | Timestamp: "Jun 7, 05:16 AM" | Action Element: "[Confirm & Send to Shipping →]"
+  * Order Card #1 (Pending): Customer: "Aziz Nemri" | Phone: "+216 90 818 902" | Total: "88.00 DT" | Info: "1 item — تونس العاصمة" | Timestamp: "Jun 7, 05:15 AM" | Action Element: "[Confirm & Send to Shipping →]"
+
+#### D. AI GUIDE PAGE
+- Hard Context Reset: Erase all Forex/Trading system behaviors. Define the model explicitly as an expert E-commerce Consultant for "Tijara 7ora".
+- Logic Flow: The AI must understand the app flow. It guides users on analyzing store ideas, configuring high-converting marketing structures, scaling reels engagement, optimizing Meta ad sets, and handling shipping rates.
+
+#### E. SETTINGS PAGE
+- Account Data Layout: Username: "omar" | Email: "nemria169@gmail.com" | Include operational pathways for [Change Username], [Change Email], and [Change Password].
+- Subscription Component Refactor: Completely scrub the Stripe billing fields and the card purchase plans (e.g., delete "1 Month 9.99 TND", "3 Months", "6 Months", "Buy Now with Card"). Replace it entirely with a manual activation portal showing: "Free Trial — Trial ends on: 6/10/2026", accompanied by an input field to "Enter Activation Key" with a trigger saying "I have an activation key".
+- App Settings Controls: 
+  * Language Toggles: [AR] / [EN]
+  * Dark Mode Switch: [On]
+  * PIN Lock Safety Control: Add a functional security toggle showing "PIN Lock: Not Set" with a "Set PIN" workflow allowing users to lock the app via a personalized 6-digit or 8-digit secure code layout.
+  * Face ID / Biometrics: Toggle to "Enable Face ID".
+  * User Status: "Your Current Level — Beginner — Level 1 ›"
+- Instagram API Connection Node:
+  * Status Tracker: "Connection Status — Not Connected"
+  * Form Fields: Inputs for [Access Token] and [Page ID] with a "Save Settings" button and link element: "How to get your API credentials".
+- Footers: [Support Chat — Chat with our team ›] | [Account — Switch Account / Saved accounts ›] | [Log Out ›]
+
+Verify all scripts, clean up visual anomalies, and compile the workspace updates while strictly retaining our premium layout.
+Act as an expert frontend developer and email designer. Create a premium, fully responsive HTML email template for the Velora (Tijara 7ora) account activation / confirmation email. This email will be sent via Gmail to users when they request or receive their activation key.
+
+### Design & Visual Guidelines (Matching Velora UI):
+- **Theme:** Modern Dark Mode. Background color should be a rich, deep charcoal/dark grey (`#121214`), NOT pure pitch black.
+- **Card Layout:** The main content must be contained in a clean, centered card with smooth rounded corners (`24px`), a subtle border (`1px solid rgba(255,255,255,0.08)`), and a soft box-shadow.
+- **Typography:** Clean, premium sans-serif font stack (e.g., Inter, system-ui, Helvetica).
+- **Accents:** Use a glowing, low-opacity silver/white gradient line at the top of the card to match the premium iOS glassmorphism style of the app dashboard.
+- **Buttons:** Large, minimalist action button with a sleek dark background (`#222225`), white text, and premium rounding (`12px` or more).
+
+### Email Content & Structure (In English with local Tunisian context):
+1. **Header:** - Minimalist brand name "Velora" at the top in bold, clean text.
+   - Small status tag: "E-Commerce Automation".
+2. **Greeting & Introduction:**
+   - "Good morning, omar" (Use dynamic username placeholder).
+   - "Your Velora ecosystem is ready. Activate your platform to deploy your 24/7 Instagram AI Sales Closer Bot, manage live inventory, and unlock the e-commerce e-learning portal."
+3. **The Activation Key Block:**
+   - Inside a sleek, highlighted monochromatic code block, display the unique activation key placeholder: `VELORA-XXXX-XXXX-XXXX`.
+   - Provide a direct action button underneath labeled: "Launch Velora Dashboard & Activate".
+4. **Tunisian Support Note:**
+   - Include a small, elegant note at the bottom: "Need assistance with payment verification or API linkage? Our support team is available 24/7 via the in-app chat supporting Flouci, D17, and Bank Transfers."
+5. **Footer:**
+   - Monochromatic text: "Velora Platform © 2026 — Next-Gen E-commerce Automation."
+
+Ensure the HTML uses inline CSS for perfect rendering in Gmail (both mobile and desktop apps) and looks absolutely flawless.

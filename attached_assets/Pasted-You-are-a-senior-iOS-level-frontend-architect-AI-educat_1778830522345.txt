@@ -1,0 +1,235 @@
+You are a senior iOS-level frontend architect, AI education engineer, animation designer, and full-stack platform engineer.
+
+IMPORTANT:
+The app already exists.
+DO NOT redesign the app.
+DO NOT destroy existing navigation.
+DO NOT replace the identity.
+DO NOT rebuild random UI.
+
+You must ONLY:
+- fix problems
+- improve realism
+- improve UX
+- improve iOS 26 feeling
+- improve responsiveness
+- improve logic
+- improve AI systems
+- improve lessons
+- improve simulator
+- improve animations
+- improve sound effects
+
+The goal:
+Make the web app feel like a REAL premium iOS 26 software experience.
+
+====================================================
+GLOBAL RULES
+====================================================
+
+- Preserve SAME app identity
+- Preserve SAME navigation structure
+- Preserve SAME pages
+- Preserve SAME visual hierarchy
+- Keep dark mode working globally
+- Keep transparent glassmorphism
+- Keep smooth animations
+- NO Android-style UI
+- NO Material UI feeling
+- NO ugly shadows
+- NO sharp edges
+- Everything must feel:
+  - premium
+  - cinematic
+  - fluid
+  - responsive
+  - native iOS 26
+
+====================================================
+TASK 1 — FACE ID SYSTEM COMPLETE FIX
+====================================================
+
+Current Face ID system is broken.
+
+Fix EVERYTHING.
+
+1. Face ID accounts list:
+- move saved accounts section higher in login page
+- spacing must be elegant
+- cards aligned correctly
+- cards must NOT overlap navbar
+- cards use glass iOS style
+
+2. Multiple accounts:
+If same face is linked to multiple accounts:
+- show ALL accounts
+- not only one account
+
+Each account card shows:
+- username
+- email
+- last login
+- subtle glow
+
+3. Face ID selection:
+User clicks account:
+- smooth zoom animation
+- Face ID verification
+- open selected account directly
+
+4. Improve Face ID stability:
+- reduce false failures
+- retry verification automatically
+- better camera permission handling
+- better session restore
+
+5. Add:
+“Manage Face ID Accounts”
+inside settings:
+- remove linked accounts
+- rename device
+- unlink face
+
+====================================================
+TASK 2 — SWITCH ACCOUNT FIX
+====================================================
+
+Switch account is still broken.
+
+Fix:
+
+1. User enters password:
+- account MUST open correctly
+- remove random auth errors
+
+2. Shared account visibility:
+If 2 accounts saved:
+- BOTH accounts appear on BOTH accounts
+
+3. Improve UI:
+- switch account modal must NOT be hidden behind navbar
+- spacing fixed
+- responsive on all screens
+
+4. Add:
+“Quick Switch”
+with:
+- instant account switching
+- no logout required
+- session persistence
+
+5. Smooth animation:
+- fade transition
+- glass overlay
+- native iOS feel
+
+====================================================
+TASK 3 — NAVBAR FIX
+====================================================
+
+DO NOT redesign navbar.
+
+ONLY FIX:
+
+- bad spacing
+- overlap
+- wrong active indicator position
+- responsive issues
+- safe area handling
+
+Fix especially:
+- test level page
+- switch account page
+- simulator page
+
+Requirements:
+- bottom safe area support
+- proper iPhone spacing
+- floating effect
+- centered active indicator
+
+Animation:
+- smooth elastic movement
+- liquid transition
+- subtle haptic-style animation
+
+====================================================
+TASK 4 — SIMULATOR SCROLL & LAYOUT FIX
+====================================================
+
+Current simulator layout cuts before screen edge.
+
+Fix ALL horizontal sections:
+- Forex
+- Crypto
+- Gold
+- USA
+- Stocks
+- Strategies
+
+Requirements:
+- scroll reaches exact screen edge
+- proper end padding
+- smooth momentum scrolling
+- no abrupt cutoff
+
+Must feel like:
+native iOS horizontal cards.
+
+====================================================
+TASK 5 — LESSONS PAGE MASSIVE UPGRADE
+====================================================
+
+Lessons page still feels empty.
+
+DO NOT redesign.
+EXPAND IT massively.
+
+Add:
+
+1. Interactive AI Teacher:
+AI explains lessons with:
+- voice
+- live visuals
+- synchronized animations
+
+EXAMPLE:
+If AI says:
+“These are Japanese candlesticks”
+
+The page dynamically creates:
+- candlestick charts
+- candles
+- arrows
+- movement
+- highlights
+
+ALL generated using:
+- CSS
+- SVG
+- canvas
+- animations
+
+NOT videos.
+
+The page must feel:
+like an interactive cinematic classroom.
+
+====================================================
+AI TEACHER SYSTEM
+====================================================
+
+The AI teacher must:
+- speak naturally
+- synchronize visuals with speech
+- generate educational animations live
+
+Examples:
+- RSI explanation → animated RSI graph
+- trendline explanation → trendline drawn live
+- support/resistance → zones appear dynamically
+- candlestick explanation → candles animated live
+
+Speech sync:
+- animations timed with narration
+- vis...

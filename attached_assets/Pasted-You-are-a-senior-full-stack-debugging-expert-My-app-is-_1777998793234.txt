@@ -1,0 +1,120 @@
+You are a senior full-stack debugging expert.
+
+My app is BROKEN at authentication level.
+
+========================
+🚨 CRITICAL ERRORS
+========================
+
+1. Signup fails with:
+"Connection error"
+
+2. Login fails with:
+"Failed to execute 'json' on 'Response': Unexpected end of JSON input"
+
+This means:
+- Backend is crashing OR
+- API is returning empty response OR
+- JSON is not returned correctly
+
+========================
+🎯 TASK 1: FIX AUTH API (CRITICAL)
+========================
+
+Fix BOTH routes:
+
+- POST /api/signup
+- POST /api/login
+
+Ensure:
+
+1. ALWAYS return valid JSON:
+Example:
+{
+  "success": true,
+  "user": {...}
+}
+
+OR
+
+{
+  "success": false,
+  "error": "message"
+}
+
+2. NEVER return empty response
+3. NEVER crash without response
+
+========================
+🐛 TASK 2: ADD ERROR HANDLING
+========================
+
+Wrap all routes with try/catch:
+
+- If error happens:
+  return JSON with error message
+
+Also log errors in console
+
+========================
+🗄️ TASK 3: DATABASE CHECK
+========================
+
+- Ensure database is connected
+- Ensure users table exists
+- Fix any missing columns
+
+Required fields:
+- id
+- email
+- password
+- role
+- subscription_status
+
+========================
+🔐 TASK 4: FIX LOGIN LOGIC
+========================
+
+- Validate user exists
+- Check password correctly
+- Return proper JSON response
+
+========================
+👨‍💻 TASK 5: ADMIN ACCESS
+========================
+
+- If user.role === "admin"
+- Allow access to /admin route
+
+Create route if missing
+
+========================
+📡 TASK 6: FIX FRONTEND FETCH
+========================
+
+Ensure frontend:
+
+- Checks response.ok
+- Handles errors before calling res.json()
+
+Example:
+if (!response.ok) throw error
+
+========================
+🔁 TASK 7: FIX RESPONSE FORMAT
+========================
+
+All API routes MUST:
+
+- return res.json(...)
+- include Content-Type: application/json
+
+========================
+📋 OUTPUT REQUIRED
+========================
+
+1. Show fixed signup route
+2. Show fixed login route
+3. Show error handling
+4. Explain root cause
+5. Confirm API returns valid JSON

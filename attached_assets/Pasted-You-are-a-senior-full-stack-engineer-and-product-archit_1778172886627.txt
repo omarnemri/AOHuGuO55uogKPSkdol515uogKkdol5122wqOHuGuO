@@ -1,0 +1,328 @@
+You are a senior full-stack engineer and product architect.
+
+The app already exists and has its own visual identity and UI style.
+
+Your job is to MASSIVELY UPGRADE the platform WITHOUT changing the existing design language.
+
+STRICT RULES:
+
+* DO NOT redesign the app
+* DO NOT replace components visually
+* DO NOT change spacing/layout structure
+* ONLY improve functionality, realism, and depth
+* Keep same visual style everywhere
+* Replace ALL blue colors with transparent green or existing app theme colors
+
+==================================================
+TASK 1: FULL SIMULATOR UPGRADE
+==============================
+
+Transform the simulator into a realistic demo trading platform while keeping same UI style.
+
+Add:
+
+1. Technical indicators:
+
+* RSI
+* Moving Average
+* MACD
+* Support/Resistance
+* Trend lines
+
+2. Market types:
+
+* Forex
+* Crypto
+* Gold
+* Stocks
+
+3. Switching pairs/assets:
+
+* EUR/USD
+* BTC/USDT
+* XAU/USD
+* etc.
+
+4. Realistic demo behavior:
+
+* candle movement simulation
+* fake live market movement
+* entry/exit positions
+* TP/SL system
+* PNL calculations
+
+5. Better analytics:
+
+* win rate
+* trade history
+* profit/loss history
+
+IMPORTANT:
+
+* Keep SAME UI style
+* No redesign
+
+==================================================
+TASK 2: OFFERS SYSTEM IMPROVEMENT
+=================================
+
+When admin creates offers:
+
+* users must SEE offers in:
+  Settings → Subscription section
+
+Display:
+
+* percentage discount
+* duration
+* expiration
+
+When user clicks an offer:
+
+* automatically create purchase request
+* send request to support chat
+
+==================================================
+TASK 3: REMOVE BLUE COLOR COMPLETELY
+====================================
+
+Anywhere in CSS where blue is used:
+
+* replace with transparent green
+* or existing app theme colors
+
+Especially:
+
+* forgot password flow
+* steps indicators
+* active circles
+* buttons
+
+Fix:
+
+* circle alignment
+* responsiveness
+* active step visuals
+
+==================================================
+TASK 4: ADMIN PANEL MASSIVE UPGRADE
+===================================
+
+Add advanced admin controls:
+
+1. Search users
+
+* search by email
+* search by serial/user ID
+
+2. Open support chat directly from user profile
+
+3. Full permissions:
+
+* activate/deactivate users
+* edit subscriptions
+* manually extend expiration dates
+* force activation for all users
+* set custom expiration date
+
+4. Add emergency admin tools:
+
+* disable account
+* reset account state
+* clear support chat
+* reset password manually
+
+==================================================
+TASK 5: STANDARD ACTIVATION KEY PLANS
+=====================================
+
+Add default plans:
+
+* 1 month = 1.99$
+* 3 months = 4.99$
+* 6 months = 9.99$
+
+==================================================
+TASK 6: PAYMENT METHODS
+=======================
+
+Support purchase requests using:
+
+* Flouci
+* D17
+* Bank Transfer
+* Crypto
+* PayPal
+* Ooredoo
+
+User chooses payment method in support request.
+
+==================================================
+TASK 7: LESSONS SYSTEM HUGE UPGRADE
+===================================
+
+This app is for learning and education.
+
+The lessons must become EXTREMELY DETAILED and high quality.
+
+Add:
+
+1. Adaptive learning:
+
+* app teaches according to user level
+* beginner users start simple
+* intermediate users get deeper content
+
+2. Entry level test:
+
+* when user creates account
+* determine skill level
+
+3. Rich lesson structure:
+
+* detailed explanations
+* storytelling
+* historical examples
+* market stories
+* practical examples
+
+4. Visual learning:
+
+* create illustrations using CSS/SVG
+* DO NOT fetch random internet images
+* use custom educational diagrams
+
+5. Audio lessons:
+
+* realistic teacher voice narration
+* synced with lesson content
+
+6. Better learning flow:
+
+* step-by-step progression
+* deeper explanations
+* not short/basic lessons
+
+7. Mandatory exams:
+
+* after every 5 lessons
+
+==================================================
+TASK 8: SECURITY HARDENING
+==========================
+
+Implement strong security:
+
+* secure database
+* encrypt sensitive data
+* secure sessions
+* prevent hacking attempts
+* prevent SQL injection
+* rate limiting
+* auth middleware
+* input sanitization
+* prevent cross-user access
+* secure admin routes
+
+==================================================
+TASK 9: LESSONS DARK MODE FIX
+=============================
+
+Dark mode still broken in lessons section.
+
+Fix:
+
+* backgrounds
+* cards
+* lesson content
+* text
+* progress components
+
+Ensure:
+
+* no mixed themes
+* perfect dark mode consistency
+
+==================================================
+TASK 10: SUBSCRIPTION ACCESS UX
+===============================
+
+DO NOT fully lock pages.
+
+Users can:
+
+* browse pages
+* see features
+
+BUT:
+when trying to USE premium features:
+
+Show centered animated popup:
+
+* shake animation
+* subtle vibration
+* smooth motion
+
+Message:
+"Your account needs activation"
+
+Button:
+"Go to Settings"
+
+Button redirects user to activation section.
+
+==================================================
+TASK 11: ACCOUNT SWITCHING
+==========================
+
+Add in settings:
+
+* switch account
+* logout
+* quick account change support
+
+==================================================
+TASK 12: CONVERT WEB INTO REAL MOBILE APP
+=========================================
+
+Convert platform into installable mobile application:
+
+* iPhone support
+* Android support
+* build with Expo/React Native wrapper if needed
+* preserve exact same UI
+
+==================================================
+TASK 13: CREATE LANDING WEBSITE
+===============================
+
+Create a separate public website matching app style.
+
+Purpose:
+
+* explain app
+* showcase features
+* explain subscriptions
+* allow downloading app for:
+
+  * iPhone
+  * Android
+
+Landing page must:
+
+* match app branding
+* feel premium
+* responsive
+* modern but same visual identity
+
+==================================================
+OUTPUT REQUIRED
+===============
+
+1. List all upgrades
+2. Confirm no UI redesign
+3. Confirm simulator upgraded
+4. Confirm adaptive learning system added
+5. Confirm security improvements
+6. Confirm mobile app conversion
+7. Confirm landing website created

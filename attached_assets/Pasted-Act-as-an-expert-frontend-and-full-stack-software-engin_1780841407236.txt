@@ -1,0 +1,31 @@
+Act as an expert frontend and full-stack software engineer. Your exclusive task is to fix specific visual bugs, structural layout regressions, and content mismatches immediately. Read the following strict directives carefully and execute the code repairs without breaking any secondary functionalities:
+
+### 1. ABSOLUTE UI/UX & GLASSMORPHISM REPAIRS
+- Fix Harsh iOS Glassmorphism Layer: Across ALL pages within the application (Home, Lessons, Inventory, Settings, etc.), the top row metric indicator blocks have an excessively bright, harsh white glass background and top overlay borders. Lighten and soften this white intensity immediately. Reduce the opacity of the frosting effect significantly so that it looks premium, dark-toned, sleek, and blends naturally into the background gradient without a sharp white glow.
+- Fix Lessons Page Title Background Glitch: On the Lessons page header, the main title area ("Lessons — Learn the concept, then practice") has a solid, non-transparent dark/black background block wrapper applied to it. This completely ruins the side layout padding and blocks the seamless color transition. Remove this solid black block entirely. Force the title area to be fully transparent and perfectly integrated into the main page style.
+- Restore PIN Lock Logic & Layout: Revert the PIN Lock security setup to its exact original operational workflow and design pattern. Ensure it works perfectly as a 6-digit or 8-digit toggle validation module within the Settings hub.
+
+### 2. NAVBAR NAVIGATION & INVENTORY RESTORATION
+- Revert Tab Name & Layout: Rename the combined tab back to its original designation: "Inventory". The bottom navbar must display the five structural options properly.
+- Structural Layout Merger: Keep the pristine, original top-half design of the Inventory workspace layout exactly as it was. Directly underneath that component, within the very same scrollable container on the Inventory page, append the entire user orders pipeline pipeline data (the tabs for Pending, Processing, and Delivered, alongside their respective order customer logs).
+
+### 3. TOTAL PURGE OF LINGERNG TRADING STRINGS (CONTENT CLEANUP)
+The app is 100% focused on E-Commerce and Free Trade (Tijara 7ora) called Velora. The learning portal is completely broken with old stock market data. Locate and completely rewrite the following elements inside the dynamic data states:
+
+- Erase Key Terms: Completely delete the old trading terms ("Stop Loss", "Take Profit", "R:R", "Leverage", "Pip", "Confluence", "Pullback", "Support", "Resistance", "FOMO"). In their exact place, inject these explicit retail modules:
+  * ROAS (Return on Ad Spend): Total revenue generated divided by targeted marketing costs.
+  * Pixel Tracking: Code snippet used to track customer behavior patterns on retail landing pages.
+  * Sourcing Rate: The baseline product unit manufacturing or purchase cost from wholesale suppliers.
+  * Fulfillment: The operation cycle of verifying, packaging, and dispatching items to local couriers.
+  * Cost Per Purchase (CPP): The exact marketing budget spent to close one single unique client deal.
+
+- Erase & Rewrite Topics Sections: Replace the old trading modules ("Trading Scenario 0/48", "Risk Management 0/18", "P&L Calculation 0/18", "Market Decision 0/21", "Chart Reading 0/21") with clean, brand-new e-commerce dynamic chapters:
+  1. Title: "E-commerce Scenario" | Subtext: "Real market scenarios — master situational response" | Tag: "New" | Progress: "0/78"
+  2. Title: "Inventory & Supply Chain Mgmt" | Subtext: "Stock optimization and capital preservation" | Tag: "New" | Progress: "0/60"
+  3. Title: "P&L & ROI Calculation" | Subtext: "Retail P&L matrix, margins, and shipping arithmetic" | Tag: "New" | Progress: "0/50"
+  4. Title: "Marketing Decision" | Subtext: "Scaling Meta ads, launching budgets, and funnel optimization" | Tag: "New" | Progress: "0/60"
+  5. Title: "Analytics & Performance" | Subtext: "Tracking customer retention, drop rates, and conversion trends" | Tag: "New" | Progress: "0/47"
+
+- Update Quote of the Day: Completely delete the old financial market quotes (e.g., remove Paul Tudor Jones and trading discipline texts). Overwrite the motivation layer with high-converting digital trade strategy principles and e-commerce scaling philosophies.
+
+Double-check code rendering, clear out visual artifacts, and recompile the application state perfectly.

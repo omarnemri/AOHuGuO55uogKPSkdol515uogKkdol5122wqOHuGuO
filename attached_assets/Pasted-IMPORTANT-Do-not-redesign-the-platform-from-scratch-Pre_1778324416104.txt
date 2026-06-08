@@ -1,0 +1,226 @@
+IMPORTANT:
+Do not redesign the platform from scratch.
+Preserve the existing visual identity and improve it professionally without changing the core branding.
+You are a senior full-stack AI engineer. 
+I have an existing AI trading platform project hosted on Replit. 
+The platform was working before, but after migrating the project to a new Replit account, multiple systems stopped working.
+
+Your mission is to fully audit, debug, repair, optimize, and upgrade the ENTIRE platform while preserving the existing design language and core architecture.
+
+IMPORTANT RULES:
+- Do NOT break existing UI/UX.
+- Keep the current branding and visual style.
+- Preserve existing database data structures when possible.
+- Fix all environment/configuration/authentication issues.
+- Refactor bad code safely.
+- Add production-grade error handling and logging.
+- Make everything fully functional again.
+
+==================================================
+PART 1 — FIX ALL AI SYSTEMS
+==================================================
+
+The AI systems previously worked but stopped after moving the project to a new Replit account.
+
+Tasks:
+1. Detect all broken AI integrations.
+2. Check:
+   - API keys
+   - Environment variables
+   - Secrets configuration
+   - OAuth callbacks
+   - Websocket connections
+   - Backend AI routes
+   - AI providers
+   - CORS issues
+   - Session/auth problems
+3. Restore all AI features.
+4. Ensure all AI bots/services work correctly.
+5. Add fallback handling if one AI provider fails.
+6. Add AI status monitoring dashboard.
+
+==================================================
+PART 2 — FIX EMAIL VERIFICATION SYSTEM
+==================================================
+
+Previously:
+- User receives verification code on Gmail.
+- User enters code.
+- Account gets verified.
+
+Now it no longer works.
+
+Tasks:
+1. Audit the full email verification flow.
+2. Fix:
+   - SMTP settings
+   - Gmail sending
+   - Verification token generation
+   - Expiration logic
+   - Email templates
+   - Backend verification endpoints
+3. Add:
+   - resend code
+   - anti-spam cooldown
+   - brute-force protection
+   - verification success/failure logs
+4. Make the verification system production-ready.
+
+==================================================
+PART 3 — UPGRADE TRADING SIMULATOR
+==================================================
+
+There is a simulator page.
+I want it upgraded to feel similar to TradingView while preserving the platform’s original visual identity.
+
+DO NOT CLONE TradingView.
+Instead:
+- Keep my platform style/colors/layout.
+- Improve UX professionally.
+
+Add:
+1. Advanced live charts
+2. Candlestick system
+3. Drawing tools
+4. Indicators:
+   - RSI
+   - MACD
+   - EMA
+   - SMA
+   - Bollinger Bands
+   - Volume
+5. Strategies system:
+   - save strategy
+   - backtesting
+   - strategy presets
+6. Watchlists
+7. Trade history
+8. Portfolio simulation
+9. Order panel
+10. Responsive design
+11. Smooth animations
+12. Real-time updates
+13. Better chart performance
+
+==================================================
+PART 4 — FIX ALL AI CHAT SYSTEMS
+==================================================
+
+There are multiple AI chat systems and they are not working.
+
+Tasks:
+1. Detect all AI chat modules.
+2. Repair all backend/frontend communication.
+3. Fix streaming responses.
+4. Fix memory/session context.
+5. Add loading/error states.
+6. Ensure all AI chats work correctly.
+7. Optimize response speed.
+
+==================================================
+PART 5 — ADVANCED ADMIN PANEL + ROLES
+==================================================
+
+Create a professional enterprise-level admin system.
+
+Requirements:
+
+OWNER ROLE:
+- Full access to EVERYTHING
+- Can assign/revoke roles
+- Can manage all admins
+- Can access all systems
+
+ADMIN ROLE TYPES:
+
+1. ACTIVATION MANAGER
+   Permissions:
+   - manage activation keys
+   - create/revoke keys
+   - activate/deactivate users
+
+2. ACCOUNT SUPPORT ADMIN
+   Permissions:
+   - repair user account issues
+   - reset verification
+   - unlock accounts
+   - investigate login issues
+
+3. USER DATA ADMIN
+   Permissions:
+   - access user history
+   - activity logs
+   - analytics
+   - reports
+
+4. FINANCE ADMIN
+   Permissions:
+   - manage balances
+   - payments
+   - subscriptions
+   - financial logs
+
+5. MARKET ADMIN
+   Permissions:
+   - modify market prices
+   - manage simulator market data
+   - edit trading conditions
+
+GLOBAL ADMIN FEATURES:
+(All admins can access)
+- Admin chat
+- Support chat
+- Notifications
+- Internal messaging
+
+OWNER ONLY:
+- role assignment
+- admin creation/removal
+- full audit logs
+- security controls
+
+==================================================
+PART 6 — SECURITY & INFRASTRUCTURE
+==================================================
+
+Add:
+- RBAC permissions system
+- JWT/session hardening
+- rate limiting
+- audit logs
+- admin activity tracking
+- encrypted sensitive data
+- CSRF protection
+- API validation
+- secure middleware
+- automatic error logging
+
+==================================================
+PART 7 — PERFORMANCE
+==================================================
+
+Optimize:
+- frontend speed
+- backend performance
+- chart rendering
+- API calls
+- caching
+- websocket stability
+
+==================================================
+PART 8 — FINAL DELIVERY
+==================================================
+
+After completing:
+1. Generate a full audit report.
+2. List all bugs fixed.
+3. List all upgraded systems.
+4. Explain remaining risks if any.
+5. Ensure the project runs correctly on Replit.
+6. Verify all environment variables and secrets required.
+7. Create clean documentation for future maintenance.
+
+Work carefully and professionally like a senior production engineer.
+IMPORTANT:
+Do not redesign the platform from scratch.
+Preserve the existing visual identity and improve it professionally without changing the core branding.

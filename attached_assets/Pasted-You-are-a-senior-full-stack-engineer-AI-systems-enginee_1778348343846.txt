@@ -1,0 +1,294 @@
+You are a senior full-stack engineer, AI systems engineer, fintech simulator architect, mobile app engineer, voice systems engineer, and educational platform expert.
+
+The app already has its design and identity.
+
+CRITICAL RULES:
+
+* DO NOT redesign the app
+* DO NOT replace layouts
+* DO NOT change navigation
+* DO NOT modify visual identity
+* KEEP exact same app style
+* ONLY improve systems, logic, realism, functionality, and backend
+* Preserve ALL existing UI structure
+
+==================================================
+CRITICAL FIX 1 — COMPLETE SIMULATOR REBUILD
+===========================================
+
+The current simulator is messy and not organized.
+
+DELETE the current simulator logic and rebuild it CLEANLY from scratch while keeping the SAME app style.
+
+I want a PROFESSIONAL simulator experience similar to TradingView but using the SAME app design language.
+
+==================================================
+SIMULATOR REQUIREMENTS
+======================
+
+Create a FULL trading workspace:
+
+1. Realistic charts:
+
+* candle charts
+* line charts
+* volume charts
+* smooth live movement
+* realistic fake market behavior
+
+2. Trading tools:
+
+* RSI
+* MACD
+* EMA
+* Moving Average
+* Bollinger Bands
+* Fibonacci
+* Support/Resistance
+* Trend lines
+
+3. Assets:
+
+* Forex
+* Crypto
+* Gold
+* Stocks
+
+Examples:
+
+* BTC/USDT
+* ETH/USDT
+* EUR/USD
+* GBP/USD
+* XAU/USD
+* NASDAQ
+
+4. Interactive trading:
+
+* Buy/Sell
+* Stop Loss
+* Take Profit
+* leverage
+* position size
+* balance
+* PNL tracking
+
+5. Full trader dashboard:
+
+* open positions
+* closed positions
+* trade history
+* analytics
+* win rate
+* performance tracking
+
+6. Professional organization:
+
+* clean sections
+* smooth interactions
+* no clutter
+* realistic experience
+
+IMPORTANT:
+
+* NO “Start Demo” button
+* simulator must ALWAYS feel active/live
+* same app style only
+* no redesign
+
+==================================================
+CRITICAL FIX 2 — AI SYSTEM FINAL FIX
+====================================
+
+AI is STILL broken everywhere.
+
+Fix ALL AI systems completely.
+
+==================================================
+CHAT AI FIX
+===========
+
+Fix:
+
+* AI not replying
+* AI fake responses
+* AI loading forever
+* AI errors
+* broken API calls
+
+Requirements:
+
+* reconnect OpenRouter correctly
+* remove ALL localhost/fallback responses
+* real AI answers only
+* proper async handling
+* retries + timeout handling
+* proper error handling
+
+Use environment variable only:
+OPENROUTER_API_KEY
+
+==================================================
+ASK AI INSIDE LESSONS FIX
+=========================
+
+Currently Ask AI inside lessons gives bad/repetitive answers.
+
+Fix it completely.
+
+Requirements:
+
+* inject lesson context into prompt
+* understand current lesson topic
+* answer naturally
+* support:
+
+  * Tunisian Derja
+  * Arabic
+  * English
+
+The AI must answer naturally like ChatGPT.
+
+NO generic repeated responses.
+
+==================================================
+VOICE / VOCAL FIX
+=================
+
+Voice system is broken.
+
+Fix:
+
+* voice playback
+* voice generation
+* audio controls
+* lesson narration
+* AI voice replies
+
+Requirements:
+
+* smooth playback
+* mobile support
+* no crashes
+* proper loading states
+
+==================================================
+CHAT TITLE GENERATION FIX
+=========================
+
+Currently AI chats do NOT generate titles.
+
+Fix:
+
+* auto-generate conversation title
+* based on first user message topic
+
+Examples:
+
+* “RSI Strategy”
+* “Forex Risk Management”
+* “Bitcoin Analysis”
+
+Requirements:
+
+* automatic
+* instant
+* saved in database
+
+==================================================
+TASK — PHONE NUMBER VERIFICATION
+================================
+
+Inside Settings add:
+
+1. Phone number field
+2. SMS verification system
+
+Flow:
+
+1. user enters phone number
+2. SMS OTP sent
+3. user enters code
+4. number becomes verified
+
+Database:
+
+* phone_number
+* phone_verified
+* phone_verification_code
+
+Requirements:
+
+* secure OTP expiration
+* rate limiting
+* prevent spam
+
+==================================================
+TASK — LEVEL TEST FIX
+=====================
+
+Currently level test behavior is wrong.
+
+Fix it:
+
+* show level test ONLY once
+* ONLY after first signup
+* NEVER show again after login
+* store completion state in database
+
+Database:
+
+* onboarding_completed
+* user_level
+
+==================================================
+TASK — DATABASE + MIGRATION RECONNECT
+=====================================
+
+Because project moved to new account:
+
+Reconnect EVERYTHING:
+
+* PostgreSQL
+* sessions
+* AI
+* Gmail
+* subscriptions
+* activation keys
+* phone verification
+
+Ensure:
+
+* all migrations run correctly
+* all tables recreated
+* no broken APIs
+* all endpoints return valid JSON
+
+==================================================
+SECURITY REQUIREMENTS
+=====================
+
+Implement:
+
+* bcrypt hashing
+* auth middleware
+* OTP expiration
+* rate limiting
+* secure sessions
+* SQL injection protection
+* cross-user isolation
+* protected admin routes
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. Confirm simulator rebuilt completely
+2. Confirm AI fixed everywhere
+3. Confirm Ask AI works
+4. Confirm voice works
+5. Confirm phone verification works
+6. Confirm level test only appears once
+7. Confirm database reconnected
+8. Confirm no UI redesign
+9. Confirm same app identity preserved

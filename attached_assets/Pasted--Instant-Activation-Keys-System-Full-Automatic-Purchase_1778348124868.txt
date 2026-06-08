@@ -1,0 +1,415 @@
+# Instant Activation Keys System — Full Automatic Purchase & Delivery
+
+You are a senior fintech backend engineer, payment systems architect, subscription systems engineer, automation engineer, and mobile platform security expert.
+
+The app already has its design and identity.
+
+CRITICAL RULES:
+
+* DO NOT redesign the app
+* DO NOT change layouts
+* DO NOT modify navigation
+* DO NOT replace components
+* KEEP exact same UI and visual identity
+* ONLY improve logic, automation, backend systems, payments, subscriptions, and activation workflow
+
+==================================================
+MAIN OBJECTIVE
+==============
+
+The current activation key selling system is too slow because users must wait for support chat replies.
+
+I want a COMPLETE AUTOMATIC activation system.
+
+Users must:
+
+* buy instantly
+* pay instantly
+* receive activation instantly
+* activate instantly
+  WITHOUT waiting for admins.
+
+The ENTIRE process must become automated and professional.
+
+==================================================
+TASK 1 — FULL AUTOMATIC ACTIVATION STORE
+========================================
+
+Create a complete in-app activation store.
+
+Inside:
+Settings → Subscription
+
+Users must see:
+
+1. Subscription plans
+2. Active offers
+3. Payment methods
+4. Instant activation flow
+5. Purchase history
+6. Activation history
+
+==================================================
+SUBSCRIPTION PLANS
+==================
+
+Default plans:
+
+1 Month → 1.99$
+3 Months → 4.99$
+6 Months → 9.99$
+
+Admin can:
+
+* edit prices
+* disable plans
+* create offers
+* add discounts
+* set expiration dates
+
+==================================================
+TASK 2 — REMOVE MANUAL SUPPORT DEPENDENCY
+=========================================
+
+REMOVE:
+
+* waiting for support replies
+* manual activation process
+* slow order approval
+
+REPLACE WITH:
+
+* instant payment verification
+* automatic activation
+* automatic subscription update
+
+==================================================
+TASK 3 — AUTOMATIC PAYMENT SYSTEM
+=================================
+
+Integrate payment systems.
+
+Supported methods:
+
+1. Flouci
+2. D17
+3. PayPal
+4. Crypto
+5. Bank Transfer
+6. Ooredoo
+
+==================================================
+PAYMENT FLOW
+============
+
+User flow:
+
+1. User opens Subscription page
+2. User chooses plan
+3. User chooses payment method
+4. User pays
+5. Backend verifies payment automatically
+6. Activation key generated automatically
+7. Subscription activated automatically
+8. User receives confirmation instantly
+
+==================================================
+TASK 4 — AUTOMATIC ACTIVATION KEY GENERATION
+============================================
+
+Create automatic activation key generation system.
+
+When payment succeeds:
+
+* generate unique activation key
+* store in database
+* mark payment as completed
+* attach key to user account
+* activate subscription automatically
+
+==================================================
+KEY FORMAT
+==========
+
+Generate professional keys:
+
+Examples:
+
+* TRX9-KP4A-8MZQ
+* FX21-LPDA-91XZ
+
+Requirements:
+
+* unique
+* secure
+* impossible to guess
+* single-use
+* expiration support
+
+==================================================
+TASK 5 — DIRECT SUBSCRIPTION ACTIVATION
+=======================================
+
+VERY IMPORTANT:
+
+After successful payment:
+
+DO NOT require user to manually enter key.
+
+Instead:
+
+* activate automatically
+* update subscription status instantly
+* unlock premium features immediately
+
+The key should still exist in database for:
+
+* history
+* admin control
+* recovery
+* audits
+
+==================================================
+TASK 6 — SUBSCRIPTION LOGIC
+===========================
+
+Implement FULL subscription system.
+
+When user subscription expires:
+
+Users can still:
+
+* open pages
+* browse lessons
+* browse simulator
+* browse settings
+
+BUT:
+When trying premium actions:
+
+Show centered popup:
+
+* smooth animation
+* shake effect
+* vibration on mobile
+
+Message:
+"Your account requires activation"
+
+Button:
+"Go to Subscription"
+
+==================================================
+TASK 7 — OFFERS SYSTEM IMPROVEMENT
+==================================
+
+When admin creates offer:
+
+Users must see:
+
+* discount percentage
+* old price
+* new price
+* remaining time
+* special badge
+
+When offer active:
+
+* hide normal plans
+* show only offer plans
+
+When offer expires:
+
+* restore normal plans automatically
+
+==================================================
+TASK 8 — PAYMENT VERIFICATION SECURITY
+======================================
+
+Implement strong payment security.
+
+Requirements:
+
+* verify transactions server-side
+* prevent fake payments
+* prevent duplicate activations
+* prevent replay attacks
+* validate payment signatures
+* secure webhooks
+
+==================================================
+TASK 9 — DATABASE TABLES
+========================
+
+Create/update tables:
+
+subscriptions
+
+* id
+* user_id
+* plan
+* status
+* started_at
+* expires_at
+* payment_method
+* payment_id
+* created_at
+
+payments
+
+* id
+* user_id
+* provider
+* amount
+* currency
+* status
+* external_payment_id
+* verified
+* created_at
+
+activation_keys
+
+* id
+* activation_key
+* user_id
+* duration_months
+* payment_id
+* is_used
+* created_at
+
+purchase_history
+
+* id
+* user_id
+* plan
+* amount
+* payment_method
+* status
+* created_at
+
+==================================================
+TASK 10 — ADMIN PANEL UPGRADES
+==============================
+
+Inside admin panel add:
+
+1. Payments dashboard
+2. Subscription analytics
+3. Revenue analytics
+4. Key generation history
+5. Payment verification logs
+6. Refund management
+7. Offer management
+8. Failed payment monitoring
+
+Admin can:
+
+* manually activate user
+* manually extend subscription
+* refund payments
+* disable subscriptions
+* resend activation
+
+==================================================
+TASK 11 — INSTANT EMAIL CONFIRMATIONS
+=====================================
+
+After payment:
+
+Send professional email:
+
+* payment success
+* subscription details
+* expiration date
+* activation confirmation
+
+Requirements:
+
+* no emojis
+* app branding only
+* dark mode friendly
+* mobile responsive
+
+==================================================
+TASK 12 — MOBILE APP SUPPORT
+============================
+
+Ensure payment system works inside:
+
+* iPhone app
+* Android app
+* Expo wrapper
+* WebView
+
+Requirements:
+
+* deep linking
+* secure redirects
+* mobile payment compatibility
+* payment return handling
+
+==================================================
+TASK 13 — SUBSCRIPTION STATUS SYNC
+==================================
+
+Ensure subscription updates instantly everywhere.
+
+When activated:
+
+* lessons unlock instantly
+* simulator unlock instantly
+* AI unlock instantly
+* no reload required
+
+==================================================
+TASK 14 — FREE TRIAL SYSTEM
+===========================
+
+Keep:
+
+* 3-day free trial for new users
+
+Requirements:
+
+* automatic expiration
+* automatic downgrade after trial
+* premium lock after expiration
+
+==================================================
+TASK 15 — SECURITY HARDENING
+============================
+
+Implement:
+
+* rate limiting
+* secure sessions
+* encrypted payment records
+* secure APIs
+* anti-spam
+* anti-abuse
+* SQL injection protection
+* auth middleware
+* admin route protection
+
+==================================================
+FINAL OUTPUT REQUIRED
+=====================
+
+1. List ALL automation systems created
+2. Confirm:
+
+* instant payments working
+* instant activation working
+* subscriptions automatic
+* offers working
+* admin dashboard upgraded
+* mobile payments working
+* emails working
+* security enabled
+
+3. Confirm:
+
+* NO UI redesign
+* SAME app identity preserved
+* SAME navigation preserved
+* SAME styling preserved

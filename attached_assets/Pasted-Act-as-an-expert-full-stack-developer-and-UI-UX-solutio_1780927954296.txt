@@ -1,0 +1,34 @@
+Act as an expert full-stack developer and UI/UX solutions architect. We need to implement a complete production-grade logic overhaul, fix remaining structural anomalies, and build out the comprehensive Admin Panel dashboard framework. Execute these instructions directly into the codebase immediately:
+
+### 1. DYNAMIC HOMEPAGE METRICS & SYSTEM CALCULATION LOGIC
+- **Dynamic Stocks Cap (Orders Counter):** The "Orders Done" indicator tracking block (e.g., `0/50`) must never utilize an arbitrary hardcoded denominator. The maximum cap (the bottom number) must strictly look up and calculate the sum total of physical product pieces currently available in the active merchant inventory store database (e.g., if total stock input is 32 units, it displays `0/32`). The left numerator represents completed purchases; when a customer finalizes an item transaction via the Instagram Bot, increment this numerator immediately (e.g., updates to `1/32`).
+- **Dynamic Days Counter:** The "Days Streak" variable tracks absolute system interactions. It increments automatically by +1 for each consecutive unique calendar day the operator accesses the core application engine.
+- **Dynamic Score Grading Matrix:** The "Score % Correct" dashboard variable must dynamically compute evaluation scores. Track actual user quiz responses inside the educational module database. If a user submits right answers, scale the percentage up (+%); if they fail, calculate the deduction score and drop the metric accordingly.
+
+### 2. CORE INTERFACE, CHARTS & NAVIGATION ROUTE REPAIRS
+- **Quick Access Grid Route Fix:** Inside the Home page "Quick Access Grid", locate the layout block that reads: `Orders -> Customer orders`. The redirection link is broken or inaccurately labeled. Rename this target element route destination strictly to "Inventory", keeping it perfectly inline with our single consolidated tab view.
+- **Dynamic Business Performance Charts:** In the Business Performance Analytics block, build a clean, live chart graphic system. The color palette of the data path vectors and target plot lines must adapt dynamically based on retail competency levels:
+  * If the performance score is suboptimal or dropping, render the chart lines in a crisp warning red (`#EF4444`).
+  * If the performance thresholds are safe or climbing, render the data tracks in a sleek success green (`#10B981`).
+  - *Note:* The graphic charts must render cleanly even if quiz metrics are low or negative, avoiding layout breaks.
+
+### 3. LESSONS MANAGEMENT ENGINE & LEVEL COMPETENCY TEST CLEANUP
+- **Adaptive Curriculum Lifecycle (History Engine):** When a merchant successfully passes or finishes an e-commerce tutorial script, move that completed record item out of the active data stream into the "History" panel block. Once a lesson transfers to history, the core AI rendering engine must immediately flag that unit as handled, delete it from the primary layout grid list, and automatically generate a completely fresh, unread e-commerce scenario topic capsule in its place.
+- **Merchant Level Evaluation Test Purge:** Inside the "Your Current Level — Beginner — Level 1" settings profile assessment flow, wipe out all lingering forex/stock trading qualification questionnaires. Replace the test sequence completely with an authentic retail strategy diagnostic exam evaluating supplier procurement, local shipping variables, Facebook Pixel deployment, and customer chat conversion methods.
+
+### 4. BIOMETRIC COMBINATION (PIN + FACE ID) & CONTEXT FIXES
+- **Bulletproof Access Lock Pipeline:** Re-engineer the PIN Lock security screen to operate without session timeouts or structural skips. Enforce dual-modality validation processing. Integrate the 6-to-8 digit secure keypad element alongside the automated Face ID / Biometric detection prompt wrapper on the very same intercept UI component layer.
+- **Error Feedback Logic:** If an unauthorized user keys in an incorrect passcode string, the system interface must immediately throw a clear, clean "Incorrect PIN. Please try again." text warning indicator beneath the input dots. Do not lock the interface or bypass security parameters silently.
+
+### 5. INSTAGRAM API CONNECTION DEPLOYMENT TO FULL ADMIN PANEL
+- **Security Node Migration:** Completely strip out the "Instagram API Connection" panel context form inputs (`Access Token`, `Page ID`, `Save Settings`) away from the user-facing Settings workspace view layer. Users do not manage these variables.
+- **Comprehensive Admin Panel Dashboard Implementation:** Create a dedicated, access-restricted route layout at `/admin` (or the internal system Admin dashboard interface) with complete management permissions. Build out these administrative control views:
+  * **Instagram API Linkage Node:** Support agents can manually input, test, link, and save the Facebook Page IDs and access credential payloads directly on behalf of the subscriber.
+  * **User Identity Profile Management:** Full control over individual account data fields, database tracking variables, resetting user levels, overriding activation credentials, and resolving profile crashes.
+  * **In-App Chat Support Gateway:** Interactive customer support matrix enabling agents to answer activation requests, check uploaded local D17/Flouci proof-of-payment receipts, and click a manual trigger button to automatically create and return a unique activation string (`VELORA-XXXX-XXXX-XXXX`).
+  * **Fraud Key Verification Search Tracker:** Lookup module allowing agents to enter any unique generated activation key to audit its complete lifecycle history (checks timestamp logs, reveals if the key is already bound to an external user account ID, and detects duplicate activation spoofing attempts).
+  * **Global Broadcaster Alert Hub:** A form interface permitting administrators to compose and push platform-wide text alert cards ("Broadcast Notifications") that display live across the UI layout screens of every single registered merchant profile simultaneously.
+  * **IP Address Security Logs:** Tracks user login geographical IP data streams to verify account sharing or suspect credential handoffs.
+  * **Promotional Code & Discount Engine:** Allows global adjustment of wholesale bundle configurations, systemic margins computation overrides, and pricing tiers variables.
+
+Verify script execution, isolate backend context queries based on the authenticated profile sessions, and ensure that compilation preserves our clean monochromatic styling frameworks.

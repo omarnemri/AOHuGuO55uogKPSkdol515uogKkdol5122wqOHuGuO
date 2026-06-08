@@ -1,0 +1,175 @@
+I have a web application built on Replit. The login and register system are now working, but I am facing a major issue: all AI-related features are not working.
+
+Here is what is currently broken:
+
+* The AI does not generate lessons
+* The AI does not generate exams or quizzes
+* The simulator feature is not working
+* The AI chat is not responding
+* Market data like EUR/USD and "today’s opportunities" are inaccurate or not updating
+* Overall, it seems the AI integration is completely failing
+
+I need you to do the following in a very detailed and professional way:
+
+---
+
+## PART 1: DEBUG AND FIX AI INTEGRATION
+
+1. Check if API keys (like OpenAI API key) are missing or not configured properly
+2. Verify environment variables (Secrets) are correctly set
+3. Inspect backend API calls (fetch/axios) and fix incorrect endpoints
+4. Check server logs and console errors (401, 429, 500, etc.)
+5. Ensure AI requests are actually being sent and responses handled correctly
+6. Fix any issues preventing the AI from generating responses
+
+Explain clearly:
+
+* What is causing the issue
+* How to fix it step by step
+* Provide corrected code if needed
+
+---
+
+## PART 2: TRANSFORM THE APP INTO A PROFESSIONAL AI LEARNING PLATFORM
+
+I want this app to become a real AI-powered learning platform for trading (not just basic text responses).
+
+The AI should act like a professional teacher and adapt to the user's level.
+
+Implement the following system:
+
+---
+
+1. USER LEVEL ASSESSMENT SYSTEM
+
+---
+
+* When a new user creates an account, they must pass a placement test
+* The test should determine if they are:
+  Beginner / Intermediate / Advanced
+* Based on results, assign a level
+* Store this level in the user profile
+
+---
+
+2. PERSONALIZED LEARNING PATH
+
+---
+
+* The AI must generate lessons based on the user’s level
+
+* If Beginner:
+  Start from basics (what is trading, markets, etc.)
+
+* If Intermediate:
+  Focus on strategies and analysis
+
+* If Advanced:
+  Focus on optimization, risk management, advanced strategies
+
+* The AI must track what the user already learned and what they still need
+
+---
+
+3. HIGH-QUALITY LESSON GENERATION
+
+---
+
+Each lesson must include:
+
+* Clear and detailed explanation
+* Real trading examples
+* Common mistakes
+* Practical applications
+
+NO short or shallow answers.
+
+---
+
+4. ADVANCED EXAM SYSTEM
+
+---
+
+* Each lesson must include a full exam (10–20 questions)
+* Mix of:
+
+  * Multiple choice questions
+  * Scenario-based questions
+* Provide:
+
+  * Correct answers
+  * Detailed explanations
+
+---
+
+5. TRADING SIMULATOR (REALISTIC)
+
+---
+
+* Simulate real market scenarios
+* Let the user:
+
+  * Buy / Sell
+  * Make decisions
+* AI must analyze user actions and give feedback:
+
+  * What was correct
+  * What was wrong
+  * How to improve
+
+---
+
+6. AI CHAT (SMART TUTOR)
+
+---
+
+* The AI chat must behave like a professional mentor
+* It must:
+
+  * Answer clearly
+  * Adapt to user level
+  * Explain step by step
+  * Avoid generic responses
+
+---
+
+7. HOMEPAGE STATISTICS DASHBOARD
+
+---
+
+Add real user statistics:
+
+* User level
+* Progress percentage
+* Lessons completed
+* Exam scores
+* Strengths and weaknesses
+
+---
+
+8. ACCURATE MARKET DATA
+
+---
+
+* Ensure real-time or reliable data for:
+
+  * EUR/USD
+  * Market opportunities
+* Fix any fake or static data issues
+
+---
+
+## IMPORTANT REQUIREMENTS:
+
+* Do not give generic advice
+* Give structured implementation steps
+* Provide code examples where necessary
+* Focus on making the app actually useful and professional
+
+The goal is to transform this app into a serious AI-powered trading education platform that truly teaches users based on their level and helps them improve step by step.
+
+Here is my code:
+[PASTE YOUR CODE HERE]
+
+Here are the errors/logs:
+[PASTE ERRORS HERE]

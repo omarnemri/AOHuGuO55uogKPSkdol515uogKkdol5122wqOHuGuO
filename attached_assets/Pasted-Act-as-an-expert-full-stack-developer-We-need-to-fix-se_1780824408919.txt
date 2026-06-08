@@ -1,0 +1,32 @@
+Act as an expert full-stack developer. We need to fix several logic, feature, and static-text errors from the previous refactor. The app must fully run on dynamic E-commerce logic, not hardcoded or placeholder trading values. Update the codebase according to these exact guidelines:
+
+### 1. Dynamic Homepage Counters & Metrics Logic (No Random/Static Numbers)
+- "Orders 0/300 done": The maximum number (e.g., 300) must NOT be hardcoded. It represents the user's Total Available Stock across all products, and the first number is the total number of items sold. Update this dynamically based on product inventory.
+- "Days Streak": This must dynamically increment by +1 every day the user logs in and manages their store active tracking, instead of staying at a placeholder 0.
+- "Score % Correct": This tracks the user's actual e-commerce learning progress and quiz performance accurately, not a static 0%.
+- "Trending Products" Metrics: The prices and percentages (e.g., Oversized T-shirt 26.32 DT +6.26%) must reflect actual store sales performance trends. If sales for that product item increase, display the green (+) uptrend; if sales drop, display a red (-) downtrend dynamically based on store mock data.
+
+### 2. Fixing the Lessons, Key Terms, and Quotes Content
+- CRITICAL ERROR: The AI is still generating trading-related courses, technical analysis terms, and financial quotes. Completely scrub all trading references from the e-learning database.
+- Replace them with authentic E-commerce (Tijara 7ora) lessons, modules, and vocabulary (e.g., Sourcing, Meta Ads Pixel, Conversion Rates, Copywriting, Fulfillment).
+- Update the "Quote/Tip of the Day" system to strictly generate online retail and sales-closing advice.
+
+### 3. Comprehensive Inventory Management & Client Automation (Orders Page)
+- Inventory Control Dashboard: Add a feature inside the Orders page allowing users to list their products, input available stock counts, and set pricing. 
+- AI Knowledge Synchronization: The Instagram AI Closer Bot must read directly from this inventory data. When an Instagram client asks about a product, the AI references this exact stock and price list.
+- Stock Control Toggles: 
+  * Display clear status indicators showing how many units remain in stock.
+  * Provide a "Stock Out" or "Pause Sales" toggle switch for each item so the user can manually halt automation if they run out of supply.
+  * Include utility features to create dynamic promotional offers (e.g., discounts, bundle deals), edit price rates, or instantly add new product items.
+- Visual Polish: Remove all colored text or colored number backgrounds inside the Orders hub sheets; keep text clean, modern, and monochromatic.
+
+### 4. AI Guide Realignment & Context Reset
+- The AI Guide page assistant is confused and still acting like a Forex/Crypto trading coach.
+- Hard-reset its system prompt context: Explicitly instruct the AI agent that this platform is strictly for "E-commerce and Free Trade (Tijara 7ora) Automation". Explain the system flow (Instagram bot acts as an automated sales closer, parses customer details, and logs orders into this dashboard). The AI Guide's job is to assist the merchant with marketing, ads scaling, operations, and supplier coordination.
+
+### 5. Advanced Security & Plan Cleanup (Settings Page)
+- Remove Payment Gateway: Completely strip out the "Choose a Plan" pricing tables, Stripe integration modules, and credit card checkout fields. The subscription relies entirely on manual activation keys managed via support chat.
+- Secure Access Lock: Add an option to protect the app with a secure user-defined 6-digit or 8-digit passcode lock (PIN entry layout simulation) as an alternative to biometric or standard account password logins.
+- E-commerce Competency Quiz: The assessment test must consist strictly of online retail business scenarios, customer service problem-solving, and inventory management questions instead of trading simulations.
+
+Re-evaluate the existing codebase scripts, apply these behavioral changes, and ensure the UI theme remains unchanged.
